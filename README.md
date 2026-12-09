@@ -41,18 +41,18 @@ GitHub Actions tự chạy migration lên Supabase và đưa web app, CMS lên C
 
 ### 2. Dán vào GitHub
 
-Repo → Settings → Secrets and variables → Actions.
+Repo → Settings → Secrets and variables → Actions → tab **Secrets** → New repository secret, thêm 2 secret:
 
-- Tab **Secrets**: `SUPABASE_ACCESS_TOKEN`, `CLOUDFLARE_API_TOKEN`.
-- Tab **Variables**: `SUPABASE_PROJECT_REF`, `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `MAP_STYLE_URL`, `CLOUDFLARE_ACCOUNT_ID`.
+- `SUPABASE_ACCESS_TOKEN`
+- `CLOUDFLARE_API_TOKEN`
 
-Rồi merge PR, hoặc vào tab Actions → Deploy → Run workflow. Khoảng 5 phút sau, trang tóm tắt của lần chạy ghi địa chỉ web app và CMS (mặc định `vivu-app.pages.dev`, `vivu-cms.pages.dev`; nếu tên đã có người dùng thì Cloudflare thêm đuôi).
+Các giá trị công khai (Project ID, URL, khoá publishable, key MapTiler, Cloudflare Account ID) đã nằm sẵn trong `.github/workflows/deploy.yml`. Muốn đổi thì đặt Variable cùng tên ở tab **Variables**.
 
-### 3. Cài đặt đăng nhập trong Supabase
+Rồi merge PR, hoặc vào tab Actions → Deploy → Run workflow. Khoảng 5 phút sau, trang tóm tắt của lần chạy ghi địa chỉ web app và CMS (mặc định `vivu-app.pages.dev`, `vivu-cms.pages.dev`).
 
-1. Authentication → URL Configuration: **Site URL** là địa chỉ web app; **Redirect URLs** thêm địa chỉ CMS và `vivu://**`.
-2. Authentication → Emails → Templates → **Magic Link**: thêm dòng `Mã đăng nhập: {{ .Token }}` vào nội dung. App trên điện thoại đăng nhập bằng mã này.
-3. Email mặc định của Supabase chỉ gửi vài thư mỗi giờ, đủ để thử. Khi mở cho người khác dùng thì nối SMTP riêng (Resend, Brevo...).
+### 3. Đăng nhập email trong Supabase
+
+Workflow Deploy tự cài: Site URL là web app, Redirect URLs gồm CMS và app, email đăng nhập có mã 6 số (app trên điện thoại đăng nhập bằng mã). Email mặc định của Supabase chỉ gửi vài thư mỗi giờ, đủ để thử. Khi mở cho người khác dùng thì nối SMTP riêng (Resend, Brevo...).
 
 ### 4. Thử
 

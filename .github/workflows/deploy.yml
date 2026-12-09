@@ -1,10 +1,11 @@
 name: Deploy
 
 # Chạy khi merge vào main, hoặc bấm "Run workflow" trong tab Actions.
-# Cấu hình trong Settings → Secrets and variables → Actions (xem README, mục "Chạy demo"):
-#   Secrets:   SUPABASE_ACCESS_TOKEN, CLOUDFLARE_API_TOKEN
-#   Variables: SUPABASE_PROJECT_REF, SUPABASE_URL, SUPABASE_ANON_KEY, MAP_STYLE_URL, CLOUDFLARE_ACCOUNT_ID
-# Thiếu biến của phần nào thì bỏ qua phần đó, không báo lỗi.
+# Chỉ cần 2 Secrets (Settings → Secrets and variables → Actions → Secrets):
+#   SUPABASE_ACCESS_TOKEN, CLOUDFLARE_API_TOKEN
+# Thiếu secret của phần nào thì bỏ qua phần đó, không báo lỗi.
+# Các giá trị công khai bên dưới (URL, khoá publishable, key bản đồ, account ID) đều lộ ra trong
+# web app khi chạy, nên để thẳng ở đây. Muốn đổi thì đặt Variable cùng tên để ghi đè.
 
 on:
   push:
@@ -15,10 +16,18 @@ concurrency:
   group: deploy
   cancel-in-progress: false
 
+env:
+  SUPABASE_PROJECT_REF: ${{ vars.SUPABASE_PROJECT_REF || 'kpeqvqlxnxuiwxfhbtaw' }}
+  SUPABASE_URL: ${{ vars.SUPABASE_URL || 'https://kpeqvqlxnxuiwxfhbtaw.supabase.co' }}
+  SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY || 'sb_publishable_qfniu4PHNaxsa0lSFboWSQ_JStx2G0G' }}
+  MAP_STYLE_URL: ${{ vars.MAP_STYLE_URL || 'https://api.maptiler.com/maps/streets-v2/style.json?key=0Jsc4A5aBtCUk5fEwKKg' }}
+  CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID || '7f66374c6dc3db6e8f90e0d5f02a389e' }}
+  APP_PROJECT: ${{ vars.PAGES_APP_PROJECT || 'vivu-app' }}
+  CMS_PROJECT: ${{ vars.PAGES_CMS_PROJECT || 'vivu-cms' }}
+
 jobs:
   database:
     name: Supabase (migration + seed)
-    if: ${{ vars.SUPABASE_PROJECT_REF != '' }}
     runs-on: ubuntu-latest
     env:
       SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
@@ -28,48 +37,108 @@ jobs:
         with:
           node-version-file: .nvmrc
       - name: Xem trước migration sẽ chạy
-        run: npx -y supabase@3.5.0 db push --remote="${{ vars.SUPABASE_PROJECT_REF }}" --include-seed --dry-run --yes
+        run: |
+          if [ -z "$SUPABASE_ACCESS_TOKEN" ]; then echo "::warning::Chưa có secret SUPABASE_ACCESS_TOKEN, bỏ qua Supabase"; exit 0; fi
+          npx -y supabase@3.5.0 db push --remote="$SUPABASE_PROJECT_REF" --include-seed --dry-run --yes
       - name: Chạy migration và seed
-        run: npx -y supabase@3.5.0 db push --remote="${{ vars.SUPABASE_PROJECT_REF }}" --include-seed --yes
+        run: |
+          if [ -z "$SUPABASE_ACCESS_TOKEN" ]; then exit 0; fi
+          npx -y supabase@3.5.0 db push --remote="$SUPABASE_PROJECT_REF" --include-seed --yes
 
   web:
     name: Web và CMS (Cloudflare Pages)
     needs: database
-    # Vẫn chạy khi bước database bị bỏ qua vì chưa cấu hình, nhưng không chạy khi nó lỗi.
-    if: ${{ !cancelled() && needs.database.result != 'failure' && vars.CLOUDFLARE_ACCOUNT_ID != '' }}
+    if: ${{ !cancelled() && needs.database.result != 'failure' }}
     runs-on: ubuntu-latest
+    outputs:
+      app_url: ${{ steps.urls.outputs.app_url }}
+      cms_url: ${{ steps.urls.outputs.cms_url }}
     env:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-      CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
-      APP_PROJECT: ${{ vars.PAGES_APP_PROJECT || 'vivu-app' }}
-      CMS_PROJECT: ${{ vars.PAGES_CMS_PROJECT || 'vivu-cms' }}
       # Khoá công khai, nằm sẵn trong app. Không đặt service_role ở đây.
-      EXPO_PUBLIC_SUPABASE_URL: ${{ vars.SUPABASE_URL }}
-      EXPO_PUBLIC_SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
-      EXPO_PUBLIC_MAP_STYLE_URL: ${{ vars.MAP_STYLE_URL }}
-      VITE_SUPABASE_URL: ${{ vars.SUPABASE_URL }}
-      VITE_SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+      EXPO_PUBLIC_SUPABASE_URL: ${{ vars.SUPABASE_URL || 'https://kpeqvqlxnxuiwxfhbtaw.supabase.co' }}
+      EXPO_PUBLIC_SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY || 'sb_publishable_qfniu4PHNaxsa0lSFboWSQ_JStx2G0G' }}
+      EXPO_PUBLIC_MAP_STYLE_URL: ${{ vars.MAP_STYLE_URL || 'https://api.maptiler.com/maps/streets-v2/style.json?key=0Jsc4A5aBtCUk5fEwKKg' }}
+      VITE_SUPABASE_URL: ${{ vars.SUPABASE_URL || 'https://kpeqvqlxnxuiwxfhbtaw.supabase.co' }}
+      VITE_SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY || 'sb_publishable_qfniu4PHNaxsa0lSFboWSQ_JStx2G0G' }}
       EXPO_OFFLINE: '1'
     steps:
+      - name: Kiểm tra secret
+        id: check
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "::warning::Chưa có secret CLOUDFLARE_API_TOKEN, bỏ qua Cloudflare"; echo "skip=true" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
+        if: steps.check.outputs.skip != 'true'
       - uses: actions/setup-node@v4
+        if: steps.check.outputs.skip != 'true'
         with:
           node-version-file: .nvmrc
           cache: npm
-      - run: npm ci
-      - run: npm run build:web
-      - run: npm run build:cms
+      - if: steps.check.outputs.skip != 'true'
+        run: npm ci
+      - if: steps.check.outputs.skip != 'true'
+        run: npm run build:web
+      - if: steps.check.outputs.skip != 'true'
+        run: npm run build:cms
       - name: Tạo project Pages nếu chưa có
+        if: steps.check.outputs.skip != 'true'
         run: |
           npx -y wrangler@4 pages project create "$APP_PROJECT" --production-branch main || true
           npx -y wrangler@4 pages project create "$CMS_PROJECT" --production-branch main || true
       - name: Đưa web app lên
+        if: steps.check.outputs.skip != 'true'
         run: npx -y wrangler@4 pages deploy apps/mobile/dist --project-name "$APP_PROJECT" --branch main --commit-dirty=true
       - name: Đưa CMS lên
+        if: steps.check.outputs.skip != 'true'
         run: npx -y wrangler@4 pages deploy apps/cms/dist --project-name "$CMS_PROJECT" --branch main --commit-dirty=true
       - name: Địa chỉ
+        id: urls
+        if: steps.check.outputs.skip != 'true'
         run: |
+          # Tên miền thật của project (Cloudflare thêm đuôi nếu tên đã có người dùng).
+          sub() {
+            curl -fsS -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+              "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects/$1" \
+              | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).result.subdomain))' \
+              || echo "$1.pages.dev"
+          }
+          APP_URL="https://$(sub "$APP_PROJECT")"
+          CMS_URL="https://$(sub "$CMS_PROJECT")"
+          echo "app_url=$APP_URL" >> "$GITHUB_OUTPUT"
+          echo "cms_url=$CMS_URL" >> "$GITHUB_OUTPUT"
           echo "### Đã đưa lên" >> "$GITHUB_STEP_SUMMARY"
-          echo "- App web: https://$APP_PROJECT.pages.dev" >> "$GITHUB_STEP_SUMMARY"
-          echo "- CMS: https://$CMS_PROJECT.pages.dev" >> "$GITHUB_STEP_SUMMARY"
-          echo "Nếu tên đã có người dùng, Cloudflare thêm đuôi vào địa chỉ: xem đúng địa chỉ ở dòng Deployment complete phía trên hoặc trong Cloudflare → Workers & Pages." >> "$GITHUB_STEP_SUMMARY"
+          echo "- App web: $APP_URL" >> "$GITHUB_STEP_SUMMARY"
+          echo "- CMS: $CMS_URL" >> "$GITHUB_STEP_SUMMARY"
+
+  auth:
+    name: Cài đăng nhập email trên Supabase
+    needs: web
+    if: ${{ !cancelled() && needs.web.outputs.app_url != '' }}
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      APP_URL: ${{ needs.web.outputs.app_url }}
+      CMS_URL: ${{ needs.web.outputs.cms_url }}
+    steps:
+      - name: Site URL, Redirect URLs và mẫu email có mã đăng nhập
+        run: |
+          if [ -z "$SUPABASE_ACCESS_TOKEN" ]; then echo "::warning::Chưa có secret SUPABASE_ACCESS_TOKEN"; exit 0; fi
+          node > body.json <<'JS'
+          const app = process.env.APP_URL, cms = process.env.CMS_URL;
+          const mail = (title) => `<h2>${title}</h2>
+          <p>Mã đăng nhập: <strong style="font-size:22px;letter-spacing:3px">{{ .Token }}</strong></p>
+          <p>Nhập mã này trong app. Hoặc bấm <a href="{{ .ConfirmationURL }}">vào đây</a> để đăng nhập trên trình duyệt.</p>
+          <p>Mã hết hạn sau 1 giờ. Không phải bạn yêu cầu thì bỏ qua thư này.</p>`;
+          console.log(JSON.stringify({
+            site_url: app,
+            uri_allow_list: [app + '/**', cms + '/**', 'vivu://**', 'exp://**'].join(','),
+            mailer_subjects_magic_link: 'Mã đăng nhập Vivu: {{ .Token }}',
+            mailer_templates_magic_link_content: mail('Đăng nhập Vivu'),
+            mailer_subjects_confirmation: 'Mã đăng nhập Vivu: {{ .Token }}',
+            mailer_templates_confirmation_content: mail('Chào mừng đến Vivu'),
+          }));
+          JS
+          curl -fsS -X PATCH "https://api.supabase.com/v1/projects/$SUPABASE_PROJECT_REF/config/auth" \
+            -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" -H "Content-Type: application/json" \
+            --data @body.json -o /dev/null
+          echo "- Đăng nhập: Site URL $APP_URL, đã thêm CMS và app vào Redirect URLs, email có mã đăng nhập" >> "$GITHUB_STEP_SUMMARY"
