@@ -52,7 +52,13 @@ Rồi merge PR, hoặc vào tab Actions → Deploy → Run workflow. Khoảng 5 
 
 ### 3. Đăng nhập email trong Supabase
 
-Workflow Deploy tự cài: Site URL là web app, Redirect URLs gồm CMS và app, email đăng nhập có mã 6 số (app trên điện thoại đăng nhập bằng mã). Email mặc định của Supabase chỉ gửi vài thư mỗi giờ, đủ để thử. Khi mở cho người khác dùng thì nối SMTP riêng (Resend, Brevo...).
+Workflow Deploy tự đặt Site URL là web app và thêm CMS, app vào Redirect URLs. Trên web, đăng nhập bằng link trong email là được.
+
+App trên điện thoại (Expo Go) đăng nhập bằng **mã 6 số** trong email. Supabase chỉ cho sửa mẫu email để chèn mã khi đã nối SMTP riêng:
+
+1. Tạo tài khoản [Resend](https://resend.com) (miễn phí 3.000 thư mỗi tháng), lấy API key.
+2. Supabase → Authentication → Emails → SMTP Settings → bật Custom SMTP: host `smtp.resend.com`, port `465`, user `resend`, password là API key, người gửi `onboarding@resend.dev` (hoặc tên miền riêng đã xác minh trên Resend).
+3. Chạy lại Deploy (tab Actions → Deploy → Run workflow). Bước cuối tự chèn mã vào mẫu email Magic Link và Confirm signup.
 
 ### 4. Thử
 
