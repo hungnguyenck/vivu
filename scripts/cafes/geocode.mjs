@@ -5,12 +5,14 @@
 import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
 import {
-  readCsv, writeCsv, splitChainName, guessStreet, unaccent, distanceM, inHanoi, HANOI_BOX,
+  readCsv, writeCsv, splitChainName, guessStreet, unaccent, distanceM, inHanoi, inDistrict, HANOI_BOX,
 } from './lib.mjs';
 
 const SRC = 'supabase/data/hanoi-cafes.csv';
 const OUT = 'supabase/data/hanoi-cafes-geo.csv';
 const COLUMNS = ['id', 'lat', 'lng', 'precision', 'matched', 'hash'];
+// Tăng số này khi đổi cách tìm để tìm lại toàn bộ (trừ dòng sửa tay, precision = manual).
+const VERSION = 2;
 const USER_AGENT = process.env.GEOCODE_USER_AGENT || 'cafe-seed-geocoder/1.0';
 const ENDPOINT = process.env.GEOCODE_ENDPOINT || 'https://nominatim.openstreetmap.org/search';
 
@@ -30,7 +32,7 @@ async function search(q) {
   calls++;
   const url = new URL(ENDPOINT);
   url.search = new URLSearchParams({
-    q, format: 'jsonv2', addressdetails: '1', limit: '5', countrycodes: 'vn', 'accept-language': 'vi',
+    q, format: 'jsonv2', addressdetails: '1', limit: '10', countrycodes: 'vn', 'accept-language': 'vi',
     viewbox: `${HANOI_BOX.minLng},${HANOI_BOX.maxLat},${HANOI_BOX.maxLng},${HANOI_BOX.minLat}`, bounded: '1',
   }).toString();
   for (let attempt = 0; attempt < 4; attempt++) {
@@ -51,21 +53,21 @@ async function search(q) {
 }
 
 const norm = (s) => unaccent(s).toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
-const GENERIC = new Set(['cafe', 'coffee', 'ca', 'phe', 'caphe', 'the', 'and', 'shop', 'house', 'roasters', 'roastery', 'roaster', 'tea', 'tra', 'quan', 'va', 'bar', 'co', 'by']);
+const GENERIC = new Set(['cafe', 'coffee', 'ca', 'phe', 'caphe', 'the', 'and', 'shop', 'house', 'roasters', 'roastery',
+  'roaster', 'tea', 'tra', 'quan', 'va', 'bar', 'co', 'by', 'hanoi', 'ha', 'noi', 'specialty', 'space', 'brunch', 'bistro',
+  'bakery', 'restaurant', 'lab', 'garden', 'kitchen', 'store', 'stand', 'takeaway', 'books', 'book', 'kafe', 'saigon']);
+const distinct = (s) => norm(s).split(' ').filter((w) => w.length >= 2 && !GENERIC.has(w));
 
-// Tên trên OSM có khớp tên quán không: cần ít nhất một chữ riêng (không phải "coffee", "cà phê"...) trùng nhau.
+// Tên trên OSM có khớp tên quán không. Mọi chữ riêng của tên OSM phải có trong tên quán,
+// và tên quán phải có chữ riêng: "Minh Café" không khớp "Coffee Bình Minh", "Cafe Nhân" không khớp "Cà Phê Hồ Thanh Nhàn".
 function nameMatches(placeName, osmName) {
   if (!osmName) return false;
-  const a = norm(placeName);
-  const b = norm(osmName);
-  if (!b) return false;
-  if (a === b || a.includes(b) || b.includes(a)) return b.length >= 4;
-  const distinct = a.split(' ').filter((w) => w.length >= 2 && !GENERIC.has(w));
-  const bw = new Set(b.split(' '));
-  const hits = distinct.filter((w) => bw.has(w));
-  return hits.length >= Math.min(2, distinct.length) && hits.length > 0;
+  const ours = new Set(distinct(placeName));
+  const theirs = distinct(osmName);
+  if (!ours.size || !theirs.length) return norm(placeName) === norm(osmName);
+  if (!theirs.every((w) => ours.has(w))) return false;
+  return theirs.length >= Math.min(2, ours.size) || norm(osmName) === norm(placeName);
 }
-
 const POI_CATEGORIES = new Set(['amenity', 'shop', 'tourism', 'leisure', 'building']);
 const short = (r) => (r.display_name || '').split(',').slice(0, 3).join(',').trim();
 
@@ -74,14 +76,15 @@ async function geocode(row) {
   const isChain = row.category === 'Chuỗi';
   const street = guessStreet(row.address, row.district);
   const addr = row.address.replace(/\(.*?\)/g, ' ').replace(/\s+/g, ' ').trim();
+  const inArea = (r) => inDistrict(r, row.district);
 
-  // 1. Phố: dùng để kiểm tra các kết quả còn lại không lạc chỗ.
+  // 1. Phố trong đúng quận cũ: dùng để kiểm tra các kết quả còn lại không lạc chỗ.
   let streetHit = null;
   if (street) {
     const res = await search(`${street}, Hà Nội`);
-    streetHit = res.find((r) => r.category === 'highway' || r.addresstype === 'road') || null;
+    streetHit = res.find((r) => (r.category === 'highway' || r.addresstype === 'road') && inArea(r)) || null;
   }
-  const near = (p, m) => !streetHit || distanceM(p, streetHit) <= m;
+  const near = (p, m) => (streetHit ? distanceM(p, streetHit) <= m : inArea(p));
 
   // 2. Tên quán trên OSM. Quán chuỗi phải có phố để không nhầm sang chi nhánh khác.
   const nameQueries = isChain
@@ -90,31 +93,34 @@ async function geocode(row) {
   for (const q of [...new Set(nameQueries)]) {
     const res = await search(q);
     const hit = res.find((r) => POI_CATEGORIES.has(r.category) && nameMatches(brand, r.name)
-      && (streetHit ? near(r, 600) : !isChain));
+      && inArea(r) && (streetHit ? near(r, 600) : !isChain));
     if (hit) return { ...hit, precision: 'poi' };
   }
 
-  // 3. Số nhà.
+  // 3. Số nhà, phải nằm trên đúng phố.
   const res = await search(`${addr}, Hà Nội`);
-  const house = res.find((r) => r.address?.house_number && near(r, 800));
+  const house = res.find((r) => r.address?.house_number && inArea(r) && near(r, 800)
+    && (!street || norm(r.address.road || '').includes(norm(street).replace(/^ngo /, ''))));
   if (house) return { ...house, precision: 'house' };
   if (streetHit) return { ...streetHit, precision: 'street' };
 
-  const road = res.find((r) => r.category === 'highway');
+  const road = res.find((r) => r.category === 'highway' && inArea(r));
   if (road) return { ...road, precision: 'street' };
-  if (res[0]) return { ...res[0], precision: 'area' };
+  const any = res.find(inArea);
+  if (any) return { ...any, precision: 'area' };
   return null;
 }
 
 const rows = readCsv(SRC);
 const prev = existsSync(OUT) ? new Map(readCsv(OUT).map((r) => [r.id, r])) : new Map();
-const hashOf = (r) => createHash('sha1').update(`${r.name}|${r.address}|${r.district}`).digest('hex').slice(0, 10);
+const hashOf = (r) => createHash('sha1').update(`${VERSION}|${r.name}|${r.address}|${r.district}`).digest('hex').slice(0, 10);
 
 let done = 0;
 const out = [];
 for (const row of rows) {
   const hash = hashOf(row);
   const old = prev.get(row.id);
+  if (old?.precision === 'manual') { out.push(old); continue; }
   if (!force && old && old.hash === hash && (old.precision !== 'none' || done >= limit)) { out.push(old); continue; }
   if (done >= limit) { if (old) out.push(old); continue; }
   done++;

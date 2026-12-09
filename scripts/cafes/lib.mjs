@@ -104,3 +104,21 @@ export const HANOI_BOX = { minLat: 20.85, maxLat: 21.2, minLng: 105.65, maxLng: 
 export function inHanoi(p) {
   return p.lat >= HANOI_BOX.minLat && p.lat <= HANOI_BOX.maxLat && p.lng >= HANOI_BOX.minLng && p.lng <= HANOI_BOX.maxLng;
 }
+
+// Tâm gần đúng của quận cũ và bán kính chấp nhận (mét, đã cộng dư). Dùng để loại kết quả
+// trùng tên phố ở quận khác, ví dụ "Trần Phú" ở Ba Đình với "Trần Phú" ở Hà Đông.
+export const DISTRICTS = {
+  'Hoàn Kiếm': { lat: 21.0285, lng: 105.852, r: 3500 },
+  'Ba Đình': { lat: 21.035, lng: 105.827, r: 4500 },
+  'Đống Đa': { lat: 21.013, lng: 105.825, r: 4500 },
+  'Hai Bà Trưng': { lat: 21.006, lng: 105.858, r: 4500 },
+  'Tây Hồ': { lat: 21.068, lng: 105.818, r: 5500 },
+  'Cầu Giấy': { lat: 21.031, lng: 105.795, r: 4500 },
+  'Long Biên': { lat: 21.045, lng: 105.89, r: 7000 },
+  'Bắc Từ Liêm': { lat: 21.07, lng: 105.76, r: 7000 },
+  'Hà Đông': { lat: 20.97, lng: 105.775, r: 6000 },
+};
+export function inDistrict(p, district) {
+  const d = DISTRICTS[district];
+  return !d || distanceM(p, d) <= d.r;
+}
