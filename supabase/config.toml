@@ -6,12 +6,13 @@ major_version = 17
 
 [db.seed]
 enabled = true
-sql_paths = ["./seed.sql"]
+# seed-demo.sql: quán MẪU để thử app. Bỏ dòng này và xoá dữ liệu demo khi có dữ liệu thật.
+sql_paths = ["./seed.sql", "./seed-demo.sql"]
 
 [auth]
 site_url = "http://localhost:8081"
 additional_redirect_urls = ["vivu://", "http://localhost:5173"]
 
 [auth.email]
-enable_signup = true
+enabled = true
 enable_confirmations = false

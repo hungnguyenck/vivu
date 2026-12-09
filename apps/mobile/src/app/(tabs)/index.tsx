@@ -12,7 +12,7 @@ import { CategoryRow } from '@/components/category-row';
 import { MapView } from '@/components/map-view';
 import { PlaceCard } from '@/components/place-card';
 import { SearchBar } from '@/components/search-bar';
-import { useCurrentLocation } from '@/lib/location';
+import { setBrowseHanoi, useCurrentLocation } from '@/lib/location';
 import { useNearbyPlaces } from '@/lib/places';
 import { colors, layout, radius, spacing } from '@/theme';
 
@@ -28,7 +28,7 @@ export default function HomeScreen() {
   const locale: Locale = i18n.language === 'en' ? 'en' : 'vi';
   const { width } = useWindowDimensions();
   const isDesktop = width >= layout.desktopBreakpoint;
-  const { coords } = useCurrentLocation();
+  const { coords, isFallback } = useCurrentLocation();
   const [kind, setKind] = useState<PlaceKind | null>(null);
   const [query, setQuery] = useState('');
 
@@ -91,7 +91,14 @@ export default function HomeScreen() {
           </AppText>
         </Pressable>
       ) : places.length === 0 ? (
-        <AppText muted>{t('home.noPlaces')}</AppText>
+        <View style={{ gap: spacing.sm }}>
+          <AppText muted>{t('home.noPlaces')}</AppText>
+          {!isFallback && !query && (
+            <Pressable onPress={() => setBrowseHanoi(true)}>
+              <AppText style={{ color: colors.primary, fontWeight: '600' }}>{t('home.browseHanoi')}</AppText>
+            </Pressable>
+          )}
+        </View>
       ) : (
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.cards}>
           {places.map((p) => (

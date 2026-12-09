@@ -1,0 +1,75 @@
+name: Deploy
+
+# Chạy khi merge vào main, hoặc bấm "Run workflow" trong tab Actions.
+# Cấu hình trong Settings → Secrets and variables → Actions (xem README, mục "Chạy demo"):
+#   Secrets:   SUPABASE_ACCESS_TOKEN, CLOUDFLARE_API_TOKEN
+#   Variables: SUPABASE_PROJECT_REF, SUPABASE_URL, SUPABASE_ANON_KEY, MAP_STYLE_URL, CLOUDFLARE_ACCOUNT_ID
+# Thiếu biến của phần nào thì bỏ qua phần đó, không báo lỗi.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  database:
+    name: Supabase (migration + seed)
+    if: ${{ vars.SUPABASE_PROJECT_REF != '' }}
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Xem trước migration sẽ chạy
+        run: npx -y supabase@3.5.0 db push --remote="${{ vars.SUPABASE_PROJECT_REF }}" --include-seed --dry-run --yes
+      - name: Chạy migration và seed
+        run: npx -y supabase@3.5.0 db push --remote="${{ vars.SUPABASE_PROJECT_REF }}" --include-seed --yes
+
+  web:
+    name: Web và CMS (Cloudflare Pages)
+    needs: database
+    # Vẫn chạy khi bước database bị bỏ qua vì chưa cấu hình, nhưng không chạy khi nó lỗi.
+    if: ${{ !cancelled() && needs.database.result != 'failure' && vars.CLOUDFLARE_ACCOUNT_ID != '' }}
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+      APP_PROJECT: ${{ vars.PAGES_APP_PROJECT || 'vivu-app' }}
+      CMS_PROJECT: ${{ vars.PAGES_CMS_PROJECT || 'vivu-cms' }}
+      # Khoá công khai, nằm sẵn trong app. Không đặt service_role ở đây.
+      EXPO_PUBLIC_SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+      EXPO_PUBLIC_SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+      EXPO_PUBLIC_MAP_STYLE_URL: ${{ vars.MAP_STYLE_URL }}
+      VITE_SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+      VITE_SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
+      EXPO_OFFLINE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run build:web
+      - run: npm run build:cms
+      - name: Tạo project Pages nếu chưa có
+        run: |
+          npx -y wrangler@4 pages project create "$APP_PROJECT" --production-branch main || true
+          npx -y wrangler@4 pages project create "$CMS_PROJECT" --production-branch main || true
+      - name: Đưa web app lên
+        run: npx -y wrangler@4 pages deploy apps/mobile/dist --project-name "$APP_PROJECT" --branch main --commit-dirty=true
+      - name: Đưa CMS lên
+        run: npx -y wrangler@4 pages deploy apps/cms/dist --project-name "$CMS_PROJECT" --branch main --commit-dirty=true
+      - name: Địa chỉ
+        run: |
+          echo "### Đã đưa lên" >> "$GITHUB_STEP_SUMMARY"
+          echo "- App web: https://$APP_PROJECT.pages.dev" >> "$GITHUB_STEP_SUMMARY"
+          echo "- CMS: https://$CMS_PROJECT.pages.dev" >> "$GITHUB_STEP_SUMMARY"
+          echo "Nếu tên đã có người dùng, Cloudflare thêm đuôi vào địa chỉ: xem đúng địa chỉ ở dòng Deployment complete phía trên hoặc trong Cloudflare → Workers & Pages." >> "$GITHUB_STEP_SUMMARY"

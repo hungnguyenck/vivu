@@ -19,6 +19,7 @@ const vi = {
     friendsPhotos: 'Ảnh bạn bè',
     inbox: 'Tin nhắn',
     noPlaces: 'Chưa có quán nào quanh đây',
+    browseHanoi: 'Xem thử quanh Hồ Gươm, Hà Nội →',
   },
   categories: {
     all: 'Tất cả',
@@ -40,11 +41,20 @@ const vi = {
     invite: 'Rủ bạn',
     checkIn: 'Check-in',
   },
+  map: {
+    expoGoTitle: 'Bản đồ chưa có trong Expo Go',
+    expoGoBody: 'Có {{count}} quán quanh đây. Mở bản web hoặc bản dev build để xem bản đồ.',
+  },
   auth: {
     title: 'Đăng nhập Vivu',
     emailPlaceholder: 'Email của bạn',
     sendLink: 'Gửi link đăng nhập',
     linkSent: 'Đã gửi link, mở email để đăng nhập.',
+    sendCode: 'Gửi mã đăng nhập',
+    codeSent: 'Đã gửi mã 6 số tới email. Nhập mã dưới đây, hoặc bấm link trong email nếu đang dùng web.',
+    codePlaceholder: 'Mã 6 số',
+    verify: 'Đăng nhập',
+    signedIn: 'Đã đăng nhập.',
   },
   screens: {
     mapIntro: 'Bản đồ toàn quốc, tìm quanh đây 1, 3, 5 km.',

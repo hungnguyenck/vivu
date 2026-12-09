@@ -44,4 +44,13 @@ for f in "$SUPA"/tests/*.test.sql; do
   "${PSQL[@]}" -o /dev/null -f "$f"
 done
 
+# Dữ liệu demo nạp sau test lõi (test lõi cần DB trống), chạy hai lần để chắc không trùng.
+echo "→ seed-demo.sql"
+"${PSQL[@]}" -o /dev/null -f "$SUPA/seed-demo.sql"
+"${PSQL[@]}" -o /dev/null -f "$SUPA/seed-demo.sql"
+for f in "$SUPA"/tests/*.demo.sql; do
+  echo "  · $(basename "$f")"
+  "${PSQL[@]}" -o /dev/null -f "$f"
+done
+
 echo "✓ Migration và test SQL đều qua"

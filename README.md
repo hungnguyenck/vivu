@@ -18,39 +18,78 @@ Cần Node 22 (`nvm use`).
 ```bash
 npm install
 npm run web        # app trên trình duyệt, http://localhost:8081
-npm run mobile     # app trên máy thật hoặc giả lập (cần dev build, xem dưới)
+npm run mobile     # app trên điện thoại qua Expo Go (bản đồ cần dev build, xem dưới)
 npm run cms        # trang quản trị, http://localhost:5173
 ```
 
-Chưa có file `.env` thì app chạy **chế độ demo** với 3 quán mẫu quanh Hồ Gươm, có dải báo “Chế độ demo” ở đầu màn hình. CMS cần Supabase thật mới dùng được.
+Chưa có file `.env` thì app chạy **chế độ xem giao diện** với 3 quán mẫu có sẵn trong mã, có dải báo ở đầu màn hình. Muốn thử với Supabase thật, xem mục “Chạy demo”.
 
-### Bản đồ trên điện thoại
+## Chạy demo (không cần cài gì trên máy)
 
-App dùng `@maplibre/maplibre-react-native`, là thư viện native, nên **không chạy trong Expo Go**. Cần dev build:
+GitHub Actions tự chạy migration lên Supabase và đưa web app, CMS lên Cloudflare Pages mỗi lần merge vào `main` (file `.github/workflows/deploy.yml`). Chỉ cần điền khoá một lần.
+
+### 1. Lấy khoá
+
+| Lấy ở đâu | Tên | Ghi chú |
+| --- | --- | --- |
+| Supabase → Project Settings → General | Project ID (ví dụ `abcd…xyz`) | Là `SUPABASE_PROJECT_REF` |
+| Supabase → Project Settings → API | Project URL, khoá `anon` `public` | Khoá công khai, nằm sẵn trong app |
+| Supabase → Account (avatar) → Access Tokens → Generate | Access token | **Bí mật**, chỉ dán vào GitHub Secrets |
+| MapTiler → API keys | Key | Ghép thành `https://api.maptiler.com/maps/streets-v2/style.json?key=<KEY>`. Nên giới hạn key theo tên miền `*.pages.dev` |
+| Cloudflare → bảng điều khiển, cột phải | Account ID | |
+| Cloudflare → My Profile → API Tokens → Create Token → mẫu “Edit Cloudflare Workers” | API token | **Bí mật**. Cần quyền Account › Cloudflare Pages › Edit |
+
+### 2. Dán vào GitHub
+
+Repo → Settings → Secrets and variables → Actions.
+
+- Tab **Secrets**: `SUPABASE_ACCESS_TOKEN`, `CLOUDFLARE_API_TOKEN`.
+- Tab **Variables**: `SUPABASE_PROJECT_REF`, `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `MAP_STYLE_URL`, `CLOUDFLARE_ACCOUNT_ID`.
+
+Rồi merge PR, hoặc vào tab Actions → Deploy → Run workflow. Khoảng 5 phút sau, trang tóm tắt của lần chạy ghi địa chỉ web app và CMS (mặc định `vivu-app.pages.dev`, `vivu-cms.pages.dev`; nếu tên đã có người dùng thì Cloudflare thêm đuôi).
+
+### 3. Cài đặt đăng nhập trong Supabase
+
+1. Authentication → URL Configuration: **Site URL** là địa chỉ web app; **Redirect URLs** thêm địa chỉ CMS và `vivu://**`.
+2. Authentication → Emails → Templates → **Magic Link**: thêm dòng `Mã đăng nhập: {{ .Token }}` vào nội dung. App trên điện thoại đăng nhập bằng mã này.
+3. Email mặc định của Supabase chỉ gửi vài thư mỗi giờ, đủ để thử. Khi mở cho người khác dùng thì nối SMTP riêng (Resend, Brevo...).
+
+### 4. Thử
+
+- Mở địa chỉ web app trên máy tính hoặc điện thoại. Có sẵn 14 quán và spot **mẫu** (Hà Nội, TP.HCM, Đà Nẵng) từ `supabase/seed-demo.sql`. Ở xa Hà Nội thì bấm “Xem thử quanh Hồ Gươm”.
+- Đăng nhập bằng email trong app, rồi cấp quyền admin cho chính mình (Supabase → SQL Editor):
+  ```sql
+  update public.profiles set role = 'admin'
+  where id = (select id from auth.users where email = '<email-của-bạn>');
+  ```
+- Mở CMS, đăng nhập cùng email đó.
+
+Khi có dữ liệu thật, xoá dữ liệu mẫu bằng `delete from public.places where slug like 'demo-%';` và bỏ `./seed-demo.sql` trong `supabase/config.toml`.
+
+### Chạy trên điện thoại bằng Expo Go
+
+Cần Node 22 trên máy tính và app Expo Go trên điện thoại (cùng mạng wifi).
+
+```bash
+git clone https://github.com/hungnguyenck/vivu && cd vivu
+npm install
+cp apps/mobile/.env.example apps/mobile/.env   # điền URL, anon key, MAP_STYLE_URL
+npm run mobile                                  # quét mã QR bằng Expo Go (Android) hoặc Camera (iPhone)
+```
+
+Expo Go không có mã native của MapLibre nên chỗ bản đồ hiện khung báo; phần còn lại dùng bình thường. Muốn có bản đồ trên điện thoại thì cần dev build (cần tài khoản Apple Developer cho iPhone):
 
 ```bash
 cd apps/mobile
-npx expo prebuild
-npx expo run:ios       # hoặc run:android
+npx expo run:android          # hoặc: npx eas build --profile development
 ```
 
-Hoặc dùng EAS Build: `npx eas build --profile development`.
+### Tự chạy migration từ máy (không bắt buộc)
 
-## Nối Supabase
-
-1. Tạo project Supabase (region Singapore cho gần Việt Nam).
-2. Áp migration và seed:
-   ```bash
-   npx supabase login
-   npx supabase link --project-ref <project-ref>
-   npx supabase db push --include-seed
-   ```
-3. Copy `apps/mobile/.env.example` thành `apps/mobile/.env`, và `apps/cms/.env.example` thành `apps/cms/.env`. Điền URL và anon key (Project Settings → API). **Không** dùng service_role key ở app hay CMS.
-4. Bật đăng nhập email (Authentication → Providers → Email). Thêm `vivu://` và URL CMS vào Redirect URLs.
-5. Cấp quyền admin cho tài khoản quản trị (SQL Editor):
-   ```sql
-   update public.profiles set role = 'admin' where id = (select id from auth.users where email = '<email-admin>');
-   ```
+```bash
+npx supabase@3.5.0 login
+npx supabase@3.5.0 db push --remote=<project-ref> --include-seed
+```
 
 ## Tài khoản cần tạo
 
