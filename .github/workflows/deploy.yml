@@ -120,25 +120,35 @@ jobs:
       APP_URL: ${{ needs.web.outputs.app_url }}
       CMS_URL: ${{ needs.web.outputs.cms_url }}
     steps:
-      - name: Site URL, Redirect URLs và mẫu email có mã đăng nhập
+      - name: Site URL và Redirect URLs
         run: |
           if [ -z "$SUPABASE_ACCESS_TOKEN" ]; then echo "::warning::Chưa có secret SUPABASE_ACCESS_TOKEN"; exit 0; fi
-          node > body.json <<'JS'
-          const app = process.env.APP_URL, cms = process.env.CMS_URL;
+          node -e 'const a=process.env.APP_URL,c=process.env.CMS_URL;console.log(JSON.stringify({site_url:a,uri_allow_list:[a+"/**",c+"/**","vivu://**","exp://**"].join(",")}))' > urls.json
+          code=$(curl -sS -o resp.txt -w '%{http_code}' -X PATCH "https://api.supabase.com/v1/projects/$SUPABASE_PROJECT_REF/config/auth" \
+            -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" -H "Content-Type: application/json" --data @urls.json)
+          if [ "${code:0:1}" != 2 ]; then echo "::error::Supabase trả $code: $(head -c 500 resp.txt)"; exit 1; fi
+          echo "- Đăng nhập: Site URL $APP_URL, Redirect URLs có CMS và app" >> "$GITHUB_STEP_SUMMARY"
+      - name: Mẫu email có mã đăng nhập (cần SMTP riêng)
+        run: |
+          if [ -z "$SUPABASE_ACCESS_TOKEN" ]; then exit 0; fi
+          node > mail.json <<'JS'
           const mail = (title) => `<h2>${title}</h2>
           <p>Mã đăng nhập: <strong style="font-size:22px;letter-spacing:3px">{{ .Token }}</strong></p>
           <p>Nhập mã này trong app. Hoặc bấm <a href="{{ .ConfirmationURL }}">vào đây</a> để đăng nhập trên trình duyệt.</p>
           <p>Mã hết hạn sau 1 giờ. Không phải bạn yêu cầu thì bỏ qua thư này.</p>`;
           console.log(JSON.stringify({
-            site_url: app,
-            uri_allow_list: [app + '/**', cms + '/**', 'vivu://**', 'exp://**'].join(','),
             mailer_subjects_magic_link: 'Mã đăng nhập Vivu: {{ .Token }}',
             mailer_templates_magic_link_content: mail('Đăng nhập Vivu'),
             mailer_subjects_confirmation: 'Mã đăng nhập Vivu: {{ .Token }}',
             mailer_templates_confirmation_content: mail('Chào mừng đến Vivu'),
           }));
           JS
-          curl -fsS -X PATCH "https://api.supabase.com/v1/projects/$SUPABASE_PROJECT_REF/config/auth" \
-            -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" -H "Content-Type: application/json" \
-            --data @body.json -o /dev/null
-          echo "- Đăng nhập: Site URL $APP_URL, đã thêm CMS và app vào Redirect URLs, email có mã đăng nhập" >> "$GITHUB_STEP_SUMMARY"
+          code=$(curl -sS -o resp.txt -w '%{http_code}' -X PATCH "https://api.supabase.com/v1/projects/$SUPABASE_PROJECT_REF/config/auth" \
+            -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" -H "Content-Type: application/json" --data @mail.json)
+          if [ "${code:0:1}" != 2 ]; then
+            # Supabase chỉ cho sửa mẫu email khi đã nối SMTP riêng. Chưa có thì đăng nhập bằng link trên web vẫn chạy.
+            echo "::warning::Chưa đổi được mẫu email (Supabase trả $code: $(head -c 300 resp.txt)). Nối SMTP riêng rồi chạy lại Deploy."
+            echo "- Mẫu email chưa đổi được: cần nối SMTP riêng (README, mục Chạy demo)" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          echo "- Email đăng nhập có mã 6 số" >> "$GITHUB_STEP_SUMMARY"

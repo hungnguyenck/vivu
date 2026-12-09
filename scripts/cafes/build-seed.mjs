@@ -34,6 +34,18 @@ const places = [];
 const labels = [];
 const skipped = [];
 const seen = new Set();
+// Nhiều quán cùng lấy toạ độ giữa phố thì trùng một điểm, ghim chồng lên nhau không bấm được.
+// Toả các điểm trùng ra quanh điểm gốc, mỗi điểm cách nhau khoảng 20 m.
+const stacked = new Map();
+function spread(lat, lng) {
+  const key = `${lat},${lng}`;
+  const k = stacked.get(key) ?? 0;
+  stacked.set(key, k + 1);
+  if (k === 0) return [lat, lng];
+  const r = 20 * Math.sqrt(k);
+  const a = k * 2.39996;
+  return [lat + (r * Math.cos(a)) / 111320, lng + (r * Math.sin(a)) / (111320 * Math.cos((lat * Math.PI) / 180))];
+}
 
 for (const row of rows) {
   const g = geo.get(row.id);
@@ -47,7 +59,8 @@ for (const row of rows) {
   seen.add(slug);
   const menu = row.menu && row.menu.toLowerCase() !== 'chưa rõ' ? row.menu : '';
   const description = menu ? `Đồ uống, món: ${menu}.` : null;
-  places.push(`  (${q(slug)}, ${q(name)}, ${q(address)}, ${q(description)}, ${Number(g.lat)}, ${Number(g.lng)}, ${q(g.precision)})`);
+  const [lat, lng] = spread(Number(g.lat), Number(g.lng));
+  places.push(`  (${q(slug)}, ${q(name)}, ${q(address)}, ${q(description)}, ${lat.toFixed(6)}, ${lng.toFixed(6)}, ${q(g.precision)})`);
   for (const l of labelsFor(row)) {
     labels.push(`  (${q(slug)}, ${q(l.key)}, ${l.confirmed}, ${l.confirmed ? 5 : 2}, ${l.confirmed ? 5 : 2})`);
   }
