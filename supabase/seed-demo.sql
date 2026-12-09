@@ -1,4 +1,5 @@
--- Dữ liệu DEMO: quán và spot MẪU để thử app trước khi có dữ liệu thật.
+-- Dữ liệu DEMO: quán ăn và spot MẪU để thử app trước khi có dữ liệu thật.
+-- Quán cafe Hà Nội đã có dữ liệu thật trong seed-hanoi-cafes.sql nên không còn cafe mẫu ở Hà Nội.
 -- Tên có chữ "(mẫu)", slug bắt đầu bằng "demo-". Không phải quán thật đã kiểm chứng.
 -- Gỡ toàn bộ khi có dữ liệu thật:
 --   delete from public.places where slug like 'demo-%';
@@ -6,10 +7,6 @@
 
 with v(slug, name, kind, lat, lng, address, city, price, verified, hours, best_time, labels) as (
   values
-  ('demo-cafe-specialty-ngo-huyen', 'Cafe Specialty Ngõ Huyện (mẫu)', 'cafe', 21.0298, 105.8489, 'Ngõ Huyện, Hoàn Kiếm', 'Hà Nội', '50k_150k', true, 'day', null, '{specialty,work,quiet,wifi,outlets}'),
-  ('demo-cafe-trung-hang-gai', 'Cà phê trứng Hàng Gai (mẫu)', 'cafe', 21.0327, 105.8505, 'Hàng Gai, Hoàn Kiếm', 'Hà Nội', 'under_50k', false, 'day', null, '{egg_coffee,phin,cozy,photo}'),
-  ('demo-rooftop-ho-guom', 'Rooftop nhìn Hồ Gươm (mẫu)', 'cafe', 21.0291, 105.8531, 'Đinh Tiên Hoàng, Hoàn Kiếm', 'Hà Nội', '50k_150k', false, 'late', null, '{view,date,photo,aircon}'),
-  ('demo-cafe-sach-pho-hue', 'Cafe sách Phố Huế (mẫu)', 'cafe', 21.0168, 105.8510, 'Phố Huế, Hai Bà Trưng', 'Hà Nội', '50k_150k', false, 'day', null, '{quiet,work,wifi,outlets,aircon}'),
   ('demo-pho-bo-bat-dan', 'Phở bò gia truyền Bát Đàn (mẫu)', 'eatery', 21.0335, 105.8466, 'Bát Đàn, Hoàn Kiếm', 'Hà Nội', 'under_50k', false, 'pho', null, '{local_specialty,street_food,motorbike_parking}'),
   ('demo-bun-cha-hang-manh', 'Bún chả Hàng Mành (mẫu)', 'eatery', 21.0326, 105.8478, 'Hàng Mành, Hoàn Kiếm', 'Hà Nội', 'under_50k', false, 'lunch', null, '{local_specialty,street_food,group}'),
   ('demo-oc-dem-ta-hien', 'Ốc đêm Tạ Hiện (mẫu)', 'eatery', 21.0350, 105.8517, 'Tạ Hiện, Hoàn Kiếm', 'Hà Nội', '50k_150k', false, 'night', null, '{late_night,street_food,group}'),
@@ -37,10 +34,6 @@ select count(*) from ins;
 insert into public.place_labels (place_id, label_id, confirmed, agree_weight, total_weight)
 select p.id, l.id, true, 5, 5
 from (values
-  ('demo-cafe-specialty-ngo-huyen', '{specialty,work,quiet,wifi,outlets}'::text[]),
-  ('demo-cafe-trung-hang-gai', '{egg_coffee,phin,cozy,photo}'),
-  ('demo-rooftop-ho-guom', '{view,date,photo,aircon}'),
-  ('demo-cafe-sach-pho-hue', '{quiet,work,wifi,outlets,aircon}'),
   ('demo-pho-bo-bat-dan', '{local_specialty,street_food,motorbike_parking}'),
   ('demo-bun-cha-hang-manh', '{local_specialty,street_food,group}'),
   ('demo-oc-dem-ta-hien', '{late_night,street_food,group}'),
@@ -53,7 +46,7 @@ from (values
   ('demo-spot-my-khe', '{sunrise,free_entry,photo,outdoor}')
 ) as x(slug, keys)
 join public.places p on p.slug = x.slug
-join public.labels l on l.key = any (x.keys)
+join public.labels l on l.key = any (x.keys::text[])
 on conflict (place_id, label_id) do nothing;
 
 -- Giờ mở cửa theo kiểu quán. Spot không có giờ.
@@ -66,8 +59,6 @@ join (values
   ('dinner', '11:00', '22:00'), ('bar', '18:00', '02:00')
 ) as h(kind, opens, closes) on true
 join (values
-  ('demo-cafe-specialty-ngo-huyen', 'day'), ('demo-cafe-trung-hang-gai', 'day'), ('demo-rooftop-ho-guom', 'late'),
-  ('demo-cafe-sach-pho-hue', 'day'), ('demo-pho-bo-bat-dan', 'pho'), ('demo-bun-cha-hang-manh', 'lunch'),
   ('demo-oc-dem-ta-hien', 'night'), ('demo-bistro-nha-tho', 'dinner'), ('demo-bar-bia-thu-cong', 'bar'),
   ('demo-kem-trang-tien', 'late'), ('demo-cafe-specialty-quan-1', 'day')
 ) as m(slug, kind) on m.slug = p.slug and m.kind = h.kind

@@ -6,8 +6,9 @@ major_version = 17
 
 [db.seed]
 enabled = true
-# seed-demo.sql: quán MẪU để thử app. Bỏ dòng này và xoá dữ liệu demo khi có dữ liệu thật.
-sql_paths = ["./seed.sql", "./seed-demo.sql"]
+# seed-demo.sql: quán ăn và spot MẪU để thử app, bỏ khi có dữ liệu thật.
+# seed-hanoi-cafes.sql: list cafe Hà Nội thật, sinh từ supabase/data bằng scripts/cafes.
+sql_paths = ["./seed.sql", "./seed-demo.sql", "./seed-hanoi-cafes.sql"]
 
 [auth]
 site_url = "http://localhost:8081"

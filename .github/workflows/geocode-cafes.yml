@@ -1,0 +1,50 @@
+name: Tìm toạ độ quán
+
+# Tìm toạ độ cho list quán trong supabase/data bằng Nominatim (OpenStreetMap), sinh lại
+# supabase/seed-hanoi-cafes.sql rồi commit vào chính nhánh đó. Chỉ tìm dòng mới hoặc dòng đổi địa chỉ.
+on:
+  push:
+    paths:
+      - supabase/data/hanoi-cafes.csv
+      - scripts/cafes/geocode.mjs
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Tìm lại toàn bộ, kể cả dòng đã có toạ độ
+        type: boolean
+        default: false
+
+concurrency:
+  group: geocode-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  geocode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Tìm toạ độ (1 yêu cầu mỗi giây)
+        run: node scripts/cafes/geocode.mjs ${{ inputs.force && '--force' || '' }}
+      - name: Sinh seed SQL
+        run: node scripts/cafes/build-seed.mjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit kết quả
+        run: |
+          git add supabase/data/hanoi-cafes-geo.csv supabase/seed-hanoi-cafes.sql
+          if git diff --cached --quiet; then echo "Không có gì mới"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Cập nhật toạ độ quán và seed-hanoi-cafes.sql"
+          for i in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep 5
+          done
+          exit 1

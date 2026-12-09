@@ -1,0 +1,401 @@
+id,name,category,menu_type,work,outdoor,hidden,district,address,menu,beans
+1,186 Coffee Roasters Hồng Phúc,Specialty,Specialty,Có dấu hiệu,Chưa rõ,Có,Ba Đình,"28 Hồng Phúc, Ba Đình","cà phê rang tại chỗ, affogato, kombucha",Chưa rõ xuất xứ
+2,All Day Coffee,Specialty,Specialty,Có dấu hiệu,Chưa rõ,Dễ thấy,Ba Đình,"55 Hàng Bún, Ba Đình","V60, cà phê trứng/muối/dừa, bánh, brunch",Chưa rõ xuất xứ
+3,Aramour Coffee Roasters,Specialty,Specialty,Có dấu hiệu,Có,Chưa rõ,Ba Đình,"9 ngõ Hàng Bún, Ba Đình","pour-over, matcha, chai, bánh",Chưa rõ xuất xứ
+4,Blackbird Coffee Đặng Dung,Specialty,Specialty,Có dấu hiệu,Có dấu hiệu,Dễ thấy,Ba Đình,"11A Đặng Dung, Ba Đình","espresso, eggpresso, bạc xỉu, hand-brew",Đã thấy hạt Việt
+5,Gasfein Coffee Shop,Specialty,Specialty,Có,Có,Chưa rõ,Ba Đình,"46 Hàng Bún, Ba Đình","americano hạt Ethiopia/Colombia, cà phê dừa, cà phê muối, trà, matcha",Đã thấy hạt quốc tế
+6,Kafeville,Specialty,Specialty,Chưa rõ,Có,Dễ thấy,Ba Đình,"23 Yên Ninh, Ba Đình","V60, pour-over, Chemex, AeroPress, espresso",Việt Nam + quốc tế
+7,Kafeville Trần Huy Liệu,Specialty,Specialty,Không phù hợp,Hạn chế,Có,Ba Đình,"101 B3 tập thể Giảng Võ, Trần Huy Liệu","cà phê rang riêng, matcha latte, waffle",Chưa rõ xuất xứ
+8,Kohibito Coffee Roastery,Specialty,Specialty,Chưa rõ,Chưa rõ,Có,Ba Đình,"ngách 84/2 Ngọc Khánh, Ba Đình","cold brew, nhiều loại hạt, rang tại chỗ",Chưa rõ xuất xứ
+9,Off Street Fine Coffee,Specialty,Specialty,Có,Có,Có,Ba Đình,"7 ngõ Yên Thành, Cửa Bắc, Ba Đình","espresso, filter, cà phê Ethiopia",Đã thấy hạt quốc tế
+10,Sóng Sánh Café & Roastery,Specialty,Specialty,Chưa rõ,Chưa rõ,Chưa rõ,Ba Đình,"Tầng 1-2, 48 Ngọc Hà, Ba Đình","phin kem muối, cold brew, espresso, rang tại chỗ",Chưa rõ xuất xứ
+11,Tranquil Books & Coffee - 18B Nguyễn Biểu,Specialty,Specialty,Có,Có,Chưa rõ,Ba Đình,"18B Nguyễn Biểu, Ba Đình","cà phê, trà Anh, matcha, kombucha, bánh",Chưa rõ xuất xứ
+12,Triple Shot Specialty Coffee,Specialty,Specialty,Có dấu hiệu,Chưa rõ,Có,Ba Đình,"104/A1 Lạc Chính, Ba Đình","pour-over, espresso, triple shot theo hạt chọn",Việt Nam + quốc tế
+13,Uncle D Coffee - Cafe & Roastery,Specialty,Specialty,Chưa rõ,Chưa rõ,Chưa rõ,Ba Đình,"41 Nghĩa Dũng, Ba Đình","cold brew, rang tại chỗ",Chưa rõ xuất xứ
+14,Untitled Espresso Bar,Specialty,Specialty,Có dấu hiệu,Có,Có,Ba Đình,"77 ngõ 84 Ngọc Khánh, Giảng Võ","pour-over, espresso, latte, matcha, rang nhạt",Đã thấy hạt quốc tế
+15,Trong Cafe Ngoại Giao Đoàn,Specialty,Specialty,Có,Chưa rõ,Chưa rõ,Bắc Từ Liêm,"BT5-28 khu Ngoại Giao Đoàn, Xuân Đỉnh","cold drip chanh, espresso, dirty latte, xay hạt tại chỗ",Chưa rõ xuất xứ
+16,1:16 Fine Coffee,Specialty,Specialty,Chưa rõ,Chưa rõ,Có,Cầu Giấy,"cuối ngõ 234 Hoàng Quốc Việt, Cầu Giấy","specialty, hạt từ nhiều nhà rang, matcha",Chưa rõ xuất xứ
+17,Human:made Specialty Coffee & Roastery,Specialty,Specialty,Có dấu hiệu,Chưa rõ,Chưa rõ,Cầu Giấy,"119 Nguyễn Vĩnh Bảo, Cầu Giấy","pour-over, latte, rang tại chỗ",Chưa rõ xuất xứ
+18,JIDAI by Cerenote Coffee,Specialty,Specialty,Có,Có dấu hiệu,Chưa rõ,Cầu Giấy,20 ngõ 165 Cầu Giấy,"cà phê pha tay, matcha, cheesecake",Chưa rõ xuất xứ
+19,Tue My Roastery,Specialty,Specialty,Có dấu hiệu,Có,Có,Cầu Giấy,"29 ngõ 67 Đỗ Quang, Cầu Giấy","cà phê rang riêng, đồ uống đa dạng",Chưa rõ xuất xứ
+20,8am Coffee & Roastery,Specialty,Specialty,Có,Có,Có,Hai Bà Trưng,"34 Tăng Bạt Hổ, Hai Bà Trưng","pour-over, phin, cold brew, cà phê muối",Đã thấy hạt quốc tế
+21,Brobusta Coffee Stand,Specialty,Specialty,Có dấu hiệu,Chưa rõ,Chưa rõ,Hai Bà Trưng,"14 Hàng Chuối, Hai Bà Trưng","pour-over, matcha latte",Đã thấy hạt Việt
+22,MONO Coffee Lab Hồ Xuân Hương,Specialty,Specialty,Có dấu hiệu,Có,Dễ thấy,Hai Bà Trưng,"3 Hồ Xuân Hương, Hai Bà Trưng","pour-over, espresso, matcha, bánh",Chưa rõ xuất xứ
+23,Ta Cà Phê 3 (Roastery),Specialty,Specialty,Chưa rõ,Hạn chế,Dễ thấy,Hai Bà Trưng,"20 Lò Đúc, Hai Bà Trưng","hand-brew, phin, cà phê sữa chua",Đã thấy hạt Việt
+24,The Berryfield Coffee Co.,Specialty,Specialty,Không phù hợp,Hạn chế,Chưa rõ,Hai Bà Trưng,"10B Nguyễn Chế Nghĩa, Cửa Nam","pour-over, espresso, cold brew chanh, moka pot",Việt Nam + quốc tế
+25,Third Wave Roastery,Specialty,Specialty,Chưa rõ,Chưa rõ,Chưa rõ,Hai Bà Trưng,"17 Yết Kiêu, Hai Bà Trưng","pour-over/filter, espresso, cà phê trứng, rang tại chỗ",Việt Nam + quốc tế
+26,1428 Specialty Coffee,Specialty,Specialty,Chưa rõ,Có,Chưa rõ,Hoàn Kiếm,"Tầng 2, 11A Hàng Khay, Hoàn Kiếm","pour-over, matcha latte",Chưa rõ xuất xứ
+27,ACID8 Specialty Coffee,Specialty,Specialty,Có,Chưa rõ,Chưa rõ,Hoàn Kiếm,"34 Xóm Hà Hồi, Cửa Nam","hand-brew, espresso, đen/nâu/bạc xỉu",Việt Nam + quốc tế
+28,All Beans Coffee Roasters,Specialty,Specialty,Có dấu hiệu,Hạn chế,Dễ thấy,Hoàn Kiếm,"47 Hàm Long, Hoàn Kiếm","pour-over single origin, cappuccino, cà phê muối",Đã thấy hạt quốc tế
+29,Black Market coffee space,Specialty,Specialty,Chưa rõ,Có,Có,Hoàn Kiếm,"21 Phan Bội Châu, Cửa Nam","pour-over, cold brew, espresso, matcha",Chưa rõ xuất xứ
+30,Blackbird Coffee,Specialty,Specialty,Có,Có,Dễ thấy,Hoàn Kiếm,"63B Lãn Ông, Hoàn Kiếm","pour-over, cold brew, phin, eggpresso, cà phê trứng",Việt Nam + quốc tế
+31,Bright Eyes Coffee,Specialty,Specialty,Chưa rõ,Có dấu hiệu,Có,Hoàn Kiếm,"18 ngõ 3B Đặng Thái Thân, Hoàn Kiếm","pour-over, cold brew quất, chọn hạt",Chưa rõ xuất xứ
+32,C.O.C Legacy Specialty Coffee,Specialty,Specialty,Chưa rõ,Không,"Kín lối, nổi tiếng",Hoàn Kiếm,"84 Hàng Bạc, Hoàn Kiếm","pour-over, phin, cà phê dừa, cà phê trứng",Đã thấy hạt Việt
+33,Donkey Coffee Roastery,Specialty,Specialty,Chưa rõ,Có,Có,Hoàn Kiếm,"37 ngõ 139 Chương Dương Độ, Hồng Hà","pour-over, espresso",Việt Nam + quốc tế
+34,Dream Beans Coffee Roastery,Specialty,Specialty,Chưa rõ,Hạn chế,Dễ thấy,Hoàn Kiếm,"79 Lý Nam Đế, Hoàn Kiếm","V60, phin, cà phê trứng, cà phê dừa, smoothie bowl",Đã thấy hạt Việt
+35,Full City Coffee Roaster,Specialty,Specialty,Chưa rõ,Chưa rõ,Chưa rõ,Hoàn Kiếm,"8B Phan Bội Châu, Cửa Nam","V60, slow bar",Việt Nam + quốc tế
+36,HOAffeine Hanoi,Specialty,Specialty,Có,Chưa rõ,Dễ thấy,Hoàn Kiếm,"26-28 Hàng Vải, Hoàn Kiếm","espresso, macchiato, cà phê Việt, cà phê muối, kombucha",Chưa rõ xuất xứ
+37,Habakuk Fine Coffee & Bistro,Specialty,Specialty,Có,Có,"Kín lối, nổi tiếng",Hoàn Kiếm,"4 ngõ Phan Huy Chú, Cửa Nam","V60/hand-drip, cold brew citrus, brunch, tiramisu",Chưa rõ xuất xứ
+38,Nâu Coffee Roasters Ngô Quyền,Specialty,Specialty,Có dấu hiệu,Có,Dễ thấy,Hoàn Kiếm,"46 Ngô Quyền, Hoàn Kiếm","cà phê rang riêng, R-bean kem",Đã thấy hạt Việt
+39,ORO Cafe,Specialty,Specialty,Chưa rõ,Có,Có,Hoàn Kiếm,"17 Trương Hán Siêu, Hoàn Kiếm","V60 hand drip (Ethiopia), espresso, matcha xoài, bánh",Đã thấy hạt quốc tế
+40,RAAW Coffee,Specialty,Specialty,Có,Có,Dễ thấy,Hoàn Kiếm,"15 Hàng Buồm, Hoàn Kiếm","pour-over, tasting flight, cà phê muối, cà phê dừa",Đã thấy hạt Việt
+41,Reo Ca Cà Phê,Specialty,Specialty,Không phù hợp,Có dấu hiệu,Có,Hoàn Kiếm,"23A ngõ Hội Vũ, Hoàn Kiếm","pour-over, espresso, oolong kem",Việt Nam + quốc tế
+42,Roastee Universe Specialty Coffee,Specialty,Specialty,Có dấu hiệu,Chưa rõ,Chưa rõ,Hoàn Kiếm,"46C Hàng Vải, Hoàn Kiếm","americano, specialty, bán hạt",Chưa rõ xuất xứ
+43,Room501 Coffee Roasters,Specialty,Specialty,Không phù hợp,Không,Chưa rõ,Hoàn Kiếm,"6A Lý Nam Đế, Hoàn Kiếm","filter, espresso, matcha latte",Đã thấy hạt quốc tế
+44,Soul Specialty Coffee,Specialty,Specialty,Có dấu hiệu,Hạn chế,Dễ thấy,Hoàn Kiếm,"12 Đường Thành, Hoàn Kiếm","pour-over, flat white, robusta, latte muối caramel",Đã thấy hạt Việt
+45,Still Color Café,Specialty,Specialty,Có dấu hiệu,Hạn chế,Chưa rõ,Hoàn Kiếm,"32 ngõ Thọ Xương, Hoàn Kiếm","V60, espresso, matcha",Việt Nam + quốc tế
+46,Sweet As Coffee Roasters Hàng Chĩnh,Specialty,Specialty,Chưa rõ,Chưa rõ,Dễ thấy,Hoàn Kiếm,"11-13 Hàng Chĩnh, Hoàn Kiếm","filter coffee, specialty, affogato",Chưa rõ xuất xứ
+47,Take it easy Coffee,Specialty,Specialty,Chưa rõ,Chưa rõ,Chưa rõ,Hoàn Kiếm,"2 Thợ Nhuộm, Hoàn Kiếm","filter coffee, specialty, cà phê muối, cold brew sấu, matcha",Chưa rõ xuất xứ
+48,The Swan Cafe & Pastries,Specialty,Specialty,Có dấu hiệu,Chưa rõ,Chưa rõ,Hoàn Kiếm,"7A Tôn Thất Thiệp, Hoàn Kiếm","cà phê specialty, matcha, bánh",Chưa rõ xuất xứ
+49,Tranquil Artisan Coffee,Specialty,Specialty,Chưa rõ,Chưa rõ,Có,Hoàn Kiếm,"08 Nguyễn Quang Bích, Hoàn Kiếm","cà phê thủ công, cà phê trứng, matcha",Chưa rõ xuất xứ
+50,VULAB Specialty Coffee,Specialty,Specialty,Có dấu hiệu,Có,Có,Hoàn Kiếm,"30B Xóm Hà Hồi, Cửa Nam","syphon, AeroPress, V60, phin, matcha latte",Việt Nam + quốc tế
+51,XLIII Specialty Coffee,Specialty,Specialty,Có dấu hiệu,Chưa rõ,Chưa rõ,Hoàn Kiếm,"Tầng 2, 2D Quang Trung, Hoàn Kiếm","pour-over, filter, Gesha",Đã thấy hạt quốc tế
+52,refined. Specialty Coffee @No Concept,Specialty,Specialty,Chưa rõ,Có,Có,Hoàn Kiếm,"Tầng 2 No Concept, 17 Nhà Thờ, Hoàn Kiếm","pour-over, phin, AeroPress, French press, cà phê muối",Việt Nam + quốc tế
+53,186 Coffee Roasters,Specialty,Specialty,Chưa rõ,Có,Có,Long Biên,"ngõ phố Trần Quốc Toản, Cửa Nam","V60, pour-over, flat white, matcha",Việt Nam + quốc tế
+54,186 Coffee Roasters Lake View,Specialty,Specialty,Có dấu hiệu,Có,Chưa rõ,Long Biên,"21 ngõ 2 Ngô Gia Khảm, Long Biên",cà phê rang riêng,Chưa rõ xuất xứ
+55,GiaLam Coffee Roaster,Specialty,Specialty,Có,Có dấu hiệu,Dễ thấy,Long Biên,"280 Ngọc Thụy, Long Biên","cà phê rang tại chỗ, latte, matcha earl grey",Chưa rõ xuất xứ
+56,Capella Coffee Roaster Hanoi,Specialty,Specialty,Có dấu hiệu,Có,Có,Tây Hồ,"49E Tô Ngọc Vân, Tây Hồ","filter, espresso, trà, bánh",Việt Nam + quốc tế
+57,D'codeS CES,Specialty,Specialty,Chưa rõ,Có,Có,Tây Hồ,"6 ngõ 5/2 Từ Hoa, Tây Hồ","hand brew, espresso, dirty latte, bán hạt",Chưa rõ xuất xứ
+58,Donkey Coffee Roastery Thụy Khuê,Specialty,Specialty,Chưa rõ,Có dấu hiệu,Có,Tây Hồ,"3/2 ngõ 199 Thụy Khuê, Tây Hồ","nhiều phương pháp pha, espresso",Chưa rõ xuất xứ
+59,HạtChin Coffee Roastery,Specialty,Specialty,Chưa rõ,Chưa rõ,Chưa rõ,Tây Hồ,"38 ngõ 32 An Dương, Tây Hồ",cà phê rang riêng là chủ yếu (~90% menu),Chưa rõ xuất xứ
+60,Kok Coffee Roasting House,Specialty,Specialty,Chưa rõ,Có dấu hiệu,Chưa rõ,Tây Hồ,"150 Từ Hoa, Tây Hồ","pour-over, V60, rang tại chỗ, hộp quà hạt",Việt Nam + quốc tế
+61,LOW BATTERY NEED COFFEE (LBNC),Specialty,Specialty,Không phù hợp,Có dấu hiệu,Dễ thấy,Tây Hồ,"49 Tô Ngọc Vân, Tây Hồ","specialty, piccolo, cold brew, espresso",Chưa rõ xuất xứ
+62,MONO Coffee Lab Quảng An,Specialty,Specialty,Có dấu hiệu,Có dấu hiệu,Dễ thấy,Tây Hồ,"76 Quảng An, Tây Hồ","pour-over, espresso, matcha, bánh quế",Chưa rõ xuất xứ
+63,Oriberry Coffee,Specialty,Specialty,Có,Có,Dễ thấy,Tây Hồ,"28 Quảng An, Tây Hồ","cà phê rang riêng, bánh, sandwich",Đã thấy hạt Việt
+64,Sweet As Coffee Roasters,Specialty,Specialty,Không phù hợp,Có,Chưa rõ,Tây Hồ,"37 ngõ 52 Tô Ngọc Vân, Tây Hồ","pour-over, espresso",Việt Nam + quốc tế
+65,Tranquil Books & Coffee Nghi Tàm,Specialty,Specialty,Có dấu hiệu,Có,Có,Tây Hồ,"145 Nghi Tàm, Tây Hồ","cold brew, cà phê dừa, cà phê rang riêng",Chưa rõ xuất xứ
+66,Two Chairs Coffee Roastery,Specialty,Specialty,Chưa rõ,Chưa rõ,Dễ thấy,Tây Hồ,"174 Yên Phụ, Tây Hồ","cà phê rang theo mùa, americano dừa, cold brew cà chua",Chưa rõ xuất xứ
+67,30s Roastery,Specialty,Specialty,Chưa rõ,Chưa rõ,Có,Đống Đa,"108 B6 Kim Liên, ngõ 43 Phạm Ngọc Thạch","pour-over, espresso",Việt Nam + quốc tế
+68,3C Roastery,Specialty,Specialty,Không phù hợp,Chưa rõ,Chưa rõ,Đống Đa,"21 ngõ 30 Mai Anh Tuấn, Ô Chợ Dừa","pour-over, iced pour-over",Việt Nam + quốc tế
+69,ARDOR,Specialty,Specialty,Có dấu hiệu,Có dấu hiệu,Có,Đống Đa,"123 Văn Miếu (góc Nguyễn Khuyến), Đống Đa","specialty, latte, oat latte, trà trái cây",Chưa rõ xuất xứ
+70,Chapel Coffee Roasters,Specialty,Specialty,Có,Có dấu hiệu,Dễ thấy,Đống Đa,10 ngõ 80 Chùa Láng,"cà phê specialty, sinh tố bơ, matcha, bánh",Chưa rõ xuất xứ
+71,Class6 Specialty Coffee Thái Hà,Specialty,Specialty,Chưa rõ,Có dấu hiệu,Chưa rõ,Đống Đa,"23 ngõ 165 Thái Hà, Đống Đa","specialty arabica, espresso",Chưa rõ xuất xứ
+72,JIDAI by Cerenote Hoàng Cầu,Specialty,Specialty,Có dấu hiệu,Có,Có,Đống Đa,"3 ngõ 31 Hoàng Cầu, Đống Đa","cà phê pha tay Cerenote, matcha",Chưa rõ xuất xứ
+73,Nhà Chín Coffee,Specialty,Specialty,Có,Có dấu hiệu,Có,Đống Đa,"36/9 Láng Hạ, tập thể Nam Thành Công, Đống Đa","cà phê Ethiopia, specialty, matcha latte",Đã thấy hạt quốc tế
+74,Phin Bar by refined. Specialty Coffee,Specialty,Specialty,Chưa rõ,Chưa rõ,Dễ thấy,Đống Đa,"43 Văn Miếu, Đống Đa","phin specialty, pour-over, latte, cà phê muối/dừa",Việt Nam + quốc tế
+75,Solaré Coffee Roaster,Specialty,Specialty,Có dấu hiệu,Chưa rõ,Có,Đống Đa,"7B2 ngõ 29 Nguyễn Chí Thanh, Đống Đa","cà phê rang mới, bánh nhà làm",Chưa rõ xuất xứ
+76,Đây Đó Cà Phê,Specialty,Specialty,Chưa rõ,Có dấu hiệu,Có,Đống Đa,"4 ngõ 69 Đặng Văn Ngữ, Đống Đa","pour-over (origami), latte, specialty",Đã thấy hạt quốc tế
+77,AYUP Neighborhood Coffee,Truyền thống,Truyền thống,Chưa rõ,Có,Có,Ba Đình,"2A ngõ Châu Long, Ba Đình","cà phê trứng, cà phê muối, cà phê dừa, matcha, workshop",
+78,Extro Coffee,Truyền thống,Truyền thống,Chưa rõ,Chưa rõ,Chưa rõ,Ba Đình,"51 Nguyễn Trung Trực, Ba Đình","cà phê trứng, cà phê muối, cà phê dừa, espresso kem",
+79,Minh Café,Truyền thống,Truyền thống,Có dấu hiệu,Chưa rõ,Có,Ba Đình,"30 ngõ 28B Điện Biên Phủ, Ba Đình","cà phê trứng, cà phê Việt, lớp pha cà phê",
+80,THAIYEN CAFE - Cafe Yên Quán Thánh,Truyền thống,Truyền thống,Có dấu hiệu,Có,Dễ thấy,Ba Đình,"182-184 Quán Thánh, Ba Đình","cà phê Arabica/Robusta Việt (Sapa, Solar), cà phê trứng",
+81,The Daily Coffee,Truyền thống,Truyền thống,Chưa rõ,Chưa rõ,Chưa rõ,Ba Đình,"25 Yên Ninh, Ba Đình","cà phê trứng, cà phê dừa, sinh tố xoài, bánh chuối",
+82,trong phin,Truyền thống,Truyền thống,Chưa rõ,Hạn chế,Chưa rõ,Ba Đình,"29 Nguyễn Khắc Nhu, Ba Đình","phin, trà ô long yuzu",
+83,tê presso,Truyền thống,Truyền thống,Chưa rõ,Chưa rõ,Chưa rõ,Ba Đình,"146 Quán Thánh, Ba Đình","cà phê trứng, cà phê muối, matcha nước dừa",
+84,Cuối Ngõ Cafe,Truyền thống,Truyền thống,Không phù hợp,Có,Có,Cầu Giấy,ngách 68/78 ngõ 68 Cầu Giấy,"phin, trà",
+85,Cafe MAI,Truyền thống,Truyền thống,Chưa rõ,Chưa rõ,Chưa rõ,Hai Bà Trưng,"96 Lê Văn Hưu, Hai Bà Trưng","phin, bán hạt rang",
+86,Cafe Thái,Truyền thống,Truyền thống,Không phù hợp,Hạn chế,Dễ thấy,Hai Bà Trưng,"27 Triệu Việt Vương, Hai Bà Trưng","cà phê nâu, phin, hạt rang gia đình",
+87,Thọ Cafe,Truyền thống,Truyền thống,Có dấu hiệu,Có dấu hiệu,Chưa rõ,Hai Bà Trưng,"117 Triệu Việt Vương, Hai Bà Trưng","cà phê trứng, cà phê muối, cà phê dừa, sinh tố",
+88,Cafe Nhân,Truyền thống,Truyền thống,Chưa rõ,Chưa rõ,Chưa rõ,Hoàn Kiếm,"39D ngõ Hàng Hành, Hoàn Kiếm","cà phê phin đen, nâu",
+89,Cafe Phố Cổ,Truyền thống,Truyền thống,Chưa rõ,Có,"Kín lối, nổi tiếng",Hoàn Kiếm,"11 Hàng Gai, Hoàn Kiếm","cà phê trứng, cacao trứng",
+90,Cafe Phố Hàng,Truyền thống,Truyền thống,Chưa rõ,Chưa rõ,Chưa rõ,Hoàn Kiếm,251 Hồng Hà,"cà phê trứng, cà phê muối, workshop pha cà phê",
+91,Cafe Đinh,Truyền thống,Truyền thống,Không phù hợp,Có,"Kín lối, nổi tiếng",Hoàn Kiếm,"Tầng 2, 13 Đinh Tiên Hoàng, Hoàn Kiếm","cà phê trứng, nâu, phin",
+92,Café Giảng,Truyền thống,Truyền thống,Không phù hợp,Có,"Kín lối, nổi tiếng",Hoàn Kiếm,"39 Nguyễn Hữu Huân, Hoàn Kiếm","cà phê trứng, cacao trứng, phin",
+93,Coffee Nang,Truyền thống,Truyền thống,Chưa rõ,Có,Có,Hoàn Kiếm,"Tầng 3, 58 Nguyễn Hữu Huân, Hoàn Kiếm","cà phê trứng, cacao trứng, cà phê chanh",
+94,Cà Bốp (Egg Coffee),Truyền thống,Truyền thống,Không phù hợp,Có,Có,Hoàn Kiếm,"23B Hàng Vải, Hoàn Kiếm","cà phê trứng, cà phê muối, trà dâu",
+95,Cà Phê Lâm,Truyền thống,Truyền thống,Không phù hợp,Hạn chế,Dễ thấy,Hoàn Kiếm,"60 Nguyễn Hữu Huân, Hoàn Kiếm","phin, cà phê muối, cà phê trứng, bán hạt",
+96,Cà phê Nhĩ,Truyền thống,Truyền thống,Không phù hợp,Hạn chế,Dễ thấy,Hoàn Kiếm,"2 Hàng Cá, Hoàn Kiếm","nâu, phin",
+97,Drop in Cafe & Bistro,Truyền thống,Truyền thống,Có,Có,Chưa rõ,Hoàn Kiếm,"38 Quán Sứ, Hoàn Kiếm","cà phê trứng, cacao trứng, matcha latte, sandwich trứng",
+98,Eggyolk Coffee,Truyền thống,Truyền thống,Có dấu hiệu,Không,Có,Hoàn Kiếm,"42C Trần Hưng Đạo, Cửa Nam","cà phê trứng, cà phê muối, trà ô long kem phô mai",
+99,Hanoi Egg Coffee,Truyền thống,Truyền thống,Chưa rõ,Hạn chế,Chưa rõ,Hoàn Kiếm,"8 Gia Ngư, Hoàn Kiếm","cà phê trứng, cà phê trứng rum, cà phê dừa, lớp học pha",
+100,Hương Mai Café,Truyền thống,Truyền thống,Chưa rõ,Chưa rõ,Chưa rõ,Hoàn Kiếm,"15 Hàng Mành, Hoàn Kiếm","cà phê phin, cà phê dừa, bán hạt rang",
+101,Loading T café,Truyền thống,Truyền thống,Chưa rõ,Hạn chế,"Kín lối, nổi tiếng",Hoàn Kiếm,"8 Chân Cầm, Hoàn Kiếm","cà phê trứng quế, cacao trứng",
+102,Ngõ Cafe,Truyền thống,Truyền thống,Không phù hợp,Chưa rõ,Chưa rõ,Hoàn Kiếm,"51 Tràng Tiền, Cửa Nam","cà phê muối, trà sữa ô long, nước ép, sinh tố",
+103,Reng Reng Café,Truyền thống,Truyền thống,Không phù hợp,Hạn chế,Có,Hoàn Kiếm,"Căn hộ 101, tập thể A1, ngõ 12B Lý Nam Đế, Hoàn Kiếm","cà phê arabica, cà phê Bà Nà",
+104,Ti-răng - Café and Brunch,Truyền thống,Truyền thống,Chưa rõ,Chưa rõ,Có,Hoàn Kiếm,"54A Gia Ngư, Hoàn Kiếm","cà phê trứng, cà phê muối, espresso, cold brew đỏ, bánh chuối",
+105,Vie coffee,Truyền thống,Truyền thống,Chưa rõ,Chưa rõ,Chưa rõ,Hoàn Kiếm,"19 Hàng Cá, Hoàn Kiếm","cà phê trứng, cà phê muối, matcha, bán hạt Robusta",
+106,Fafin Coffee,Truyền thống,Truyền thống,Có dấu hiệu,Có dấu hiệu,Dễ thấy,Long Biên,"71 Ngô Gia Tự, Long Biên","cà phê phin, chanh tuyết",
+107,Cafe Duy Trí,Truyền thống,Truyền thống,Không phù hợp,Chưa rõ,Chưa rõ,Tây Hồ,"43A Yên Phụ, Tây Hồ","cà phê sữa chua, sữa chua nếp cẩm, cà phê dừa",
+108,Sun Coffee Âu Cơ,Truyền thống,Truyền thống,Chưa rõ,Có,Chưa rõ,Tây Hồ,"67 ngõ 55 Tứ Liên, Tây Hồ","cà phê Việt, sinh tố",
+109,Hôm.cà phê,Truyền thống,Truyền thống,Có dấu hiệu,Chưa rõ,Chưa rõ,Đống Đa,"3 ngõ 18 Huỳnh Thúc Kháng, Đống Đa","cà phê đậm, trà, cold brew",
+110,THAIYEN CAFE Huỳnh Thúc Kháng,Truyền thống,Truyền thống,Có,Chưa rõ,Dễ thấy,Đống Đa,"24 Huỳnh Thúc Kháng, Đống Đa","cà phê sữa, cà phê arabica, trà",
+111,Annamoi - trà và cà phê thủ công,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Chưa rõ,Ba Đình,"21-23 Hàng Bún, Ba Đình","trà nguyên lá, trà nhài, trà sữa, cà phê muối Huế",
+112,Arriba Cafe,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Có,Ba Đình,"Tầng 2, 16 ngõ 75 Nguyễn Công Hoan, Ba Đình","cold brew khế, sữa chua, cà phê",
+113,Artier Coffee,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Có,Ba Đình,"30B ngách 31 ngõ 135 Đội Cấn, Ba Đình","matcha táo, americano chanh, cold brew đào",
+114,Bluebirds' Nest,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Hạn chế,Có,Ba Đình,"Ngõ 27 Đặng Dung, Ba Đình","cà phê, trà, sách",
+115,Café Camy,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Hạn chế,Dễ thấy,Ba Đình,"7 Văn Cao, Ba Đình","trà trái cây, Shanetea, tiramisu, cà phê",
+116,Cicada - Coffee & Cheesecake,Hỗn hợp,Hỗn hợp,Chưa rõ,Chưa rõ,Có,Ba Đình,"ngõ 49 Quán Thánh, Ba Đình","matcha, hojicha, ube latte, cheesecake",
+117,Coffee By Chance,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có dấu hiệu,Có,Ba Đình,"49 ngõ 12 Đào Tấn, Ba Đình","americano, latte, matcha, croissant",
+118,Cò Phê (Stork Coffee),Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Chưa rõ,Ba Đình,"114 Quán Thánh, Ba Đình","cà phê trứng, matcha",
+119,Cổ Nguyệt Thư Quán,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Chưa rõ,Ba Đình,"19-21 ngõ Yên Ninh, Ba Đình","trà, cà phê, sách",
+120,DIY Coffee & Bar,Hỗn hợp,Hỗn hợp,Chưa rõ,Chưa rõ,Chưa rõ,Ba Đình,"17 Phan Huy Ích, Ba Đình","cà phê trứng, trà hibiscus, trà pha tươi, bar",
+121,Fu Hoo Cafe,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Chưa rõ,Ba Đình,"104 Lạc Chính, Ba Đình","espresso, matcha latte, trà yuzu",
+122,Fuku Coffee & Matcha - Hồng Phúc,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Chưa rõ,Ba Đình,"06 Hồng Phúc, Ba Đình","matcha, cold brew táo, trà xoài kem",
+123,Ga Hanoi Cafe,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Ba Đình,"2 Trần Phú, Hoàn Kiếm","cà phê dừa, cà phê trứng, matcha, bánh mì",
+124,HOW café,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Dễ thấy,Ba Đình,"106 Trấn Vũ, Ba Đình","cà phê, matcha latte, croissant pistachio, tiramisu",
+125,Hôm Craft Coffee,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Chưa rõ,Ba Đình,"103 ngõ 40/N2 Vạn Bảo, Ba Đình","cà phê, matcha, bánh",
+126,Kafa Đặng Dung,Hỗn hợp,Hỗn hợp,Có,Có,Dễ thấy,Ba Đình,"25 Đặng Dung, Ba Đình","cà phê, trà, matcha",
+127,Manzi Art Space and Cafe,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Có,Ba Đình,"14 Phan Huy Ích, Ba Đình","cà phê, trà",
+128,Mood Kafe Yên Ninh,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Chưa rõ,Ba Đình,"81 Yên Ninh, Ba Đình","cà phê latte, trà bưởi hồng, sữa chua, bánh",
+129,Mì Mí,Hỗn hợp,Hỗn hợp,Có,Có dấu hiệu,Chưa rõ,Ba Đình,"12 ngõ Hàng Bún, Ba Đình","matcha, cà phê",
+130,Nhahaisaus,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Chưa rõ,Ba Đình,"26 Phan Huy Ích, Ba Đình","cà phê, matcha, bánh chuối",
+131,Paréa Coffee & Wine,Hỗn hợp,Hỗn hợp,Chưa rõ,Chưa rõ,Chưa rõ,Ba Đình,"98 Quán Thánh, Ba Đình","cà phê, matcha, rượu vang, bia, bánh",
+132,Phiên,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Chưa rõ,Ba Đình,"19 Ngọc Hà, Ba Đình","trà đậm, trà trái cây, mochi, dirty matcha",
+133,Phiêng Coffee Đội Cấn,Hỗn hợp,Hỗn hợp,Chưa rõ,Có dấu hiệu,Có,Ba Đình,"3 ngõ 260 Đội Cấn, Ba Đình","cà phê hạt Việt, matcha dừa",Đã thấy hạt Việt
+134,Rani Kitchen & Bar,Hỗn hợp,Hỗn hợp,Không phù hợp,Có,Chưa rõ,Ba Đình,"5 ngõ 3 Liễu Giai, Ngọc Hà","strawberry matcha latte, pizza, rượu vang",
+135,SUNDAY MATCHA,Hỗn hợp,Hỗn hợp,Chưa rõ,Chưa rõ,Chưa rõ,Ba Đình,"33 Quán Thánh, Ba Đình","matcha latte, matcha earl grey, matcha dừa, cà phê",
+136,Slow Sip Coffee,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có dấu hiệu,Dễ thấy,Ba Đình,"88 Yên Phụ, Ba Đình","Silver Mist (espresso + earl grey), latte, bánh",
+137,Sociō Coffee,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Chưa rõ,Ba Đình,"118A Quán Thánh, Ba Đình","matcha, cà phê signature, croffle",
+138,TOFFÉ,Hỗn hợp,Hỗn hợp,Chưa rõ,Chưa rõ,Chưa rõ,Ba Đình,"88 Trấn Vũ, Ba Đình",chưa rõ,
+139,Tasse Coffee,Hỗn hợp,Hỗn hợp,Chưa rõ,Chưa rõ,Chưa rõ,Ba Đình,"12 Phan Huy Ích, Ba Đình","matcha, trà quýt nhài, cà phê",
+140,The Corner Cafe,Hỗn hợp,Hỗn hợp,Chưa rõ,Chưa rõ,Chưa rõ,Ba Đình,"1 ngõ Hàng Bún, Ba Đình",chưa rõ,
+141,The Cricket Project,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Có,Ba Đình,"4 ngách 1 ngõ 283 Đội Cấn, Ba Đình","cà phê, trà, đọc sách theo giờ",
+142,The Journal Things,Hỗn hợp,Hỗn hợp,Chưa rõ,Chưa rõ,Chưa rõ,Ba Đình,"31 Quán Thánh, Ba Đình","cà phê, đồ ăn",
+143,The Makers Café,Hỗn hợp,Hỗn hợp,Không phù hợp,Chưa rõ,Chưa rõ,Ba Đình,"100 Cửa Bắc, Ba Đình","latte, trà trái cây",
+144,Thiểu Số Trà & Cà phê,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Ba Đình,"8 Huỳnh Thúc Kháng, Ba Đình","trà, sữa chua, cà phê",
+145,VAN the CAFE,Hỗn hợp,Hỗn hợp,Chưa rõ,Có dấu hiệu,Dễ thấy,Ba Đình,"27 Phan Huy Ích, Ba Đình","cà phê kem muối, matcha dừa, trà, bánh",
+146,Vừa Cà Phê,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Chưa rõ,Ba Đình,"68 Quán Thánh, Ba Đình","matcha dừa, matcha vải dâu, matcha tiramisu, cà phê",
+147,a room for unfinished things,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Chưa rõ,Ba Đình,"80B Cửa Bắc, Ba Đình","matcha, cà phê lạc, bánh",
+148,bake&burnt,Hỗn hợp,Hỗn hợp,Không phù hợp,Chưa rõ,Có,Ba Đình,"5 ngõ 195 Đội Cấn, Ngọc Hà","bánh, trà bá tước, latte",
+149,ban ngày matcha café,Hỗn hợp,Hỗn hợp,Chưa rõ,Có dấu hiệu,Có,Ba Đình,"111B3 tập thể Giảng Võ, Trần Huy Liệu","matcha okumidori, matcha miso, cà phê kem",
+150,ido.coffee,Hỗn hợp,Hỗn hợp,Không phù hợp,Có dấu hiệu,Có,Ba Đình,"101C10 ngách 2 ngõ 140 Giảng Võ, Ba Đình","cà phê tiramisu, matcha latte, trà sữa",
+151,morless. space,Hỗn hợp,Hỗn hợp,Không phù hợp,Có,Có,Ba Đình,"24 ngõ 67 Văn Cao, Ba Đình","matcha, cold brew, oatbrew, miso caramel latte",
+152,A Dash Of Coffee,Hỗn hợp,Hỗn hợp,Có,Có dấu hiệu,Dễ thấy,Bắc Từ Liêm,"LKC31 Embassy Garden, Hoàng Minh Thảo, Bắc Từ Liêm","matcha miso, kombucha, hojicha, bạc xỉu, bánh",
+153,Ashtray Bespoke (Ashtray Coffee cũ),Hỗn hợp,Hỗn hợp,Có,Chưa rõ,Chưa rõ,Cầu Giấy,"18 ngõ 170 Hoàng Ngân, Yên Hòa","cold brew, cà phê, cocktail, bánh chuối",
+154,BRW Coffee - Trung Kính,Hỗn hợp,Hỗn hợp,Có,Có,Chưa rõ,Cầu Giấy,"3 ngõ 219 Nguyễn Thị Duệ, Yên Hòa","cà phê, matcha dâu",
+155,Cafe La Farine,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Có,Cầu Giấy,"14 ngách 33 ngõ 105 Doãn Kế Thiện, Cầu Giấy","cà phê, coco matcha, espresso cam, bánh",
+156,Hôm Nào Cà Phê,Hỗn hợp,Hỗn hợp,Có,Có,Chưa rõ,Cầu Giấy,10 ngõ 82 Nghĩa Tân,"trà trái cây, cà phê máy, bánh",
+157,Idle Lab,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Chưa rõ,Cầu Giấy,"9 ngõ 23 Đỗ Quang, Cầu Giấy","matcha, cốm, cà phê",
+158,Lofita Cafe,Hỗn hợp,Hỗn hợp,Chưa rõ,Chưa rõ,Chưa rõ,Cầu Giấy,"30A Trần Hưng Đạo, Cửa Nam","sinh tố, trà, cà phê",
+159,Sara Coffee & Bread,Hỗn hợp,Hỗn hợp,Có,Chưa rõ,Dễ thấy,Cầu Giấy,"12 ngõ 158 Nguyễn Khánh Toàn, Cầu Giấy","matcha, bingsu, bánh, cà phê",
+160,Tiny Post Cafe,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Chưa rõ,Cầu Giấy,Số 8 ngõ 165 Cầu Giấy,"matcha, sinh tố bơ, trà đào, cà phê",
+161,Chòn Café,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Có,Hai Bà Trưng,"77 ngõ 27 Đại Cồ Việt, Hai Bà Trưng","cà phê muối, matcha, trà",
+162,Kosmos,Hỗn hợp,Hỗn hợp,Chưa rõ,Có dấu hiệu,Dễ thấy,Hai Bà Trưng,"31 Bùi Thị Xuân, Hai Bà Trưng","espresso, specialty coffee, houjicha, matcha, kombucha, bánh",
+163,Kàffe Cây Xăng,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có dấu hiệu,Chưa rõ,Hai Bà Trưng,"101 E5 ngõ 29 Tạ Quang Bửu, Hai Bà Trưng","cà phê, nước ép, đồ uống trái cây",
+164,Maitri Parami,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có dấu hiệu,Có,Hai Bà Trưng,"3 ngõ Hàng Chuối 2, Hai Bà Trưng","cappuccino, espresso, đồ uống mùa",
+165,Shi Cafe,Hỗn hợp,Hỗn hợp,Có,Có,Dễ thấy,Hai Bà Trưng,"88 Nguyễn Du, Hai Bà Trưng","cà phê, đồ uống",
+166,Toka Coffee Stand,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Chưa rõ,Hai Bà Trưng,"9 Phạm Đình Hổ, Hai Bà Trưng","cold brew, chọn hạt arabica/robusta, trà quýt, trà mãng cầu",Đã thấy hạt Việt
+167,Traffee Tea & Coffee Phố Huế,Hỗn hợp,Hỗn hợp,Có,Có dấu hiệu,Dễ thấy,Hai Bà Trưng,"56 Phố Huế, Hai Bà Trưng","trà sữa, matcha latte, trà trái cây, cà phê",
+168,Upper Coffee House,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Có,Hai Bà Trưng,"Tầng 3, 8 Đỗ Hành, Hai Bà Trưng","cà phê, đồ uống",
+169,Waday Cafe,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Có,Hai Bà Trưng,"2C ngõ Hàng Chuối 2, Hai Bà Trưng","matcha kem muối, oat latte, americano, cold brew chanh",
+170,Ươm Cafe,Hỗn hợp,Hỗn hợp,Có,Có dấu hiệu,Có,Hai Bà Trưng,"9 ngõ Thi Sách, Hai Bà Trưng","matcha, matcha muối, tiramisu latte, cà phê",
+171,11 Chapters Coffee & Books,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Có,Hoàn Kiếm,"11 Bà Triệu, Hoàn Kiếm","mocha, matcha latte, cà phê dừa, trà, nước ép, bánh Pháp",
+172,8 Cafe,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Có,Hoàn Kiếm,"3B Phan Huy Chú, Hoàn Kiếm","cold brew sấu, decaf, đồ uống tùy chỉnh",
+173,Argento Coffee Takeaway,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Có,Hoàn Kiếm,"11 ngõ 6 Lê Thánh Tông, Hoàn Kiếm","americano chanh, mocha, chai latte, trà, bánh",
+174,Aroi Dessert Cafe,Hỗn hợp,Hỗn hợp,Chưa rõ,Có dấu hiệu,Dễ thấy,Hoàn Kiếm,"9 Tống Duy Tân, Hoàn Kiếm","matcha, cà phê dừa, trà nhài, bánh tráng miệng",
+175,Bancông Cafe & Restaurant,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Hoàn Kiếm,"2 Đinh Liệt, Hoàn Kiếm","cà phê, trà sen kem muối, đồ ăn Âu/Việt",
+176,Giao Mùa,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Hoàn Kiếm,"77 Lò Sũ, Hoàn Kiếm","cà phê muối, cold brew mận, matcha Nhật",
+177,Gạo Café,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Dễ thấy,Hoàn Kiếm,"10 Chợ Gạo, Hoàn Kiếm","trà gạo, cà phê, bánh chuối, workshop cà phê",
+178,Gấu Coffee & Bakery,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Hoàn Kiếm,"82 Hàng Gai, Hoàn Kiếm","cà phê trứng, croissant, bánh chuối",
+179,Hanoi Coffee Station & Restaurant,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Chưa rõ,Hoàn Kiếm,"Tầng 2, 44 Hàng Bè, Hoàn Kiếm","cà phê trứng, cà phê muối, smoothie bowl, bữa sáng",
+180,Hanoi House Cocktail Bar - Cafe,Hỗn hợp,Hỗn hợp,Không phù hợp,Có,Có,Hoàn Kiếm,"47A Lý Quốc Sư, Hoàn Kiếm","cà phê, cocktail",
+181,Hidden Alley,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Có,Hoàn Kiếm,"9B Bảo Khánh, Hoàn Kiếm","matcha latte, cà phê, cheesecake, mocktail",
+182,Hidden Gem Cafe Hanoi,Hỗn hợp,Hỗn hợp,Chưa rõ,Chưa rõ,"Kín lối, nổi tiếng",Hoàn Kiếm,"1 Hàng Mắm (3B Hàng Tre), Hoàn Kiếm","cà phê muối, cà phê dừa, cà phê xôi lá dứa",
+183,Hoa Xa Cafe,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Chưa rõ,Hoàn Kiếm,"Ga Long Biên, Trần Nhật Duật","trà, sinh tố xoài, cà phê dừa",
+184,Kinh Đô Café,Hỗn hợp,Hỗn hợp,Không phù hợp,Không,Dễ thấy,Hoàn Kiếm,"252 Hàng Bông, Hoàn Kiếm","cà phê pha kiểu cũ, sữa chua nhà làm, bánh ngọt, croissant",
+185,L'etage Cafe,Hỗn hợp,Hỗn hợp,Không phù hợp,Có,Có,Hoàn Kiếm,"9A Hàng Khay, Cửa Nam","cacao trứng, cà phê dừa",
+186,LAST SIP Coffee & Brews,Hỗn hợp,Hỗn hợp,Có,Có,Dễ thấy,Hoàn Kiếm,"57 Hàm Long, Hoàn Kiếm","cold brew, matcha earl grey, cà phê kem muối, trà",
+187,Mami Matcha Café Ngô Văn Sở,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có dấu hiệu,Dễ thấy,Hoàn Kiếm,"15A Ngô Văn Sở, Hoàn Kiếm","matcha miso caramel, matcha dâu, matcha dừa, cheesecake",
+188,Mi Ami Caffè & Bistro,Hỗn hợp,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Hoàn Kiếm,"4 Tống Duy Tân, Hoàn Kiếm","cà phê trứng, cocktail, đồ ăn bistro",
+189,Miên man,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Chưa rõ,Hoàn Kiếm,"3 Ấu Triệu, Hoàn Kiếm",cà phê sáng tạo,
+190,Mây Cafe - tập thể 16A Lý Nam Đế,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Có,Hoàn Kiếm,"Tập thể 16A Lý Nam Đế, Hoàn Kiếm","cà phê trứng, cà phê muối, matcha, sinh tố",
+191,Mùa'shn,Hỗn hợp,Hỗn hợp,Chưa rõ,Có dấu hiệu,Có,Hoàn Kiếm,"1B Lê Phụng Hiểu, Hoàn Kiếm","matcha, kombucha, cà phê",
+192,Nola Cafe & Bar,Hỗn hợp,Hỗn hợp,Chưa rõ,Chưa rõ,Có,Hoàn Kiếm,"trong ngõ 89 Mã Mây, Hoàn Kiếm","cà phê trứng, cà phê dừa, matcha, cocktail",
+193,ONCÊ Cafe,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có dấu hiệu,Dễ thấy,Hoàn Kiếm,"19 Hàng Vải, Hoàn Kiếm","matcha ceremonial, cà phê trứng, cold brew đào",
+194,Pomalo Brew & Bakes,Hỗn hợp,Hỗn hợp,Chưa rõ,Có dấu hiệu,Có,Hoàn Kiếm,"7A Nguyễn Gia Thiều, Hoàn Kiếm","cà phê 2 loại hạt, bánh carrot, bánh ngọt",
+195,Serein Cafe & Lounge,Hỗn hợp,Hỗn hợp,Không phù hợp,Có,"Kín lối, nổi tiếng",Hoàn Kiếm,"16 tập thể Ga Long Biên, Hoàn Kiếm","cà phê trứng, đồ uống, tráng miệng",
+196,Sputnik Coffee,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Có,Hoàn Kiếm,"17 ngõ 14B Lý Nam Đế, Hoàn Kiếm","cà phê, Mont Blanc, bánh",
+197,Tenement Coffee and Wine Bar,Hỗn hợp,Hỗn hợp,Chưa rõ,Có dấu hiệu,Chưa rõ,Hoàn Kiếm,"1B Lê Phụng Hiểu, Hoàn Kiếm","cà phê, kombucha, rượu vang, bánh",
+198,The Hanoi Social Club,Hỗn hợp,Hỗn hợp,Chưa rõ,Có dấu hiệu,Có,Hoàn Kiếm,"6 ngõ Hội Vũ, Hoàn Kiếm","cà phê Việt, cocktail phở, đồ chay, burger",
+199,The Note Coffee,Hỗn hợp,Hỗn hợp,Không phù hợp,Hạn chế,Dễ thấy,Hoàn Kiếm,"64 Lương Văn Can, Hoàn Kiếm","cà phê muối, cà phê trứng, cà phê dừa",
+200,The Running Bean - Coffee and Brunch,Hỗn hợp,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Hoàn Kiếm,"22 Nhà Thờ, Hoàn Kiếm","cà phê, trà đào, kombucha, matcha, brunch",
+201,The Usual Coffee,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Dễ thấy,Hoàn Kiếm,"8B Hai Bà Trưng, Cửa Nam","egg yolk latte, matcha, trà chanh dây xoài, espresso",
+202,The Wiselands Coffee,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Chưa rõ,Hoàn Kiếm,"17 Xóm Hà Hồi, Cửa Nam","cà phê, bánh, croissant",
+203,Vietsun Coffee,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Có,Hoàn Kiếm,"Tầng 2, 2 Điện Biên Phủ, Hoàn Kiếm","cà phê trứng, cà phê muối, matcha, smoothie bowl",
+204,Xofa Cafe,Hỗn hợp,Hỗn hợp,Có,Có,Dễ thấy,Hoàn Kiếm,"14 Tống Duy Tân, Hoàn Kiếm","cà phê dừa, bánh, đồ ăn bistro",
+205,darklight.lab,Hỗn hợp,Hỗn hợp,Chưa rõ,Có dấu hiệu,Có,Hoàn Kiếm,"103 ngõ 31 Trương Hán Siêu, Hoàn Kiếm","espresso, hojicha, matcha, cheesecake",
+206,dot café,Hỗn hợp,Hỗn hợp,Chưa rõ,Có dấu hiệu,Có,Hoàn Kiếm,"Tầng 2, 76 Trần Quốc Toản, Hoàn Kiếm","cà phê chuối, cà phê caramel, matcha dâu",
+207,Đòng Đòng Cafe,Hỗn hợp,Hỗn hợp,Không phù hợp,Có,Chưa rõ,Hoàn Kiếm,"18 Ngô Văn Sở, Hoàn Kiếm","Bazzan bomb cafe, matcha, croissant, egg tart",
+208,2 Friday Coffee,Hỗn hợp,Hỗn hợp,Có,Có,Chưa rõ,Hà Đông,"177 Lê Lai, Hà Đông","cà phê, trà mật ong quế",
+209,Xí Nghiệp cafe & pub,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Chưa rõ,Hà Đông,"A60 TT11 KĐT Văn Quán, Hà Đông","cà phê, bạc xỉu, cocktail",
+210,Bonjour Cafe,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Dễ thấy,Tây Hồ,"129 Thụy Khuê, Tây Hồ","cold brew, trà trái cây, cà phê kem, bánh",
+211,Colonel Coffee,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Chưa rõ,Tây Hồ,"124 Vũ Miên, Tây Hồ","sinh tố, cà phê trứng, cà phê dừa, pasta, pizza",
+212,Dom cafe,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Chưa rõ,Tây Hồ,"104 Quảng An, Tây Hồ","cà phê muối, trà trái cây",
+213,Eastern and Oriental Tea House and Coffee Parlour,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Dễ thấy,Tây Hồ,"46 Quảng An, Tây Hồ","trà, cà phê, rất nhiều bánh",
+214,FiveEggs Coffee,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Có,Tây Hồ,"58 đường 1, tập thể F361 An Dương, Tây Hồ","cà phê, overnight oats, board game",
+215,Focus Coffee Tây Hồ,Hỗn hợp,Hỗn hợp,Chưa rõ,Có dấu hiệu,Chưa rõ,Tây Hồ,"130 Vũ Miên, Tây Hồ","cà phê, croissant, đồ uống",
+216,Indoor coffee - Xuân La,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Chưa rõ,Tây Hồ,"50 ngõ 28 Xuân La, Tây Hồ","cà phê, matcha, bánh",
+217,Lá Studio,Hỗn hợp,Hỗn hợp,Chưa rõ,Chưa rõ,Chưa rõ,Tây Hồ,"44 ngõ 31 Xuân Diệu, Tây Hồ","smoothie bowl, sinh tố, đồ ăn chay, cà phê",
+218,Milk & Honey Tay Ho,Hỗn hợp,Hỗn hợp,Có,Chưa rõ,Dễ thấy,Tây Hồ,34 Tây Hồ,"brunch, eggs benedict, bánh, cà phê",
+219,One Day at a time - Tô Ngọc Vân,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Chưa rõ,Tây Hồ,"36A ngõ 67 Tô Ngọc Vân, Tây Hồ","trà hibiscus cam, cà phê, bánh mì phô mai",
+220,Pa's Garden - Cafe sân vườn,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Chưa rõ,Tây Hồ,"ngõ 2 An Dương Vương, Tây Hồ","matcha sữa hạt, sinh tố, cà phê",
+221,Philo Garden - Garden Cafe & Tea,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Có,Tây Hồ,"11 ngõ 5 Từ Hoa, Tây Hồ","matcha, trà, cà phê",
+222,PingPong café & décor,Hỗn hợp,Hỗn hợp,Có,Có,Chưa rõ,Tây Hồ,"148 Từ Hoa, Tây Hồ","cà phê dừa, matcha-trái cây, brunch",
+223,The Lake Side,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có dấu hiệu,Có,Tây Hồ,"Tầng 4, 5 ngõ 314 Lạc Long Quân, Tây Hồ","cà phê, cold brew bưởi hồng",
+224,Thu Garden Cafe,Hỗn hợp,Hỗn hợp,Chưa rõ,Có dấu hiệu,Chưa rõ,Tây Hồ,"19 ngõ 67 Tô Ngọc Vân, Tây Hồ","cà phê, bánh ngọt, banana bread, tiramisu",
+225,Toji,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Dễ thấy,Tây Hồ,"55 Vệ Hồ, Tây Hồ","matcha pistachio, cà phê, croissant",
+226,Wii Coffee & Space,Hỗn hợp,Hỗn hợp,Có,Chưa rõ,Có,Tây Hồ,"2 ngõ 99 Âu Cơ, Tây Hồ","filter coffee, oat latte, cà phê",
+227,30Days Cafe - Láng Hạ,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,"Kín lối, nổi tiếng",Đống Đa,19 ngõ 10 Láng Hạ,"trà sữa, matcha, cà phê muối",
+228,80Plus Coffee Roastery Hoàng Cầu,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có dấu hiệu,Dễ thấy,Đống Đa,"165 Hoàng Cầu, Đống Đa","cà phê rang riêng, matcha pistachio, trà bưởi hồng",Chưa rõ xuất xứ
+229,Bìa Mềm Space,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Có,Đống Đa,"Tập thể A1, ngõ 15 Vĩnh Hồ, Đống Đa","cà phê, trà",
+230,Cafe Tòte - Láng Hạ,Hỗn hợp,Hỗn hợp,Không phù hợp,Chưa rõ,Chưa rõ,Đống Đa,"6 ngõ 71 Láng Hạ, Ô Chợ Dừa","cà phê kem muối, matcha latte",
+231,Cà Phê Không,Hỗn hợp,Hỗn hợp,Không phù hợp,Chưa rõ,Có,Đống Đa,"103 D9 ngõ 63 Thái Thịnh, Đống Đa","matcha, cà phê",
+232,Dopamilk Bake & Brew,Hỗn hợp,Hỗn hợp,Có,Có dấu hiệu,Có,Đống Đa,"35 Ngõ Giếng, Đống Đa","latte, matcha pistachio, cà phê đậu xanh, bánh",
+233,Hanoi Neighbors,Hỗn hợp,Hỗn hợp,Chưa rõ,Có dấu hiệu,Có,Đống Đa,"Tầng 6, 131 Hoàng Cầu, Đống Đa","cà phê, đồ uống, bar",
+234,Here Văn Miếu,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Có,Đống Đa,"51C Văn Miếu, Đống Đa","matcha, dirty matcha, trà",
+235,Hibrew Coffee,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Chưa rõ,Đống Đa,"ngõ 126 Hào Nam, Đống Đa","cold brew, cold brew mơ muối",
+236,Hầm Trú Ẩn Cafe,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,"Kín lối, nổi tiếng",Đống Đa,"78 Trung Tiền, Văn Miếu - Quốc Tử Giám","cà phê, trà, bánh",
+237,Kafa Chùa Láng,Hỗn hợp,Hỗn hợp,Có,Có dấu hiệu,Dễ thấy,Đống Đa,"108 Chùa Láng, Đống Đa","trà ô long đào, matcha, cà phê",
+238,La Jolie Café,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Chưa rõ,Đống Đa,"28 ngõ 62 Nguyễn Chí Thanh, Đống Đa","matcha hạt dẻ, trà đào cam sả",
+239,Le Petit Café,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Có,Đống Đa,"34 ngõ 31 Hoàng Cầu, Đống Đa","matcha latte, kem muối, bánh",
+240,Lermalermer,Hỗn hợp,Hỗn hợp,Chưa rõ,Có dấu hiệu,Chưa rõ,Đống Đa,"16 ngõ Yên Thế, Đống Đa","cà phê, matcha dừa, croissant, bánh chanh",
+241,Maison de Éte,Hỗn hợp,Hỗn hợp,Không phù hợp,Chưa rõ,Có,Đống Đa,"17 ngõ 4C Đặng Văn Ngữ, Kim Liên","sinh tố, matcha latte",
+242,Monia Café Hoàng Cầu,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Có,Đống Đa,"5 ngách 15 ngõ 61 Hoàng Cầu, Đống Đa","cà phê, bánh, đồ uống",
+243,Mộc Vibe (Coffilia) 130D Thái Thịnh,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Có,Đống Đa,"130D Thái Thịnh, Đống Đa","cà phê, đồ uống",
+244,Nậu Cafe & Cassette Workshop,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Chưa rõ,Chưa rõ,Đống Đa,"60 ngõ 64 Nguyễn Lương Bằng, Đống Đa","cold brew, matcha, đĩa than/cassette",
+245,OME HOUSE,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Chưa rõ,Đống Đa,"20 ngõ 56 Trần Quang Diệu, Đống Đa","matcha kem muối, trà đào, cà phê hạt dẻ",
+246,Quán Cà Phê Người Một Nhà,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Chưa rõ,Đống Đa,"14 ngõ 183 Đặng Tiến Đông, Đống Đa","cà phê, trà, matcha affogato, bánh",
+247,Quán cà phê Hai Tâm Hồn,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Đống Đa,"96 Mai Anh Tuấn, Đống Đa","matcha, houjicha, trà nhãn, cà phê",
+248,Quận X98,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Chưa rõ,Đống Đa,"1 ngõ 31 Hoàng Cầu, Đống Đa","matcha latte, trà trái cây, cà phê",
+249,RETROGUSTO,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có dấu hiệu,Có,Đống Đa,"101 C5B ngõ 17 Hoàng Ngọc Phách, Đống Đa","matcha, trà dâu, houjicha, cà phê",
+250,Sam Rooftop Coffee,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Chưa rõ,Đống Đa,"Tầng 9, 212 Nguyễn Trãi, Thanh Xuân","cà phê, trà",
+251,Say Say Wine & Cafe,Hỗn hợp,Hỗn hợp,Chưa rõ,Có,Có,Đống Đa,"41 ngách 152 ngõ Xã Đàn 2, Đống Đa","matcha, cà phê, rượu vang",
+252,SeeLavie Workspace & Coffee,Hỗn hợp,Hỗn hợp,Có,Chưa rõ,Chưa rõ,Đống Đa,"3 ngõ 133 Thái Hà, Đống Đa","cà phê, cà phê baileys",
+253,The Collective Hoàng Ngọc Phách,Hỗn hợp,Hỗn hợp,Có,Có,Chưa rõ,Đống Đa,"22 ngõ 8 Hoàng Ngọc Phách, Đống Đa","matcha, cà phê",
+254,Trốn Xin Chào,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Chưa rõ,Đống Đa,"32 ngõ 113 Hoàng Cầu, Đống Đa","matcha dâu kem phô mai, trà đào kem muối, bánh",
+255,tana tea n coffee,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có dấu hiệu,Có,Đống Đa,"E14 tầng 2 A2, ngõ 45 Chùa Bộc, Đống Đa","matcha túi lọc, trà, cà phê",
+256,Đây Mơ Cafe,Hỗn hợp,Hỗn hợp,Có dấu hiệu,Có,Chưa rõ,Đống Đa,"ngõ 148 Mai Anh Tuấn, Ô Chợ Dừa","matcha, trà hoa quả, bánh",
+257,Cộng Cà Phê – 101 Vạn Phúc,Chuỗi,Hỗn hợp,Chưa rõ,Có dấu hiệu,Dễ thấy,Ba Đình,101 Vạn Phúc,,
+258,Cộng Cà Phê – 15A Trúc Bạch,Chuỗi,Hỗn hợp,Có dấu hiệu,Có,Dễ thấy,Ba Đình,15A Trúc Bạch,,
+259,Cộng Cà Phê – 32 Điện Biên Phủ,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Ba Đình,32 Điện Biên Phủ,,
+260,Cộng Cà Phê – 5 Trần Phú,Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Ba Đình,5 Trần Phú,,
+261,"Deep Sii – N03, 36 Vạn Bảo",Chuỗi,Hỗn hợp,Có dấu hiệu,Có dấu hiệu,Dễ thấy,Ba Đình,"N03, 36 Vạn Bảo",,
+262,Every Half Coffee Roasters – 19C Ngọc Hà,Chuỗi,Specialty,Có dấu hiệu,Có,Dễ thấy,Ba Đình,19C Ngọc Hà,,
+263,Every Half Coffee Roasters – 34 Châu Long,Chuỗi,Specialty,Chưa rõ,Có,Dễ thấy,Ba Đình,34 Châu Long,,
+264,Highlands Coffee – 01 Lê Duẩn,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Ba Đình,01 Lê Duẩn,,
+265,Highlands Coffee – 10 Phạm Huy Thông,Chuỗi,Hỗn hợp,Có dấu hiệu,Chưa rõ,Dễ thấy,Ba Đình,10 Phạm Huy Thông,,
+266,Highlands Coffee – 115 Quán Thánh,Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Ba Đình,115 Quán Thánh,,
+267,Highlands Coffee – 170 Ngọc Khánh,Chuỗi,Hỗn hợp,Không phù hợp,Chưa rõ,Dễ thấy,Ba Đình,170 Ngọc Khánh,,
+268,Highlands Coffee – 175 Nguyễn Thái Học,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Ba Đình,175 Nguyễn Thái Học,,
+269,Highlands Coffee – 23 Quán Thánh,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Ba Đình,23 Quán Thánh,,
+270,Highlands Coffee – 543-545 Kim Mã,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Ba Đình,543-545 Kim Mã,,
+271,"Highlands Coffee – Du thuyền hồ Trúc Bạch, 9 Thanh Niên",Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Ba Đình,"Du thuyền hồ Trúc Bạch, 9 Thanh Niên",,
+272,"Highlands Coffee – Hầm B1 Vincom Liễu Giai, 29 Liễu Giai",Chuỗi,Hỗn hợp,Chưa rõ,Không,Dễ thấy,Ba Đình,"Hầm B1 Vincom Liễu Giai, 29 Liễu Giai",,
+273,Katinat – 18 Phan Đình Phùng,Chuỗi,Hỗn hợp,Có dấu hiệu,Chưa rõ,Dễ thấy,Ba Đình,18 Phan Đình Phùng,,
+274,Katinat – 216 Đội Cấn,Chuỗi,Hỗn hợp,Có dấu hiệu,Có dấu hiệu,Dễ thấy,Ba Đình,216 Đội Cấn,,
+275,Katinat – 26 Điện Biên Phủ,Chuỗi,Hỗn hợp,Có dấu hiệu,Có dấu hiệu,Dễ thấy,Ba Đình,26 Điện Biên Phủ,,
+276,Katinat – 360 Kim Mã (Daeha),Chuỗi,Hỗn hợp,Có dấu hiệu,Có dấu hiệu,Dễ thấy,Ba Đình,360 Kim Mã (Daeha),,
+277,Katinat – 38 Đào Tấn,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Ba Đình,38 Đào Tấn,,
+278,Là Việt Coffee – 26 Châu Long,Chuỗi,Specialty,Có dấu hiệu,Chưa rõ,Dễ thấy,Ba Đình,26 Châu Long,,
+279,Là Việt Coffee – 32 Vạn Bảo,Chuỗi,Specialty,Có dấu hiệu,Có dấu hiệu,Dễ thấy,Ba Đình,32 Vạn Bảo,,
+280,Phê La – 19A Ngọc Hà,Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Ba Đình,19A Ngọc Hà,,
+281,Phê La – 2 Núi Trúc,Chuỗi,Hỗn hợp,Không phù hợp,Có dấu hiệu,Dễ thấy,Ba Đình,2 Núi Trúc,,
+282,Phê La – 42 Yên Phụ,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Ba Đình,42 Yên Phụ,,
+283,Phúc Long – 48 Phan Đình Phùng,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Ba Đình,48 Phan Đình Phùng,,
+284,"Phúc Long – Hầm B2 ORA, 175 Nguyễn Thái Học",Chuỗi,Hỗn hợp,Chưa rõ,Không,Dễ thấy,Ba Đình,"Hầm B2 ORA, 175 Nguyễn Thái Học",,
+285,"Starbucks – Bảo tàng Mỹ thuật, 66 Nguyễn Thái Học",Chuỗi,Hỗn hợp,Không phù hợp,Có dấu hiệu,Dễ thấy,Ba Đình,"Bảo tàng Mỹ thuật, 66 Nguyễn Thái Học",,
+286,"Starbucks – Lotte Liễu Giai, 54 Liễu Giai",Chuỗi,Hỗn hợp,Có dấu hiệu,Không,Dễ thấy,Ba Đình,"Lotte Liễu Giai, 54 Liễu Giai",,
+287,"Starbucks – Tiến Bộ Plaza, 175 Nguyễn Thái Học",Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Ba Đình,"Tiến Bộ Plaza, 175 Nguyễn Thái Học",,
+288,"The Coffee House – Five Residences, 345 Đội Cấn",Chuỗi,Hỗn hợp,Có dấu hiệu,Hạn chế,Dễ thấy,Ba Đình,"Five Residences, 345 Đội Cấn",,
+289,Trung Nguyên Legend – 27-29 Lê Hồng Phong,Chuỗi,Truyền thống,Có dấu hiệu,Chưa rõ,Dễ thấy,Ba Đình,27-29 Lê Hồng Phong,,
+290,"Every Half Coffee Roasters – Times City Park 11, 458 Minh Khai",Chuỗi,Specialty,Chưa rõ,Chưa rõ,Dễ thấy,Hai Bà Trưng,"Times City Park 11, 458 Minh Khai",,
+291,Highlands Coffee – 226 Bạch Mai,Chuỗi,Hỗn hợp,Có dấu hiệu,Chưa rõ,Dễ thấy,Hai Bà Trưng,226 Bạch Mai,,
+292,Highlands Coffee – 3 Lương Yên,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Hai Bà Trưng,3 Lương Yên,,
+293,Highlands Coffee – 42 Võ Thị Sáu,Chuỗi,Hỗn hợp,Có dấu hiệu,Hạn chế,Dễ thấy,Hai Bà Trưng,42 Võ Thị Sáu,,
+294,Highlands Coffee – 434 Trần Khát Chân,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Hai Bà Trưng,434 Trần Khát Chân,,
+295,Highlands Coffee – 48 Trần Nhân Tông,Chuỗi,Hỗn hợp,Có dấu hiệu,Chưa rõ,Dễ thấy,Hai Bà Trưng,48 Trần Nhân Tông,,
+296,Highlands Coffee – 91 Trần Đại Nghĩa,Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Hai Bà Trưng,91 Trần Đại Nghĩa,,
+297,"Highlands Coffee – Hoàng Thành Tower, 114 Mai Hắc Đế",Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Hai Bà Trưng,"Hoàng Thành Tower, 114 Mai Hắc Đế",,
+298,"Highlands Coffee – Park Hill 8, Times City",Chuỗi,Hỗn hợp,Có dấu hiệu,Chưa rõ,Dễ thấy,Hai Bà Trưng,"Park Hill 8, Times City",,
+299,"Highlands Coffee – T5 Times City, 458 Minh Khai",Chuỗi,Hỗn hợp,Chưa rõ,Hạn chế,Dễ thấy,Hai Bà Trưng,"T5 Times City, 458 Minh Khai",,
+300,Highlands Coffee – Tầng 5 Vincom Bà Triệu,Chuỗi,Hỗn hợp,Chưa rõ,Không,Dễ thấy,Hai Bà Trưng,Tầng 5 Vincom Bà Triệu,,
+301,"Highlands Coffee – VTC Online, 18 Tam Trinh",Chuỗi,Hỗn hợp,Chưa rõ,Có dấu hiệu,Dễ thấy,Hai Bà Trưng,"VTC Online, 18 Tam Trinh",,
+302,"Highlands Coffee – VinaFor, 127 Lò Đúc",Chuỗi,Hỗn hợp,Có dấu hiệu,Hạn chế,Dễ thấy,Hai Bà Trưng,"VinaFor, 127 Lò Đúc",,
+303,Katinat – 67 Lê Thanh Nghị,Chuỗi,Hỗn hợp,Có dấu hiệu,Chưa rõ,Dễ thấy,Hai Bà Trưng,67 Lê Thanh Nghị,,
+304,Katinat – 98 Phố Huế,Chuỗi,Hỗn hợp,Có dấu hiệu,Chưa rõ,Dễ thấy,Hai Bà Trưng,98 Phố Huế,,
+305,Katinat – E6 Quỳnh Mai,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Hai Bà Trưng,E6 Quỳnh Mai,,
+306,Phê La – 24 ngõ 128C Đại La,Chuỗi,Hỗn hợp,Chưa rõ,Có dấu hiệu,Chưa rõ,Hai Bà Trưng,24 ngõ 128C Đại La,,
+307,Phê La – 318 Phố Huế,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Hai Bà Trưng,318 Phố Huế,,
+308,Phúc Long – 66-68 Trần Xuân Soạn,Chuỗi,Hỗn hợp,Có dấu hiệu,Hạn chế,Dễ thấy,Hai Bà Trưng,66-68 Trần Xuân Soạn,,
+309,Cộng Cà Phê – 116 Cầu Gỗ,Chuỗi,Hỗn hợp,Không phù hợp,Có,Dễ thấy,Hoàn Kiếm,116 Cầu Gỗ,,
+310,Cộng Cà Phê – 27 Nhà Thờ,Chuỗi,Hỗn hợp,Không phù hợp,Có,Dễ thấy,Hoàn Kiếm,27 Nhà Thờ,,
+311,Cộng Cà Phê – 4 Lý Thường Kiệt,Chuỗi,Hỗn hợp,Có dấu hiệu,Hạn chế,Dễ thấy,Hoàn Kiếm,4 Lý Thường Kiệt,,
+312,Cộng Cà Phê – 68 Quán Sứ,Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Hoàn Kiếm,68 Quán Sứ,,
+313,Deep Sii – 5 Phan Huy Chú,Chuỗi,Hỗn hợp,Có dấu hiệu,Có,Dễ thấy,Hoàn Kiếm,5 Phan Huy Chú,,
+314,Deep Sii – 9 ngõ 6 Lê Thánh Tông,Chuỗi,Hỗn hợp,Chưa rõ,Có dấu hiệu,Chưa rõ,Hoàn Kiếm,9 ngõ 6 Lê Thánh Tông,,
+315,Every Half Coffee Roasters – 44B Lý Thường Kiệt,Chuỗi,Specialty,Chưa rõ,Chưa rõ,Dễ thấy,Hoàn Kiếm,44B Lý Thường Kiệt,,
+316,Every Half Coffee Roasters – 6B Chả Cá,Chuỗi,Specialty,Chưa rõ,Hạn chế,Dễ thấy,Hoàn Kiếm,6B Chả Cá,,
+317,"Every Half Coffee Roasters – Bưu Điện HN, 10 Lê Thạch",Chuỗi,Specialty,Chưa rõ,Chưa rõ,Dễ thấy,Hoàn Kiếm,"Bưu Điện HN, 10 Lê Thạch",,
+318,"Every Half Coffee Roasters – Hanoi Tower, 49 Hai Bà Trưng",Chuỗi,Specialty,Chưa rõ,Chưa rõ,Dễ thấy,Hoàn Kiếm,"Hanoi Tower, 49 Hai Bà Trưng",,
+319,"Every Half Coffee Roasters – Hanoi Tower, 69 Thợ Nhuộm",Chuỗi,Specialty,Chưa rõ,Chưa rõ,Dễ thấy,Hoàn Kiếm,"Hanoi Tower, 69 Thợ Nhuộm",,
+320,Highlands Coffee – 1 Hàng Bạc,Chuỗi,Hỗn hợp,Không phù hợp,Có dấu hiệu,Dễ thấy,Hoàn Kiếm,1 Hàng Bạc,,
+321,Highlands Coffee – 129 Lê Duẩn,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Hoàn Kiếm,129 Lê Duẩn,,
+322,Highlands Coffee – 17 Tông Đản (LPB Tower),Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Hoàn Kiếm,17 Tông Đản (LPB Tower),,
+323,Highlands Coffee – 216 Trần Quang Khải (Bảo tàng Lịch sử QG),Chuỗi,Hỗn hợp,Chưa rõ,Có,Chưa rõ,Hoàn Kiếm,216 Trần Quang Khải (Bảo tàng Lịch sử QG),,
+324,Highlands Coffee – 38-40 Lê Thái Tổ,Chuỗi,Hỗn hợp,Chưa rõ,Có dấu hiệu,Dễ thấy,Hoàn Kiếm,38-40 Lê Thái Tổ,,
+325,Highlands Coffee – 8A Lê Thạch (Bưu điện Hà Nội),Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Hoàn Kiếm,8A Lê Thạch (Bưu điện Hà Nội),,
+326,"Highlands Coffee – BIDV Tower, 35 Hàng Vôi",Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Hoàn Kiếm,"BIDV Tower, 35 Hàng Vôi",,
+327,"Highlands Coffee – Bến Tàu Sông Hồng, 46 Chương Dương Độ",Chuỗi,Hỗn hợp,Chưa rõ,Có,Chưa rõ,Hoàn Kiếm,"Bến Tàu Sông Hồng, 46 Chương Dương Độ",,
+328,"Highlands Coffee – Savina, 44-46 Tràng Tiền",Chuỗi,Hỗn hợp,Không phù hợp,Chưa rõ,Dễ thấy,Hoàn Kiếm,"Savina, 44-46 Tràng Tiền",,
+329,Katinat – 33 Bà Triệu,Chuỗi,Hỗn hợp,Không phù hợp,Hạn chế,Dễ thấy,Hoàn Kiếm,33 Bà Triệu,,
+330,Katinat – 60 Lý Thường Kiệt,Chuỗi,Hỗn hợp,Chưa rõ,Hạn chế,Dễ thấy,Hoàn Kiếm,60 Lý Thường Kiệt,,
+331,"Là Việt Coffee – 103 nhà B, ngõ 6 Lê Thánh Tông",Chuỗi,Specialty,Chưa rõ,Có dấu hiệu,Có,Hoàn Kiếm,"103 nhà B, ngõ 6 Lê Thánh Tông",,
+332,Là Việt Coffee – 7 Vọng Đức,Chuỗi,Specialty,Chưa rõ,Chưa rõ,Dễ thấy,Hoàn Kiếm,7 Vọng Đức,,
+333,Phê La – 24 Hàng Cót,Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Hoàn Kiếm,24 Hàng Cót,,
+334,Phê La – 25 Tông Đản,Chuỗi,Hỗn hợp,Chưa rõ,Có dấu hiệu,Dễ thấy,Hoàn Kiếm,25 Tông Đản,,
+335,Phê La – 3B Lê Thái Tổ,Chuỗi,Hỗn hợp,Chưa rõ,Hạn chế,Dễ thấy,Hoàn Kiếm,3B Lê Thái Tổ,,
+336,Phê La – 43 Cửa Đông,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Hoàn Kiếm,43 Cửa Đông,,
+337,Phê La – 45B Lý Thường Kiệt,Chuỗi,Hỗn hợp,Không phù hợp,Hạn chế,Dễ thấy,Hoàn Kiếm,45B Lý Thường Kiệt,,
+338,Phúc Long – 1B Nguyễn Hữu Huân,Chuỗi,Hỗn hợp,Chưa rõ,Hạn chế,Dễ thấy,Hoàn Kiếm,1B Nguyễn Hữu Huân,,
+339,Phúc Long – 50 Hàng Gai,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Hoàn Kiếm,50 Hàng Gai,,
+340,Phúc Long – 82-84 Hàng Điếu (Phúc Long Dragon),Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Hoàn Kiếm,82-84 Hàng Điếu (Phúc Long Dragon),,
+341,Phúc Long – 87 Đinh Tiên Hoàng,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Hoàn Kiếm,87 Đinh Tiên Hoàng,,
+342,Starbucks – 32-34 Nguyễn Hữu Huân,Chuỗi,Hỗn hợp,Có dấu hiệu,Chưa rõ,Dễ thấy,Hoàn Kiếm,32-34 Nguyễn Hữu Huân,,
+343,Starbucks – 54 Hàng Điếu,Chuỗi,Hỗn hợp,Có dấu hiệu,Hạn chế,Dễ thấy,Hoàn Kiếm,54 Hàng Điếu,,
+344,Starbucks – 6A Quang Trung (Reserve),Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Hoàn Kiếm,6A Quang Trung (Reserve),,
+345,"Starbucks – Asia Tower, 6 Nhà Thờ (Reserve)",Chuỗi,Hỗn hợp,Có,Chưa rõ,Dễ thấy,Hoàn Kiếm,"Asia Tower, 6 Nhà Thờ (Reserve)",,
+346,"Starbucks – Bưu Điện Hà Nội, 87 Đinh Tiên Hoàng",Chuỗi,Hỗn hợp,Có dấu hiệu,Chưa rõ,Dễ thấy,Hoàn Kiếm,"Bưu Điện Hà Nội, 87 Đinh Tiên Hoàng",,
+347,"Starbucks – CornerStone, 16 Phan Chu Trinh",Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Hoàn Kiếm,"CornerStone, 16 Phan Chu Trinh",,
+348,"Starbucks – Pacific Place, 83B Lý Thường Kiệt",Chuỗi,Hỗn hợp,Có,Có,Dễ thấy,Hoàn Kiếm,"Pacific Place, 83B Lý Thường Kiệt",,
+349,The Coffee House – 23M Hai Bà Trưng,Chuỗi,Hỗn hợp,Có dấu hiệu,Có,Dễ thấy,Hoàn Kiếm,23M Hai Bà Trưng,,
+350,Trung Nguyên Legend – 5 Lý Quốc Sư,Chuỗi,Truyền thống,Chưa rõ,Chưa rõ,Dễ thấy,Hoàn Kiếm,5 Lý Quốc Sư,,
+351,Trung Nguyên Legend – 52 Hai Bà Trưng,Chuỗi,Truyền thống,Có dấu hiệu,Có dấu hiệu,Dễ thấy,Hoàn Kiếm,52 Hai Bà Trưng,,
+352,"Trung Nguyên Legend – E-Coffee, 35 Nhà Chung",Chuỗi,Truyền thống,Có dấu hiệu,Hạn chế,Dễ thấy,Hoàn Kiếm,"E-Coffee, 35 Nhà Chung",,
+353,Cộng Cà Phê – 75 Trích Sài,Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Tây Hồ,75 Trích Sài,,
+354,Highlands Coffee – 101 Xuân La,Chuỗi,Hỗn hợp,Có dấu hiệu,Có,Dễ thấy,Tây Hồ,101 Xuân La,,
+355,Highlands Coffee – 181 Nhật Chiêu,Chuỗi,Hỗn hợp,Có dấu hiệu,Có dấu hiệu,Dễ thấy,Tây Hồ,181 Nhật Chiêu,,
+356,Highlands Coffee – 213 Trích Sài,Chuỗi,Hỗn hợp,Có dấu hiệu,Chưa rõ,Dễ thấy,Tây Hồ,213 Trích Sài,,
+357,Highlands Coffee – 272 Võ Chí Công (Ciputra),Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Tây Hồ,272 Võ Chí Công (Ciputra),,
+358,Highlands Coffee – 28 Thanh Niên (cửa hàng thứ 1.000),Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Tây Hồ,28 Thanh Niên (cửa hàng thứ 1.000),,
+359,Highlands Coffee – 48 ngõ 15 An Dương Vương,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Chưa rõ,Tây Hồ,48 ngõ 15 An Dương Vương,,
+360,Highlands Coffee – 59-61 Nguyễn Đình Thi,Chuỗi,Hỗn hợp,Không phù hợp,Có,Dễ thấy,Tây Hồ,59-61 Nguyễn Đình Thi,,
+361,Highlands Coffee – 659A Lạc Long Quân,Chuỗi,Hỗn hợp,Chưa rõ,Có dấu hiệu,Dễ thấy,Tây Hồ,659A Lạc Long Quân,,
+362,"Highlands Coffee – Công viên nước Hồ Tây, Nhật Chiêu",Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Tây Hồ,"Công viên nước Hồ Tây, Nhật Chiêu",,
+363,"Highlands Coffee – Syrena, 51 Xuân Diệu",Chuỗi,Hỗn hợp,Có dấu hiệu,Chưa rõ,Dễ thấy,Tây Hồ,"Syrena, 51 Xuân Diệu",,
+364,Highlands Coffee – Tầng 1 WinMart Nhật Tân,Chuỗi,Hỗn hợp,Không phù hợp,Có,Dễ thấy,Tây Hồ,Tầng 1 WinMart Nhật Tân,,
+365,Katinat – 1 Vệ Hồ,Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Tây Hồ,1 Vệ Hồ,,
+366,Katinat – 11 Nguyễn Đình Thi,Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Tây Hồ,11 Nguyễn Đình Thi,,
+367,Katinat – 51 ngõ 52 Tô Ngọc Vân,Chuỗi,Hỗn hợp,Chưa rõ,Có dấu hiệu,Chưa rõ,Tây Hồ,51 ngõ 52 Tô Ngọc Vân,,
+368,"Là Việt Coffee – Lotte Mall West Lake, Lạc Long Quân",Chuỗi,Specialty,Chưa rõ,Không,Dễ thấy,Tây Hồ,"Lotte Mall West Lake, Lạc Long Quân",,
+369,Phê La – 145 Trích Sài,Chuỗi,Hỗn hợp,Có dấu hiệu,Có,Dễ thấy,Tây Hồ,145 Trích Sài,,
+370,"Phê La – Nguyễn Đình Thi, Tây Hồ",Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Tây Hồ,"Nguyễn Đình Thi, Tây Hồ",,
+371,Phúc Long – 51A Nguyễn Đình Thi,Chuỗi,Hỗn hợp,Chưa rõ,Có dấu hiệu,Dễ thấy,Tây Hồ,51A Nguyễn Đình Thi,,
+372,Trung Nguyên Legend – 275 Lạc Long Quân,Chuỗi,Truyền thống,Chưa rõ,Có dấu hiệu,Dễ thấy,Tây Hồ,275 Lạc Long Quân,,
+373,Trung Nguyên Legend – 275 Trích Sài,Chuỗi,Truyền thống,Có dấu hiệu,Có,Dễ thấy,Tây Hồ,"275 Trích Sài, Tây Hồ",,
+374,Deep Sii – 12 Hồ Giám,Chuỗi,Hỗn hợp,Có dấu hiệu,Có,Dễ thấy,Đống Đa,12 Hồ Giám,,
+375,Deep Sii – 144 ngõ 200A Thái Thịnh,Chuỗi,Hỗn hợp,Có dấu hiệu,Có dấu hiệu,Chưa rõ,Đống Đa,144 ngõ 200A Thái Thịnh,,
+376,Highlands Coffee – 109A Đường Láng,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Đống Đa,109A Đường Láng,,
+377,Highlands Coffee – 129 Thái Thịnh,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Đống Đa,129 Thái Thịnh,,
+378,Highlands Coffee – 139 Hào Nam,Chuỗi,Hỗn hợp,Có dấu hiệu,Chưa rõ,Dễ thấy,Đống Đa,139 Hào Nam,,
+379,Highlands Coffee – 192 Hào Nam,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Đống Đa,192 Hào Nam,,
+380,Highlands Coffee – 33 Hoàng Cầu,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Đống Đa,33 Hoàng Cầu,,
+381,Highlands Coffee – 43 Pháo Đài Láng (Học viện Phụ nữ),Chuỗi,Hỗn hợp,Có dấu hiệu,Chưa rõ,Dễ thấy,Đống Đa,43 Pháo Đài Láng (Học viện Phụ nữ),,
+382,Highlands Coffee – 55 Nguyễn Lương Bằng,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Đống Đa,55 Nguyễn Lương Bằng,,
+383,Highlands Coffee – 56 Nguyễn Chí Thanh,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Đống Đa,56 Nguyễn Chí Thanh,,
+384,"Highlands Coffee – Lancaster, 1152-1154 Đường Láng",Chuỗi,Hỗn hợp,Có dấu hiệu,Chưa rõ,Dễ thấy,Đống Đa,"Lancaster, 1152-1154 Đường Láng",,
+385,"Highlands Coffee – Lotte Mipec, 229 Tây Sơn",Chuỗi,Hỗn hợp,Có dấu hiệu,Không,Dễ thấy,Đống Đa,"Lotte Mipec, 229 Tây Sơn",,
+386,"Highlands Coffee – Ocean Park, 1 Đào Duy Anh",Chuỗi,Hỗn hợp,Không phù hợp,Hạn chế,Dễ thấy,Đống Đa,"Ocean Park, 1 Đào Duy Anh",,
+387,"Highlands Coffee – Pullman, 40 Cát Linh",Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Đống Đa,"Pullman, 40 Cát Linh",,
+388,"Highlands Coffee – VCCI Tower, 9 Đào Duy Anh",Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Đống Đa,"VCCI Tower, 9 Đào Duy Anh",,
+389,"Highlands Coffee – VTV, 43 Nguyễn Chí Thanh",Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Đống Đa,"VTV, 43 Nguyễn Chí Thanh",,
+390,Highlands Coffee – Vincom 102 Phạm Ngọc Thạch,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Đống Đa,Vincom 102 Phạm Ngọc Thạch,,
+391,Highlands Coffee – Đối diện 234 Đường Láng (Metro),Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Đống Đa,Đối diện 234 Đường Láng (Metro),,
+392,Katinat – 187 Giảng Võ,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Đống Đa,187 Giảng Võ,,
+393,Là Việt Coffee – 25 ngõ 57 Láng Hạ,Chuỗi,Specialty,Chưa rõ,Chưa rõ,Chưa rõ,Đống Đa,25 ngõ 57 Láng Hạ,,
+394,Phê La – 14 Đặng Tiến Đông,Chuỗi,Hỗn hợp,Chưa rõ,Có dấu hiệu,Dễ thấy,Đống Đa,14 Đặng Tiến Đông,,
+395,Phê La – 18 Huỳnh Thúc Kháng,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Đống Đa,18 Huỳnh Thúc Kháng,,
+396,Phê La – 65 Phạm Ngọc Thạch,Chuỗi,Hỗn hợp,Chưa rõ,Có,Dễ thấy,Đống Đa,65 Phạm Ngọc Thạch,,
+397,Phúc Long – 2 Tôn Đức Thắng,Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Đống Đa,2 Tôn Đức Thắng,,
+398,"Phúc Long – Green Diamond, 93 Láng Hạ",Chuỗi,Hỗn hợp,Có dấu hiệu,Chưa rõ,Dễ thấy,Đống Đa,"Green Diamond, 93 Láng Hạ",,
+399,"Phúc Long – Viet Tower, 1 Thái Hà",Chuỗi,Hỗn hợp,Chưa rõ,Chưa rõ,Dễ thấy,Đống Đa,"Viet Tower, 1 Thái Hà",,
+400,The Coffee House – 30 Hào Nam,Chuỗi,Hỗn hợp,Có dấu hiệu,Chưa rõ,Dễ thấy,Đống Đa,30 Hào Nam,,

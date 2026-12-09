@@ -56,7 +56,7 @@ Rồi merge PR, hoặc vào tab Actions → Deploy → Run workflow. Khoảng 5 
 
 ### 4. Thử
 
-- Mở địa chỉ web app trên máy tính hoặc điện thoại. Có sẵn 14 quán và spot **mẫu** (Hà Nội, TP.HCM, Đà Nẵng) từ `supabase/seed-demo.sql`. Ở xa Hà Nội thì bấm “Xem thử quanh Hồ Gươm”.
+- Mở địa chỉ web app trên máy tính hoặc điện thoại. Có sẵn list **cafe Hà Nội thật** (xem mục “List quán Hà Nội”) và 10 quán ăn, spot **mẫu** từ `supabase/seed-demo.sql`. Ở xa Hà Nội thì bấm “Xem thử quanh Hồ Gươm”.
 - Đăng nhập bằng email trong app, rồi cấp quyền admin cho chính mình (Supabase → SQL Editor):
   ```sql
   update public.profiles set role = 'admin'
@@ -64,7 +64,7 @@ Rồi merge PR, hoặc vào tab Actions → Deploy → Run workflow. Khoảng 5 
   ```
 - Mở CMS, đăng nhập cùng email đó.
 
-Khi có dữ liệu thật, xoá dữ liệu mẫu bằng `delete from public.places where slug like 'demo-%';` và bỏ `./seed-demo.sql` trong `supabase/config.toml`.
+Khi có dữ liệu quán ăn và spot thật, xoá dữ liệu mẫu bằng `delete from public.places where slug like 'demo-%';` và bỏ `./seed-demo.sql` trong `supabase/config.toml`.
 
 ### Chạy trên điện thoại bằng Expo Go
 
@@ -124,13 +124,33 @@ Nguyên tắc bảo mật:
 - Check-in phải trong 150 m, mỗi quán một lần một ngày; không lưu toạ độ người dùng.
 - Giấy tờ nhận quán chỉ admin xem và bị gỡ ngay khi duyệt xong.
 
+### List quán Hà Nội
+
+List 400 cafe tổng hợp nằm ở `supabase/data/hanoi-cafes.csv` (tên, phân loại, làm việc, ngoài trời, quán ẩn, quận cũ, địa chỉ, món). Không lấy điểm, số review, trích review hay link Google Maps.
+
+1. Sửa hoặc thêm dòng trong `hanoi-cafes.csv` rồi push. Workflow **Tìm toạ độ quán** tự tìm toạ độ trên OpenStreetMap cho dòng mới hoặc dòng đổi địa chỉ, ghi vào `hanoi-cafes-geo.csv`, sinh lại `supabase/seed-hanoi-cafes.sql` và commit vào nhánh đó.
+2. Merge vào `main` thì workflow Deploy nạp lên Supabase. Chạy lại không tạo bản trùng; nhãn đã có phiếu người dùng giữ nguyên.
+
+Cột `precision` trong `hanoi-cafes-geo.csv` cho biết toạ độ chuẩn tới đâu: `poi` (khớp tên quán trên bản đồ), `house` (khớp số nhà), `street` (giữa phố, có thể lệch vài trăm mét), `none` (chưa tìm được, chưa đưa vào app). Sửa tay thì điền `lat`, `lng`, đặt `precision` là `manual`, rồi chạy `node scripts/cafes/build-seed.mjs`.
+
+Các cột của list thành nhãn như sau:
+
+| Cột trong list | Nhãn trong app |
+| --- | --- |
+| Kiểu menu Specialty | Specialty |
+| Kiểu menu Truyền thống | Cà phê phin |
+| Món có “trứng”, “muối” | Cà phê trứng, Cà phê muối |
+| Làm việc: Có / Có dấu hiệu | Ngồi làm việc: hiện ngay / chờ người dùng xác nhận |
+| Outdoor: Có / Có dấu hiệu, Hạn chế | Ngoài trời: hiện ngay / chờ người dùng xác nhận |
+| Hidden: Có, Kín lối | Trong ngõ, khó thấy |
+
 ### Test migration
 
 ```bash
 npm run db:test
 ```
 
-Script dựng một cụm Postgres tạm, giả lập phần nền của Supabase (`supabase/tests/supabase-stubs.sql`), chạy toàn bộ migration, seed hai lần, rồi chạy các file `supabase/tests/*.test.sql` (RLS, RPC, check-in, chat, label, nhận quán). Cần Postgres 15+ và PostGIS cài sẵn (`apt install postgresql-16-postgis-3`). CI chạy cùng script với container `postgis/postgis`.
+Script dựng một cụm Postgres tạm, giả lập phần nền của Supabase (`supabase/tests/supabase-stubs.sql`), chạy toàn bộ migration, seed hai lần, rồi chạy các file `supabase/tests/*.test.sql` (RLS, RPC, check-in, chat, label, nhận quán). Sau đó nạp dữ liệu mẫu và list quán Hà Nội, chạy `*.demo.sql`. Cần Postgres 15+ và PostGIS cài sẵn (`apt install postgresql-16-postgis-3`). CI chạy cùng script với container `postgis/postgis`.
 
 ## Lệnh khác
 

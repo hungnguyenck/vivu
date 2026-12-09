@@ -30,6 +30,7 @@ insert into public.labels (group_key, key, name_vi, name_en, definition_vi, appl
   ('vibe', 'outdoor', 'Ngoài trời', 'Outdoor seating', null, null, 30),
   ('vibe', 'cozy', 'Ấm cúng', 'Cozy', null, '{cafe,restaurant,bar,dessert}', 40),
   ('vibe', 'music', 'Nhạc sống', 'Live music', null, '{cafe,bar,restaurant}', 50),
+  ('vibe', 'in_alley', 'Trong ngõ, khó thấy', 'Tucked away', 'Lối vào trong ngõ, trong tập thể hoặc trên tầng, phải để ý mới thấy.', '{cafe,restaurant,eatery,bar,dessert}', 60),
   ('amenity', 'wifi', 'Wifi mạnh', 'Fast wifi', null, '{cafe,restaurant,dessert}', 10),
   ('amenity', 'outlets', 'Nhiều ổ cắm', 'Power outlets', null, '{cafe}', 20),
   ('amenity', 'aircon', 'Máy lạnh', 'Air conditioning', null, '{cafe,restaurant,eatery,dessert,bar}', 30),
