@@ -1,0 +1,19 @@
+# Cấu hình tối thiểu cho Supabase CLI. Dùng `supabase link --project-ref <ref>` rồi `supabase db push`.
+project_id = "vivu"
+
+[db]
+major_version = 17
+
+[db.seed]
+enabled = true
+# seed-demo.sql: quán ăn và spot MẪU để thử app, bỏ khi có dữ liệu thật.
+# seed-hanoi-cafes.sql: list cafe Hà Nội thật, sinh từ supabase/data bằng scripts/cafes.
+sql_paths = ["./seed.sql", "./seed-demo.sql", "./seed-hanoi-cafes.sql"]
+
+[auth]
+site_url = "http://localhost:8081"
+additional_redirect_urls = ["vivu://", "http://localhost:5173"]
+
+[auth.email]
+enabled = true
+enable_confirmations = false

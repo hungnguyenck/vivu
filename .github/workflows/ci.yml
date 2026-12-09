@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  app:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build:cms
+      - run: npm run build:web
+        env:
+          EXPO_OFFLINE: '1'
+
+  database:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgis/postgis:16-3.4
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y postgresql-client
+      # Image postgis/postgis cài sẵn PostGIS vào schema public của DB postgres.
+      # Supabase thì không, nên test trên DB sạch tạo từ template0 cho giống thật.
+      - run: psql postgresql://postgres:postgres@localhost:5432/postgres -c 'create database vivu_test template template0'
+      - run: bash supabase/tests/run-local.sh
+        env:
+          DATABASE_URL: postgresql://postgres:postgres@localhost:5432/vivu_test
