@@ -1,401 +1,401 @@
 id,lat,lng,precision,matched,hash
-1,21.041633,105.848027,street,"Phố Hồng Phúc, Hoè Nhai, Phường Ba Đình",8d7e6718fb
-2,21.020803,105.848314,poi,"All Day Coffee, Phố Quang Trung, Tổ dân phố Trần Hưng Đạo",884699cf5f
-3,21.041793,105.845523,house,"Aramour Coffee, 9, Ngõ Hàng Bún",770dfe7edd
-4,21.041732,105.841228,street,"Phố Đặng Dung, Yên Ninh, Phường Ba Đình",8548a5ab42
-5,21.041440,105.844706,house,"Gasfein, 46, Phố Hàng Bún",0142bd489d
-6,21.043431,105.844217,area,"Yên Ninh, Phường Ba Đình, Hà Nội",b61a7d58a7
-7,,,none,,c623b5c19b
-8,,,none,,4463aecf4e
-9,21.042835,105.843158,poi,"Off street fine coffee, Ngõ Yên Thành, Yên Ninh",0aec7dfa04
-10,,,none,,9d9b88379f
-11,21.041553,105.840024,poi,"tranquil Books & Coffee, Phố Nguyễn Biểu, Ngũ Xá",79e41a2a29
-12,21.046147,105.840907,area,"Ngũ Xá, Phường Ba Đình, Hà Nội",0ff873b6ac
-13,,,none,,09ddf52f69
-14,,,none,,b123a767ff
-15,,,none,,a92d666e8b
-16,21.053172,105.781722,street,"Hoàng Quốc Việt, Đường cao tốc Vành đai 3 TP. Hà Nội, Phường Phú Diễn",8b184ba9dc
-17,21.016832,105.800237,street,"Phố Nguyễn Vĩnh Bảo, Tổ dân phố 18, Phường Yên Hòa",665a8e0ecc
-18,21.031073,105.794968,street,"Ngách 110 Ngõ 165 Đường Cầu Giấy, Thượng Yên Quyết, Kẻ Cót",5dacd96424
-19,21.010953,105.802143,street,"Phố Đỗ Quang, Kẻ Giàn, Tổ dân phố 29",4a5dc44de4
-20,21.016466,105.858287,house,"34, Phố Tăng Bạt Hổ, Tổ dân phố Phạm Đình Hổ 4",5234f0ea58
-21,21.017951,105.856840,house,"phúc hưng, 14D, Phố Hàng Chuối",c2c8a26cb2
-22,21.018267,105.847987,street,"Phố Hồ Xuân Hương, Tổ dân phố Nguyễn Du 2, Phường Hai Bà Trưng",7efcd4ff46
-23,21.015163,105.856802,street,"Phố Lò Đúc, Tổ dân phố Phạm Đình Hổ 4, Phường Hai Bà Trưng",9602d67329
-24,21.020198,105.852749,poi,"The Berryfield Coffee Co., 10B, Phố Nguyễn Chế Nghĩa",49df13cf20
-25,20.976802,105.778364,street,"Phố Yết Kiêu, Vạn Phúc, Phường Hà Đông",646d5b510d
-26,21.025722,105.852430,street,"Phố Hàng Khay, Tổ dân phố Tràng Tiền, Phường Hoàn Kiếm",18f4fd125d
-27,21.021407,105.847189,street,"Ngõ Xóm Hạ Hồi, Tổ dân phố Trần Hưng Đạo, Phường Cửa Nam",8155d29dcf
-28,21.019053,105.854505,street,"Ngõ Hàm Long 2, Tổ dân phố Hàm Long, Phường Cửa Nam",004fce112e
-29,21.024628,105.842998,street,"Phố Phan Bội Châu, Tổ dân phố Nam Ngư, Phường Cửa Nam",7354f7bdec
-30,21.035269,105.848543,poi,"Cà Phê Blackbird, 63B, Phố Lãn Ông",32130ddfe9
-31,21.022654,105.858495,street,"Ngõ 3B Đặng Thái Thân, Tổ dân phố Lê Thánh Tông, Phường Cửa Nam",dd58264952
-32,21.034052,105.851700,house,"C.O.C Legacy, 84, Phố Hàng Bạc",36d093d4d6
-33,21.029537,105.858813,street,"Phố Chương Dương Độ, Phường Hồng Hà, Hà Nội",47f8541c7c
-34,21.033506,105.844752,house,"Dream Beans Coffee, 79, Phố Lý Nam Đế",d9b45eff50
-35,21.024628,105.842998,street,"Phố Phan Bội Châu, Tổ dân phố Nam Ngư, Phường Cửa Nam",929e68f40f
-36,21.035578,105.846752,street,"Phố Hàng Vải, Tổ dân phố Hàng Bồ 1, Phường Hoàn Kiếm",76242a6b86
-37,21.020150,105.857626,house,"Quán Cà phê Habakuk, 4, Ngõ Phan Huy Chú",07c919aeba
-38,20.970689,105.761260,street,"Ngô Quyền, BT6, Phường Hà Đông",7d9b012b6f
-39,21.019823,105.848755,street,"Phố Trương Hán Siêu, Tổ dân phố Quang Trung, Phường Cửa Nam",ee88183268
-40,21.036695,105.852714,house,"Chopsticks, 15, Phố Chợ Gạo",0f03b46cd2
-41,21.028732,105.845402,street,"Ngõ Hội Vũ, Tổ dân phố Hàng Bông 1, Phường Hoàn Kiếm",428931ebff
-42,21.035578,105.846752,street,"Phố Hàng Vải, Tổ dân phố Hàng Bồ 1, Phường Hoàn Kiếm",9db23ff28c
-43,21.035008,105.844968,street,"Phố Lý Nam Đế, Tổ dân phố Hàng Mã 3, Phường Hoàn Kiếm",d701de08b9
-44,20.994096,105.902361,street,"Đường xe máy Cầu Thanh Trì, Đông Dư Thượng, Thôn 1",84ffe25025
-45,21.028690,105.848162,street,"Ngõ Thọ Xương, Tổ dân phố Hàng Trống 2, Phường Hoàn Kiếm",01f7a81aef
-46,21.035587,105.853795,street,"Phố Hàng Chĩnh, Tổ dân phố Hàng Buồm 2, Phường Hoàn Kiếm",0145d45700
-47,21.023508,105.847828,street,"Phố Thợ Nhuộm, Tổ dân phố Dã Tượng, Phường Cửa Nam",aaa515a965
-48,21.033822,105.843632,street,"Phố Tôn Thất Thiệp, Tổ dân phố Điện Biên, Phường Hoàn Kiếm",661f433109
-49,21.032235,105.845752,street,"Phố Nguyễn Quang Bích, Tổ dân phố Cửa Đông 1, Phường Hoàn Kiếm",c5313c06fd
-50,21.021407,105.847189,street,"Ngõ Xóm Hạ Hồi, Tổ dân phố Trần Hưng Đạo, Phường Cửa Nam",ee02c7cbc3
-51,,,none,,26e3ba80ee
-52,,,none,,8af4555637
-53,21.020175,105.847157,poi,"186 Coffee Roasters, Ngõ Trần Quốc Toản, Tổ dân phố Trần Hưng Đạo",c4f8bf0dc6
-54,21.048920,105.880499,street,"Ngõ 2 Phố Ngô Gia Khảm, Tổ dân phố 20, Phường Bồ Đề",8f402aeab7
-55,21.041601,105.865255,street,"Đường Long Biên – Xuân Quan, Tổ dân phố 33, Phường Bồ Đề",0d8d2aed6d
-56,21.068405,105.823470,poi,"Capella Coffee Roaster, 74, Đường Tô Ngọc Vân",0da357e013
-57,21.061832,105.830550,street,"Phố Từ Hoa, Nghi Tàm, Phường Tây Hồ",888804181f
-58,21.043359,105.819737,street,"Ngõ 11 Dốc Tam Đa, Thụy Khuê, Phường Tây Hồ",65b9b95a9e
-59,,,none,,55c6e49dd6
-60,21.059489,105.829844,house,"Cà Phê KOK, 150, Phố Từ Hoa",e39044d78d
-61,21.068303,105.823209,house,"49, Đường Tô Ngọc Vân, Quảng Bá",72b763e5d1
-62,21.072606,105.828992,street,"Quảng An, Đường Hoa, Phường Hồng Hà",9898b0761f
-63,21.072606,105.828992,street,"Quảng An, Đường Hoa, Phường Hồng Hà",6eaf57d02d
-64,21.068184,105.825077,street,"Đường Tô Ngọc Vân, Quảng Bá, Phường Tây Hồ",054a090e77
-65,21.058464,105.832356,area,"Nghi Tàm, Phường Tây Hồ, Hà Nội",6142fb8459
-66,21.055702,105.835478,house,"Cửa hàng thời trang Makaw, 174, Phố Yên Phụ",daadb0d44e
-67,,,none,,d226f9cfe9
-68,21.018829,105.818856,street,"Phố Mai Anh Tuấn, Tổ dân phố 19, Phường Ô Chợ Dừa",a24f5e87c8
-69,21.028628,105.837177,poi,"Ardor, Phố Nguyễn Khuyến, Yên Thế",f9eb89259f
-70,,,none,,7526996e32
-71,21.014607,105.816525,street,"Ngõ 165 Phố Thái Hà, Tổ dân phố 15, Phường Đống Đa",02d147fa35
-72,21.018614,105.825835,street,"Ngõ 31 Phố Hoàng Cầu, Tổ dân phố 1, Phường Đống Đa",d1ce40e4a4
-73,,,none,,85d4184cb2
-74,21.028038,105.836338,house,"Refined, 43, Phố Văn Miếu",fa9dadf608
-75,21.015453,105.804923,street,"Cầu vượt Nguyễn Chí Thanh - Trần Duy Hưng, Tổ dân phố 13, Phường Láng",3ae524de17
-76,21.009361,105.832796,street,"Ngõ 4A Phố Đặng Văn Ngữ, Khu tập thể Trung Tự, Tổ dân phố 2",ba9f582a44
-77,20.946838,105.699070,street,"Đường Long Châu, Phụng Châu, Phường Chương Mỹ",b07e8b0fb4
-78,21.040989,105.847867,street,"Phố Nguyễn Trung Trực, Hoè Nhai, Phường Ba Đình",ce2041b685
-79,21.032012,105.845024,poi,"Coffee Bình Minh, 12A, Tập thể Chắn 5 Trần Phú",a598fa1cce
-80,21.042118,105.843761,street,"Phố Quán Thánh, Yên Thành, Phường Ba Đình",4d6dc70d01
-81,21.043165,105.844178,house,"Khách Sạn Douceur de l'aube, 25, Phố Yên Ninh",4beba75f41
-82,21.044622,105.844489,street,"Phố Nguyễn Khắc Nhu, Thạch Khối, Phường Ba Đình",ebe5dc415d
-83,21.042667,105.841434,house,"146, Phố Quán Thánh, Yên Ninh",fcd86d8c6d
-84,21.033213,105.802569,poi,"Cà Phê Cuối Ngõ, Ngõ 68 Đường Cầu Giấy, Dịch Vọng Tiền",2d8a3838ad
-85,21.018186,105.852248,street,"Phố Lê Văn Hưu, Tổ dân phố Ngô Quyền, Phường Cửa Nam",cfb9f2a100
-86,21.017212,105.850472,poi,"Cà Phê Thái, 27, Phố Triệu Việt Vương",aa3ed3fe09
-87,21.014054,105.850571,poi,"Cafe Thọ, 117, Phố Triệu Việt Vương",19f8b8a3ff
-88,21.005952,105.859162,poi,"Cà Phê Hồ Thanh Nhàn, Ngõ 281 Đ. Trần Khát Chân, Tổ dân phố 16",e129ea6a97
-89,21.032236,105.851068,poi,"Cafè Phố Cổ, 11, Phố Hàng Gai",1d74e67d91
-90,21.048565,105.852422,area,"Phường Hồng Hà, Hà Nội, 11025",0e40b8b162
-91,21.031999,105.852386,poi,"Cafe Dinh, 13, Phố Đinh Tiên Hoàng",c163ac95ae
-92,21.033606,105.854622,poi,"Cà Phê Giảng - Cà Phê Trứng, 39, Phố Nguyễn Hữu Huân",c841f24891
-93,21.035156,105.854478,street,"Phố Nguyễn Hữu Huân, Tổ dân phố Hàng Buồm 2, Phường Hoàn Kiếm",43f11c3b33
-94,21.035578,105.846752,street,"Phố Hàng Vải, Tổ dân phố Hàng Bồ 1, Phường Hoàn Kiếm",0ee90491e5
-95,21.032182,105.854499,poi,"Cà Phê Lam, Phố Hàng Thùng, Tổ dân phố Hàng Bạc 1",bcfeebf3ce
-96,21.036327,105.849330,house,"Công an phường Hàng Đào, 2, Phố Hàng Cá",6c82ed720c
-97,21.028777,105.846318,street,"Phố Quán Sứ, Tổ dân phố Hàng Bông 1, Phường Hoàn Kiếm",f5ca8e687d
-98,21.023409,105.844159,street,"Trần Hưng Đạo, Tổ dân phố Quán Sứ, Phường Cửa Nam",12e08a76c2
-99,21.033140,105.853252,house,"8, Phố Gia Ngư, Tổ dân phố Hàng Bạc 2",3e011151f0
-100,21.031841,105.848395,poi,"Cà Phê Hương Mai, 15, Phố Hàng Mành",8d14e876a3
-101,21.030525,105.848587,poi,"Cà Phê Loading T, 8, Phố Chân Cầm",8909685a4a
-102,21.024053,105.856279,street,"Ngõ Tràng Tiền, Tổ dân phố Hai Bà Trưng, Phường Cửa Nam",a82a9d12f8
-103,21.038478,105.844979,poi,"Reng Reng Café, Ngõ 12B Phố Lý Nam Đế, Tổ dân phố Hàng Mã 3",a0b87b2b19
-104,21.033061,105.852458,street,"Phố Gia Ngư, Tổ dân phố Hàng Bạc 2, Phường Hoàn Kiếm",0785b5c1bd
-105,21.033282,105.850263,poi,"Vie Coffee and Tea, Phố Lương Văn Can, Tổ dân phố Hàng Gai 3",be52cdb12d
-106,,,none,,077d916fba
-107,21.051459,105.838786,poi,"Cà Phê Duy Trí, 43A, Phố Yên Phụ",467b642e02
-108,,,none,,d91cb32b0c
-109,21.016467,105.814849,street,"Cầu vượt Láng Hạ - Huỳnh Thúc Kháng, Tổ dân phố 15, Phường Đống Đa",497de6cb20
-110,21.016467,105.814849,street,"Cầu vượt Láng Hạ - Huỳnh Thúc Kháng, Tổ dân phố 15, Phường Đống Đa",34ab24bcb5
-111,21.042321,105.845238,street,"Phố Hàng Bún, Yên Thành, Phường Ba Đình",0a16cbd32e
-112,21.027299,105.815009,street,"Phố Nguyễn Công Hoan, Ngọc Khánh, Tổ dân phố 6",4c0f52e01e
-113,21.036364,105.816385,street,"Phố Đội Cấn, Liễu Giai, Phường Ngọc Hà",4ad94db6d2
-114,21.041732,105.841228,street,"Phố Đặng Dung, Yên Ninh, Phường Ba Đình",862b4df0dd
-115,20.933637,105.858994,street,"Đường cao tốc Pháp Vân - Cầu Giẽ, Cổ Điển B, Văn Điển",37620f201d
-116,21.042118,105.843761,street,"Phố Quán Thánh, Yên Thành, Phường Ba Đình",aff2d45830
-117,21.032793,105.807984,street,"Phố Đào Tấn, Tổ dân phố 2, Phường Giảng Võ",0d4e32b2a8
-118,21.042310,105.843297,house,"114, Phố Quán Thánh, Yên Thành",111a2e304c
-119,21.043285,105.844217,street,"Ngõ Yên Ninh, Yên Ninh, Phường Ba Đình",168ece7ccd
-120,21.041594,105.845837,house,"DIY Coffee, 17, Phố Phan Huy Ích",fa94eb1ca5
-121,21.046147,105.840907,area,"Ngũ Xá, Phường Ba Đình, Hà Nội",dfeab933f3
-122,21.041633,105.848027,street,"Phố Hồng Phúc, Hoè Nhai, Phường Ba Đình",9d895fd470
-123,20.983264,105.791967,street,"Đường Trần Phú, Phường Hà Đông, Hà Nội",34a6a5b8c6
-124,21.046032,105.840049,street,"Phố Trấn Vũ, Ngũ Xá, Phường Ba Đình",4e7fadebee
-125,,,none,,a4fd55038d
-126,21.041732,105.841228,street,"Phố Đặng Dung, Yên Ninh, Phường Ba Đình",39ce4b6cf4
-127,21.041488,105.845590,poi,"Manzi Art Space and Cafe, 14, Phố Phan Huy Ích",9d6f08bf61
-128,21.041562,105.843548,house,"Cà Phê Chum, 81, Phố Yên Ninh",609ed13bfb
-129,21.041639,105.845636,house,"Amélie Cakery, 12, Ngõ Hàng Bún",7c64596d62
-130,21.041463,105.845708,street,"Phố Phan Huy Ích, Thạch Khối, Phường Ba Đình",a1275cab69
-131,21.042042,105.843829,house,"Day Off Coffee, 98, Phố Quán Thánh",066990eb89
-132,21.037372,105.826070,poi,"Cho phiên xanh, Ngõ 158 Phố Ngọc Hà, Ngọc Hà",bd53978654
-133,21.036364,105.816385,street,"Phố Đội Cấn, Liễu Giai, Phường Ngọc Hà",98d9cba839
-134,21.033893,105.815916,street,"Ngõ 3 Vạn Phúc, Liễu Giai, Phường Ngọc Hà",49e3d7cf8f
-135,21.042029,105.843684,house,"33, Phố Quán Thánh, Yên Thành",d6d9ab8df3
-136,21.047879,105.842651,street,"Đường Yên Phụ, Ngũ Xá, Phường Ba Đình",bb82378b4e
-137,21.042118,105.843761,street,"Phố Quán Thánh, Yên Thành, Phường Ba Đình",fa46b0108b
-138,21.046032,105.840049,street,"Phố Trấn Vũ, Ngũ Xá, Phường Ba Đình",7269184a00
-139,21.041463,105.845708,street,"Phố Phan Huy Ích, Thạch Khối, Phường Ba Đình",27716ac2bb
-140,21.041986,105.845158,poi,"The Corner Café, 1, Ngõ Hàng Bún",c018c30a3c
-141,21.036364,105.816385,street,"Phố Đội Cấn, Liễu Giai, Phường Ngọc Hà",1f67cafc0a
-142,21.042118,105.843761,street,"Phố Quán Thánh, Yên Thành, Phường Ba Đình",9e5cfb20af
-143,21.041525,105.842379,street,"Phố Cửa Bắc, Yên Thành, Phường Ba Đình",666768c811
-144,21.018457,105.812288,house,"Trung tâm Nghệ thuật Âu Cơ, 8, Phố Huỳnh Thúc Kháng",98c68a73d8
-145,21.041069,105.846338,poi,"Van The Cafe, Phố Hoè Nhai, Hoè Nhai",21bb8432a7
-146,21.042118,105.843761,street,"Phố Quán Thánh, Yên Thành, Phường Ba Đình",4c29db0b97
-147,21.041525,105.842379,street,"Phố Cửa Bắc, Yên Thành, Phường Ba Đình",f6b41f6320
-148,21.036364,105.816385,street,"Phố Đội Cấn, Liễu Giai, Phường Ngọc Hà",ce461569f3
-149,,,none,,ef45631d06
-150,,,none,,c13f955be3
-151,20.933637,105.858994,street,"Đường cao tốc Pháp Vân - Cầu Giẽ, Cổ Điển B, Văn Điển",bfa68adffb
-152,,,none,,93832c5d10
-153,21.009985,105.805016,street,"Phố Hoàng Ngân, Khu đô thị Trung Hòa – Nhân Chính, Tổ dân phố 38",a2c5e15886
-154,21.017857,105.788071,street,"Phố Nguyễn Thị Duệ, Khu đô thị Nam Trung Yên, Tổ dân phố 7",4f2c0a9344
-155,,,none,,3757007b23
-156,21.044349,105.790741,street,"Ngõ 82 Nghĩa Tân, Phường Nghĩa Đô, Hà Nội",57ee2fc9f1
-157,21.010953,105.802143,street,"Phố Đỗ Quang, Kẻ Giàn, Tổ dân phố 29",4c10ac1d81
-158,21.023409,105.844159,street,"Trần Hưng Đạo, Tổ dân phố Quán Sứ, Phường Cửa Nam",35fad78577
-159,21.037467,105.802332,street,"Ngõ 92 Đường Nguyễn Khánh Toàn, Đoài Môn, Làng Nghĩa Đô",6f72548f58
-160,21.048942,105.784172,poi,"Tiny Post Cafe, 33, Ngách 234/29 Đường Hoàng Quốc Việt",3196851ba2
-161,21.007867,105.843244,street,"Đường Đại Cồ Việt, Tổ dân phố Lê Đại Hành 1, Phường Hai Bà Trưng",9fba8f29d9
-162,21.013275,105.849985,house,"Trường Mầm non Lê Đại Hành, 31, Phố Bùi Thị Xuân",c2eae88d7b
-163,21.001808,105.849406,street,"Phố Tạ Quang Bửu, Tổ dân phố 46, Phường Bạch Mai",68bd1eff0e
-164,21.017394,105.856690,street,"Ngõ Hàng Chuối 2, Tổ dân phố Phạm Đình Hổ 3, Phường Hai Bà Trưng",6c841c63bf
-165,21.012904,105.850874,house,"Red Building Apartment, 88, Phố Mai Hắc Đế",afbc554fb8
-166,21.016611,105.858097,house,"9, Phố Phạm Đình Hổ, Tổ dân phố Phạm Đình Hổ 4",a9b7fdeca9
-167,21.015896,105.851493,street,"Phố Huế, Tổ dân phố Nguyễn Du 3, Phường Hai Bà Trưng",85efeb8763
-168,21.019880,105.841958,street,"Phố Đỗ Hành, Tổ dân phố Nguyễn Du 1, Phường Hai Bà Trưng",0818bd5a04
-169,21.017394,105.856690,street,"Ngõ Hàng Chuối 2, Tổ dân phố Phạm Đình Hổ 3, Phường Hai Bà Trưng",ec5c97a54e
-170,21.016584,105.854105,street,"Phố Thi Sách, Tổ dân phố Phạm Đình Hổ 2, Phường Hai Bà Trưng",ff28d04708
-171,21.025324,105.851692,house,"Phở hà nội, 11, Phố Bà Triệu",610947fba7
-172,21.020588,105.857277,street,"Phố Phan Huy Chú, Tổ dân phố Phan Chu Trinh, Phường Cửa Nam",a5e39fa81c
-173,21.020036,105.858417,street,"Phố Lê Thánh Tông, Tổ dân phố Lê Thánh Tông, Phường Cửa Nam",c71a190eb9
-174,21.029256,105.843740,house,"Soft pillow hostel, 9, Phố Tống Duy Tân",df8104e1cb
-175,21.033803,105.851960,poi,"Bancông Café & Restaurant, 2, Phố Đinh Liệt",ad55970553
-176,21.031374,105.853940,poi,"Giao Mua Coffee, 77, Phố Lò Sũ",cef04d957d
-177,21.036875,105.852869,street,"Phố Chợ Gạo, Tổ dân phố Hàng Buồm 2, Phường Hoàn Kiếm",f4a00e7dfa
-178,21.031828,105.849745,poi,"Gau Coffee & Bakery, 82, Phố Hàng Gai",f3c43e04be
-179,21.032611,105.853818,street,"Phố Hàng Bè, Tổ dân phố Hàng Bạc 1, Phường Hoàn Kiếm",5713b39f9c
-180,21.029155,105.849521,house,"Cà Phê Hanoi House, 2/F 47a, Phố Lý Quốc Sư",d758c98eed
-181,21.030791,105.850267,poi,"Hidden Alley, 9B, Ngõ Báo Khánh",886c7a17bb
-182,21.033589,105.855029,poi,"Hidden Gem Coffee, Phố Hàng Tre, Tổ dân phố Lý Thái Tổ 1",6950ff1494
-183,21.040019,105.850499,poi,"Hoa' Xa Cafe, 16, Cầu Long Biên",1157eaf93c
-184,21.029573,105.845818,street,"Phố Hàng Bông, Tổ dân phố Hàng Bông 1, Phường Hoàn Kiếm",91dcad2ca0
-185,21.025481,105.852819,poi,"L'Étage, Phố Hàng Khay, Tổ dân phố Tràng Tiền",e2fb004f28
-186,21.019053,105.854505,street,"Ngõ Hàm Long 2, Tổ dân phố Hàm Long, Phường Cửa Nam",9bf0cce984
-187,21.020705,105.849088,street,"Phố Ngô Văn Sở, Tổ dân phố Quang Trung, Phường Cửa Nam",779020a5e7
-188,21.029392,105.843695,street,"Phố Tống Duy Tân, Tổ dân phố Cửa Đông 2, Phường Hoàn Kiếm",7dee498c42
-189,21.028535,105.848394,poi,"Miên Man Cafe, 3, Phố Ấu Triệu",a5ab594092
-190,21.035008,105.844968,street,"Phố Lý Nam Đế, Tổ dân phố Hàng Mã 3, Phường Hoàn Kiếm",0a51b91800
-191,21.025883,105.858699,house,"36 Plus Lab, 1B, Phố Lê Phụng Hiểu",f0952c63ca
-192,21.035937,105.853232,street,"Phố Mã Mây, Tổ dân phố Hàng Buồm 2, Phường Hoàn Kiếm",28f4b8a3a5
-193,21.035578,105.846752,street,"Phố Hàng Vải, Tổ dân phố Hàng Bồ 1, Phường Hoàn Kiếm",db64b0e684
-194,21.020063,105.846182,street,"Phố Nguyễn Gia Thiều, Tổ dân phố Trần Hưng Đạo, Phường Cửa Nam",3fb1246aae
-195,,,none,,d945ce2a12
-196,21.035008,105.844968,street,"Phố Lý Nam Đế, Tổ dân phố Hàng Mã 3, Phường Hoàn Kiếm",258a0caabe
-197,21.025883,105.858699,house,"36 Plus Lab, 1B, Phố Lê Phụng Hiểu",658e9cfe63
-198,21.029152,105.846191,poi,"The Hanoi Social Club, 6, Ngõ Hội Vũ",074ac4d783
-199,20.967166,105.776836,street,"Phố Lương Văn Can, Phường Hà Đông, Hà Nội",6f03de39af
-200,21.029047,105.849678,poi,"The Running Bean, 22, Phố Nhà Thờ",118994d28b
-201,21.024578,105.851805,street,"Phố Hai Bà Trưng, Tổ dân phố Bà Triệu, Phường Cửa Nam",05f8440959
-202,21.021407,105.847189,street,"Ngõ Xóm Hạ Hồi, Tổ dân phố Trần Hưng Đạo, Phường Cửa Nam",5504f3aa32
-203,21.029141,105.842528,street,"Đường Điện Biên Phủ, Tổ dân phố Phan Bội Châu, Phường Ba Đình",a7a9fa2415
-204,21.029396,105.843568,poi,"Xofa, Phố Tống Duy Tân, Tổ dân phố Cửa Đông 2",bdc7b3ef15
-205,21.019823,105.848755,street,"Phố Trương Hán Siêu, Tổ dân phố Quang Trung, Phường Cửa Nam",5bb90b3079
-206,,,none,,1df04915c7
-207,21.020705,105.849088,street,"Phố Ngô Văn Sở, Tổ dân phố Quang Trung, Phường Cửa Nam",aa3d73ba6f
-208,20.966124,105.778710,street,"Phố Lê Lai, Phường Hà Đông, Hà Nội",89d876ab52
-209,20.974212,105.789677,street,"Kiot 19-20 CT7B KĐT Văn Quán, Phố Nguyễn Khuyến, Khu đô thị Văn Quán",544ba18ea9
-210,21.068038,105.825437,poi,"Bonjour Cafe, 11, Đường Tô Ngọc Vân",cd1fe19823
-211,21.053690,105.834752,street,"Phố Vũ Miên, Yên Phụ, Phường Tây Hồ",3f337de030
-212,21.072606,105.828992,street,"Quảng An, Đường Hoa, Phường Hồng Hà",b94978ab9e
-213,21.072606,105.828992,street,"Quảng An, Đường Hoa, Phường Hồng Hà",be48a35f10
-214,21.041566,105.850835,street,"Đường 1, An Xá, Phường Hồng Hà",dff7c97f14
-215,21.053690,105.834752,street,"Phố Vũ Miên, Yên Phụ, Phường Tây Hồ",92a36978fe
-216,,,none,,2fcf5a82f6
-217,21.061357,105.827360,poi,"Cà Phê Lá Studio, Khu biệt thự bán đảo Hồ Tây, Ngõ 31 Đường Xuân Diệu",077761623a
-218,21.065404,105.824454,poi,"Milk & Honey, Đường Tây Hồ, Quảng Bá",9f8541633a
-219,21.068184,105.825077,street,"Đường Tô Ngọc Vân, Quảng Bá, Phường Tây Hồ",835181eba9
-220,21.090349,105.790784,street,"Đường An Dương Vương, Liên Phượng, Phường Phú Thượng",d452106286
-221,21.057717,105.832645,poi,"Philo Garden, Ngách 1/5 Phố Từ Hoa, Nghi Tàm",0468c44139
-222,21.059447,105.829783,poi,"PingPong café & décor, 148, Phố Từ Hoa",496b9bd896
-223,21.053325,105.808965,street,"Đường Lạc Long Quân, Trích Sài, Kẻ Bưởi",1f85499bfb
-224,21.065931,105.823535,poi,"Thu Garden Cafe, Phố Quảng Bá, Quảng Bá",966506f8db
-225,21.065082,105.810808,street,"Phố Vệ Hồ, Quan La Sở, Phường Tây Hồ",0dcbe389ff
-226,21.062780,105.818464,area,"Phường Tây Hồ, Hà Nội, 11214",84f824370e
-227,21.021836,105.817628,street,"Ngõ 10 Phố Láng Hạ, Tổ dân phố 21, Phường Giảng Võ",4ee7a8ec60
-228,21.016327,105.821848,street,"Phố Hoàng Cầu, Tổ dân phố 7, Phường Đống Đa",7b350d9a93
-229,,,none,,b37631e28c
-230,21.018271,105.816869,street,"Ngõ 71 Phố Láng Hạ, Tổ dân phố 19, Phường Ô Chợ Dừa",a404656e45
-231,21.008013,105.820489,street,"Phố Thái Thịnh, Tổ dân phố 11, Phường Đống Đa",df00a5b44d
-232,21.018468,105.827551,street,"Ngõ Giếng, Tổ dân phố 1, Phường Đống Đa",de0df13c86
-233,,,none,,8b33dbe164
-234,,,none,,7b15be40a8
-235,21.026579,105.827711,street,"Phố Hào Nam, Tổ dân phố 6, Phường Ô Chợ Dừa",b7fef4a43d
-236,21.020200,105.838191,street,"Ngõ Trung Tiền, Mỹ Đức, Phường Văn Miếu - Quốc Tử Giám",9869c68f34
-237,,,none,,aca906af31
-238,21.015453,105.804923,street,"Cầu vượt Nguyễn Chí Thanh - Trần Duy Hưng, Tổ dân phố 13, Phường Láng",7fcb3b44e1
-239,21.018614,105.825835,street,"Ngõ 31 Phố Hoàng Cầu, Tổ dân phố 1, Phường Đống Đa",e78edc1731
-240,,,none,,c9039c4036
-241,21.009361,105.832796,street,"Ngõ 4A Phố Đặng Văn Ngữ, Khu tập thể Trung Tự, Tổ dân phố 2",70a98cbcae
-242,,,none,,1f39f3d29d
-243,21.008013,105.820489,street,"Phố Thái Thịnh, Tổ dân phố 11, Phường Đống Đa",2985e4ce11
-244,21.016591,105.826759,street,"Ngách 64/49 Phố Nguyễn Lương Bằng, Nam Đồng, Tổ dân phố 6",e4c1935d3d
-245,21.016561,105.825155,street,"Phố Trần Quang Diệu, Nam Đồng, Tổ dân phố 6",ea646e9308
-246,21.012096,105.823793,street,"Phố Đặng Tiến Đông, Tổ dân phố 9, Phường Đống Đa",26d1b64aed
-247,21.018829,105.818856,street,"Phố Mai Anh Tuấn, Tổ dân phố 19, Phường Ô Chợ Dừa",346b977795
-248,21.018614,105.825835,street,"Ngõ 31 Phố Hoàng Cầu, Tổ dân phố 1, Phường Đống Đa",03da7fd692
-249,21.015721,105.812277,street,"Phố Hoàng Ngọc Phách, Tổ dân phố 25, Phường Láng",1bd65a1d7f
-250,,,none,,111b536533
-251,21.014003,105.830980,house,"41, Ngách 152 Ngõ Xã Đàn 2, Tổ dân phố 3",9ea8361b90
-252,,,none,,2a701a4383
-253,21.015721,105.812277,street,"Phố Hoàng Ngọc Phách, Tổ dân phố 25, Phường Láng",b8f04953af
-254,,,none,,b27f1bedd7
-255,,,none,,7ecf09db19
-256,21.018829,105.818856,street,"Phố Mai Anh Tuấn, Tổ dân phố 19, Phường Ô Chợ Dừa",27494b5f31
-257,20.988523,105.718030,street,"Đường Chùa Tổng, Xã An Khánh, Hà Nội",cc29f93617
-258,21.048980,105.839817,house,"Cộng Cà Phê, 15A, Phố Trúc Bạch",0a1f68531f
-259,21.033644,105.838405,house,"Cộng Cà Phê, 32, Đường Điện Biên Phủ",99843d6d7e
-260,20.983264,105.791967,street,"Đường Trần Phú, Phường Hà Đông, Hà Nội",4f22e6488b
-261,,,none,,e058f0d392
-262,21.037179,105.831613,house,"19C Ngọc Hà, 19C, Phố Ngọc Hà",e07e570911
-263,20.946838,105.699070,street,"Đường Long Châu, Phụng Châu, Phường Chương Mỹ",b214de46e3
-264,21.014105,105.841386,street,"Đường Lê Duẩn, Kim Liên, Tổ dân phố Nguyễn Du 1",994d8654c2
-265,21.028300,105.810420,street,"Phố Phạm Huy Thông, Tổ dân phố 4, Phường Giảng Võ",7ab48f2f59
-266,21.042668,105.837118,house,"115, Phố Quán Thánh, Ngũ Xá",92a3b4cce0
-267,21.024718,105.818757,house,"Rose Garden Tower, 170, Phố Ngọc Khánh",c5019eb68d
-268,21.031297,105.830512,poi,"Highlands Coffee, 175, Phố Nguyễn Thái Học",3711b34c9d
-269,21.041298,105.844247,house,"23, Phố Quán Thánh, Yên Thành",05e87cf375
-270,21.031489,105.823760,street,"Phố Kim Mã, Tổ dân phố 10, Phường Giảng Võ",239395f824
-271,21.047115,105.836978,street,"Đường Thanh Niên, Yên Phụ, Phường Tây Hồ",394fd531ae
-272,,,none,,8f54b74d51
-273,20.972830,105.776731,street,"Phố Phan Đình Phùng, Phường Hà Đông, Hà Nội",498fb8c7f2
-274,21.036364,105.816385,street,"Phố Đội Cấn, Liễu Giai, Phường Ngọc Hà",6f1786b29d
-275,21.030440,105.841488,poi,"Katinat, Đường Điện Biên Phủ, Phường Ba Đình",66094aca13
-276,21.031106,105.811545,house,"Khách sạn Hà Nội Daewoo, 360, Phố Kim Mã",a7e54d2898
-277,21.032829,105.808345,house,"VIB Đào Tấn, 38, Ngõ 36 Phố Đào Tấn",c8f0ca6003
-278,20.946838,105.699070,street,"Đường Long Châu, Phụng Châu, Phường Chương Mỹ",f5228c011c
-279,21.038198,105.824277,area,"Vạn Bảo, Phường Ngọc Hà, Hà Nội",818a6add25
-280,21.039451,105.817117,area,"Phường Ngọc Hà, Hà Nội, 11119",df819c595c
-281,21.032054,105.821796,house,"Đại sứ quán Thụy Điển, 2, Phố Núi Trúc",11b312147e
-282,21.046690,105.843395,house,"42, Đường Yên Phụ, Ngũ Xá",342ba040cc
-283,20.972830,105.776731,street,"Phố Phan Đình Phùng, Phường Hà Đông, Hà Nội",44656d992b
-284,21.030761,105.834898,street,"Phố Nguyễn Thái Học, Tổ dân phố 2, Phường Ô Chợ Dừa",16a5dc8a70
-285,21.031257,105.830925,poi,"Starbucks, Phố Nguyễn Thái Học, Xuân Biểu",91b8d9d147
-286,21.032168,105.812493,house,"Lotte Hotel Hanoi, 54, Phố Liễu Giai",244706226f
-287,21.031257,105.830925,poi,"Starbucks, Phố Nguyễn Thái Học, Xuân Biểu",cea851e65a
-288,21.036589,105.816807,house,"The Five Residences Hanoi, 345, Phố Đội Cấn",c6d7ea131b
-289,21.034167,105.833487,house,"27-29, Phố Lê Hồng Phong, Xuân Biểu",70606de3d4
-290,21.005651,105.868902,street,"Minh Khai, Lạc Trung, Phường Vĩnh Tuy",5469eccf8c
-291,21.003133,105.850907,area,"Phường Bạch Mai, Hà Nội, 11618",df70c7e502
-292,21.011796,105.862819,house,"3, Phố Lương Yên, Tổ dân phố Bạch Đằng 2",1766e9cf88
-293,21.004819,105.853194,street,"Ngõ 88 Phố Võ Thị Sáu, Tổ dân phố 13, Phường Bạch Mai",8b95cf6638
-294,21.008372,105.865898,street,"Trần Khát Chân, Lạc Trung, Phường Vĩnh Tuy",862ef2befc
-295,21.017160,105.848638,house,"Khách Sạn Green Park, 48, Phố Trần Nhân Tông",6500c55095
-296,20.994119,105.844600,street,"Phố Trần Đại Nghĩa, Phường Tương Mai, Hà Nội",cec3eec4b8
-297,21.011199,105.850619,poi,"Highlands Coffee, 114, Phố Mai Hắc Đế",b95bc87754
-298,20.992058,105.868538,house,"Park 8, Lối vào sảnh toà P1 & P8, Vinhomes Times City",00b5fdb416
-299,21.005651,105.868902,street,"Minh Khai, Lạc Trung, Phường Vĩnh Tuy",88f32c6667
-300,21.020494,105.849925,street,"Phố Bà Triệu, Tổ dân phố Quang Trung, Phường Cửa Nam",4f6f9b62a6
-301,20.963903,105.864572,street,"Tam Trinh, Đường cao tốc Vành đai 3 TP. Hà Nội, Sở Thượng",e68108be3c
-302,21.013299,105.858362,house,"Tòa nhà Vinafor, 127, Phố Lò Đúc",3d97d54435
-303,21.001687,105.844943,poi,"Katinat, 59,67",e31db6da98
-304,21.015896,105.851493,street,"Phố Huế, Tổ dân phố Nguyễn Du 3, Phường Hai Bà Trưng",6ba0f9f1f1
-305,21.001062,105.860161,street,"Phố Quỳnh Mai, Tổ dân phố 18, Phường Bạch Mai",da6a56cae2
-306,20.996207,105.843824,street,"Ngõ 191A Phố Đại La, Phường Tương Mai, Hà Nội",c37952b62b
-307,21.015896,105.851493,street,"Phố Huế, Tổ dân phố Nguyễn Du 3, Phường Hai Bà Trưng",a53626887f
-308,21.017044,105.854290,street,"Phố Trần Xuân Soạn, Tổ dân phố Phạm Đình Hổ 2, Phường Hai Bà Trưng",c1cc69cde7
-309,21.032358,105.851451,house,"O dây có bán càphê, 116, Phố Cầu Gỗ",477c2b8b99
-310,21.029039,105.850069,street,"Phố Nhà Thờ, Tổ dân phố Hàng Trống 2, Phường Hoàn Kiếm",a9524f99a1
-311,21.024043,105.848049,street,"Phố Lý Thường Kiệt, Tổ dân phố Dã Tượng, Phường Cửa Nam",b91322d328
-312,21.025282,105.845214,house,"Cộng Cà Phê, 68, Phố Quán Sứ",65c6040023
-313,21.020486,105.857444,house,"5, Phố Phan Huy Chú, Tổ dân phố Phan Chu Trinh",71adc240cc
-314,21.020036,105.858417,street,"Phố Lê Thánh Tông, Tổ dân phố Lê Thánh Tông, Phường Cửa Nam",eddbb33b75
-315,21.024530,105.848402,house,"Meliá Hà Nội, 44B, Phố Lý Thường Kiệt",7a756e191b
-316,21.032965,105.846123,house,"Chả Cá Thăng Long, 6B, Phố Đường Thành",041a0607a2
-317,21.027171,105.854698,street,"Phố Lê Thạch, Tổ dân phố Tràng Tiền, Phường Hoàn Kiếm",361f878859
-318,,,none,,9ba8d9eb7f
-319,21.023508,105.847828,street,"Phố Thợ Nhuộm, Tổ dân phố Dã Tượng, Phường Cửa Nam",5983ef57ae
-320,21.033729,105.853712,poi,"Highlands Coffee, Phố Hàng Bạc, Tổ dân phố Hàng Bạc 2",f08f014fbd
-321,21.014105,105.841386,street,"Đường Lê Duẩn, Kim Liên, Tổ dân phố Nguyễn Du 1",fedea77028
-322,21.026936,105.857585,street,"Phố Tông Đản, Tổ dân phố Tràng Tiền, Phường Hoàn Kiếm",baf933a6c8
-323,21.025241,105.858672,house,"Viện Bảo tàng Cách mạng Việt Nam, 216, Đường Trần Quang Khải",5c7c5fe7fc
-324,21.027028,105.851274,poi,"Highlands Coffee, Phố Lê Thái Tổ, Tổ dân phố Hàng Trống 2",06cc190d0f
-325,21.027145,105.854119,poi,"Highlands Coffee, 8a, Phố Lê Thạch",b608384cf2
-326,21.030492,105.856324,street,"Phố Hàng Vôi, Tổ dân phố Lý Thái Tổ 2, Phường Hoàn Kiếm",468422a89f
-327,21.029537,105.858813,street,"Phố Chương Dương Độ, Phường Hồng Hà, Hà Nội",3c46638ca0
-328,,,none,,f6dbeb8bbb
-329,21.022945,105.851069,house,"33, Phố Bà Triệu, Tổ dân phố Hàng Bài",83782eced1
-330,21.025151,105.844989,house,"60, Phố Lý Thường Kiệt, Tổ dân phố Quán Sứ",86f0675a88
-331,,,none,,3d2fdadd7a
-332,21.021936,105.853295,house,"Là Việt Vọng Đức, 7, Phố Vọng Đức",fc33015a05
-333,21.037621,105.847113,street,"Phố Hàng Cót, Tổ dân phố Hàng Mã 2, Phường Hoàn Kiếm",60fb9de9e7
-334,21.019977,105.858702,house,"Viện Ứng dụng Công nghệ, 25, Phố Lê Thánh Tông",8e69e6589b
-335,21.032048,105.851222,house,"3B, Phố Lê Thái Tổ, Tổ dân phố Hàng Trống 1",d4fb451bd7
-336,21.034577,105.846379,street,"Phố Cửa Đông, Tổ dân phố Cửa Đông 3, Phường Hoàn Kiếm",f25dc6c75d
-337,21.024043,105.848049,street,"Phố Lý Thường Kiệt, Tổ dân phố Dã Tượng, Phường Cửa Nam",cb26720ec7
-338,21.034765,105.854464,poi,"Phuc Long, 1, Phố Nguyễn Hữu Huân",5c66c77221
-339,21.031766,105.849836,street,"Phố Hàng Gai, Tổ dân phố Hàng Trống 1, Phường Hoàn Kiếm",1ca7e9e13e
-340,21.032841,105.846926,street,"Phố Hàng Điếu, Tổ dân phố Cửa Đông 3, Phường Hoàn Kiếm",de2e94312b
-341,21.027202,105.853549,street,"Phố Đinh Tiên Hoàng, Tổ dân phố Tràng Tiền, Phường Hoàn Kiếm",f4d42a8d5e
-342,21.034426,105.854235,poi,"Starbucks, 32-34, Phố Nguyễn Hữu Huân",45d52fda2c
-343,21.032841,105.846926,street,"Phố Hàng Điếu, Tổ dân phố Cửa Đông 3, Phường Hoàn Kiếm",c9178e9656
-344,21.005399,105.979534,area,"Quang Trung, Xã Thuận An, Hà Nội",17bae152f8
-345,,,none,,e0c432215c
-346,21.027202,105.853549,street,"Phố Đinh Tiên Hoàng, Tổ dân phố Tràng Tiền, Phường Hoàn Kiếm",da0531b63a
-347,,,none,,4cea5ddc80
-348,21.025225,105.843351,poi,"Starbucks, 83B, Phố Lý Thường Kiệt",26ac3ad81d
-349,21.014946,105.852063,area,"Phường Hai Bà Trưng, Hà Nội, 11626",4bb6976d0e
-350,21.029881,105.849133,street,"Phố Lý Quốc Sư, Tổ dân phố Hàng Trống 2, Phường Hoàn Kiếm",00fdc7697b
-351,21.012184,105.848047,house,"Toà nhà Gelex, 52, Phố Lê Đại Hành",173b83fd8d
-352,21.027364,105.850144,street,"Phố Nhà Chung, Tổ dân phố Hàng Trống 2, Phường Hoàn Kiếm",41c2c97e0f
-353,21.054904,105.809932,area,"Trích Sài, Kẻ Bưởi, Phường Tây Hồ",a3bde70b26
-354,21.064356,105.804351,house,"Trung tâm Văn hóa - Thông tin và Thể thao phường Xuân Đỉnh, 101, Đường Xuân La",5edadc6d45
-355,21.072087,105.816993,house,"Yatai Ramen, 181, Phố Nhật Chiêu",1ee961a584
-356,21.054310,105.811842,house,"213, Phố Trích Sài, Trích Sài",206c715ec8
-357,21.076019,105.812550,house,"Lotte Mall West Lake Hanoi, 272, Đường Võ Chí Công",e16a671c11
-358,21.047115,105.836978,street,"Đường Thanh Niên, Yên Phụ, Phường Tây Hồ",fa8ef4d584
-359,21.090349,105.790784,street,"Đường An Dương Vương, Liên Phượng, Phường Phú Thượng",d20c30a294
-360,21.011258,105.804514,street,"Phố Nguyễn Thị Định, Kẻ Giàn, Tổ dân phố 29",8691349a48
-361,21.053325,105.808965,street,"Đường Lạc Long Quân, Trích Sài, Kẻ Bưởi",e765485b91
-362,21.075940,105.815908,street,"Công viên nước Hồ Tây, Ngõ 612 Lạc Long Quân, Nhật Tân",3977fa425f
-363,21.064015,105.828126,poi,"Highlands Coffee, Đường Xuân Diệu, Quảng Bá",098b0cbb5c
-364,,,none,,822fddead6
-365,21.065082,105.810808,street,"Phố Vệ Hồ, Quan La Sở, Phường Tây Hồ",7874a2ddaa
-366,21.011258,105.804514,street,"Phố Nguyễn Thị Định, Kẻ Giàn, Tổ dân phố 29",8d0fb7de15
-367,21.068184,105.825077,street,"Đường Tô Ngọc Vân, Quảng Bá, Phường Tây Hồ",f02d2eece2
-368,,,none,,dbfd9b2ba3
-369,21.049739,105.813512,house,"Nhà khách Bộ Quốc Phòng, 145, Phố Trích Sài",41e8edfd50
-370,21.011258,105.804514,street,"Phố Nguyễn Thị Định, Kẻ Giàn, Tổ dân phố 29",4b9d26f805
-371,21.011258,105.804514,street,"Phố Nguyễn Thị Định, Kẻ Giàn, Tổ dân phố 29",6d37747bf5
-372,21.053325,105.808965,street,"Đường Lạc Long Quân, Trích Sài, Kẻ Bưởi",1d7d05a937
-373,21.054904,105.809932,area,"Trích Sài, Kẻ Bưởi, Phường Tây Hồ",ab326fcbd8
-374,21.026549,105.834384,street,"Phố Hồ Giám, Thanh Giám, Phường Văn Miếu - Quốc Tử Giám",b70c213976
-375,21.008013,105.820489,street,"Phố Thái Thịnh, Tổ dân phố 11, Phường Đống Đa",dd6483cfb2
-376,21.017866,105.803110,street,"Đường Láng, Tổ dân phố 13, Phường Láng",be2ee51cea
-377,21.008013,105.820489,street,"Phố Thái Thịnh, Tổ dân phố 11, Phường Đống Đa",8d5cd73c62
-378,21.026579,105.827711,street,"Phố Hào Nam, Tổ dân phố 6, Phường Ô Chợ Dừa",b041e33cd6
-379,21.028380,105.827276,house,"Cát Linh, 192, Phố Hào Nam",a62f1759c6
-380,21.018848,105.824975,house,"Highlands Coffee, 33, Phố Hoàng Cầu",4155a48b10
-381,21.019449,105.805603,street,"Phố Pháo Đài Láng, Tổ dân phố 15, Phường Láng",6573edd545
-382,21.016591,105.826759,street,"Ngách 64/49 Phố Nguyễn Lương Bằng, Nam Đồng, Tổ dân phố 6",a9d87b096d
-383,21.015453,105.804923,street,"Cầu vượt Nguyễn Chí Thanh - Trần Duy Hưng, Tổ dân phố 13, Phường Láng",3bc73e03d1
-384,21.017866,105.803110,street,"Đường Láng, Tổ dân phố 13, Phường Láng",92f7e9dc47
-385,21.003382,105.820598,street,"Tây Sơn, Tổ dân phố 10, Phường Kim Liên",fa7b180d13
-386,21.006944,105.840536,poi,"Highlands Coffee, 1, Phố Đào Duy Anh",3f7664442e
-387,21.029850,105.828809,house,"Pullman Hanoi, 40, Phố Cát Linh",189204f64e
-388,21.006944,105.840536,poi,"Highlands Coffee, 1, Phố Đào Duy Anh",976f48aa39
-389,21.015453,105.804923,street,"Cầu vượt Nguyễn Chí Thanh - Trần Duy Hưng, Tổ dân phố 13, Phường Láng",25beee3af7
-390,21.006041,105.832083,poi,"Highlands Coffee, 2, Phố Phạm Ngọc Thạch",79c2663811
-391,21.017866,105.803110,street,"Đường Láng, Tổ dân phố 13, Phường Láng",6c28c67563
-392,21.025629,105.821778,house,"187, Phố Giảng Võ, Tổ dân phố 14",6155de490d
-393,21.014472,105.809613,street,"Ngõ 25 Phố Vũ Ngọc Phan, Láng Hạ, Tổ dân phố 22",3c2d2f955b
-394,21.013412,105.822842,house,"Bể Bơi Bốn Mùa, 14, Phố Đặng Tiến Đông",409e2dcebd
-395,21.019113,105.810543,house,"Trung tâm Kỹ thuật nông nghiệp và môi trường Hà Nội, 18, Phố Huỳnh Thúc Kháng",fb1c9ae00e
-396,21.008791,105.834621,poi,"Phê La, 65, Phố Phạm Ngọc Thạch",1455e2b1ea
-397,21.028531,105.834667,street,"Phố Tôn Đức Thắng, Tổ dân phố 2, Phường Ô Chợ Dừa",8f46ca75ea
-398,21.015273,105.814599,house,"Green Diamond, 93, Phố Láng Hạ",68273b6c1d
-399,21.009160,105.823714,house,"Việt Tower, 1, Phố Thái Hà",f37f1ffb7b
-400,21.021624,105.826334,poi,"The Coffee House, 30, Phố Hào Nam",ceb8320e07
+1,21.041633,105.848027,street,"Phố Hồng Phúc, Hoè Nhai, Phường Ba Đình",fc45e45591
+2,21.020803,105.848314,poi,"All Day Coffee, Phố Quang Trung, Tổ dân phố Trần Hưng Đạo",897c634c37
+3,21.041793,105.845523,house,"Aramour Coffee, 9, Ngõ Hàng Bún",22ce889d3a
+4,21.041732,105.841228,street,"Phố Đặng Dung, Yên Ninh, Phường Ba Đình",105501e977
+5,21.041440,105.844706,house,"Gasfein, 46, Phố Hàng Bún",c8279245b7
+6,21.043431,105.844217,area,"Yên Ninh, Phường Ba Đình, Hà Nội",18e298892a
+7,,,none,,d52acf97d5
+8,,,none,,e9e566008c
+9,21.042835,105.843158,poi,"Off street fine coffee, Ngõ Yên Thành, Yên Ninh",8fb7b94640
+10,,,none,,dee7b6bc72
+11,21.041553,105.840024,poi,"tranquil Books & Coffee, Phố Nguyễn Biểu, Ngũ Xá",9a56eb476b
+12,21.046147,105.840907,area,"Ngũ Xá, Phường Ba Đình, Hà Nội",c272c15d3c
+13,,,none,,6b69d4fceb
+14,,,none,,523efb353e
+15,,,none,,35ef1fb0e7
+16,21.053172,105.781722,street,"Hoàng Quốc Việt, Đường cao tốc Vành đai 3 TP. Hà Nội, Xóm Đồng Xa",eeb1de726a
+17,21.016832,105.800237,street,"Phố Nguyễn Vĩnh Bảo, Tổ dân phố 18, Phường Yên Hòa",48164baa61
+18,21.031073,105.794968,street,"Ngách 110 Ngõ 165 Đường Cầu Giấy, Thượng Yên Quyết, Kẻ Cót",f10e3c4124
+19,21.010953,105.802143,street,"Phố Đỗ Quang, Kẻ Giàn, Tổ dân phố 29",24ebfb51ae
+20,21.016466,105.858287,house,"34, Phố Tăng Bạt Hổ, Tổ dân phố Phạm Đình Hổ 4",448142c832
+21,21.017951,105.856840,house,"phúc hưng, 14D, Phố Hàng Chuối",c02126deab
+22,21.018267,105.847987,street,"Phố Hồ Xuân Hương, Tổ dân phố Nguyễn Du 2, Phường Hai Bà Trưng",54f23af664
+23,21.011087,105.859607,street,"Phố Lò Đúc, Tổ dân phố Đồng Nhân 5, Phường Hai Bà Trưng",57c28154f7
+24,21.020198,105.852749,poi,"The Berryfield Coffee Co., 10B, Phố Nguyễn Chế Nghĩa",c35e9792eb
+25,21.019115,105.842404,house,"Viện Nghiên cứu Chiến lược, Chính sách Công Thương, 17",7b7643c6b6
+26,21.025722,105.852430,street,"Phố Hàng Khay, Tổ dân phố Tràng Tiền, Phường Hoàn Kiếm",5bb1ae9682
+27,21.021407,105.847189,street,"Ngõ Xóm Hạ Hồi, Tổ dân phố Trần Hưng Đạo, Phường Cửa Nam",c0da93c881
+28,21.020208,105.850938,street,"Phố Hàm Long, Tổ dân phố Trần Quốc Toản, Phường Cửa Nam",d8aba632f6
+29,21.024628,105.842998,street,"Phố Phan Bội Châu, Tổ dân phố Nam Ngư, Phường Cửa Nam",bd938a117f
+30,21.035269,105.848543,poi,"Cà Phê Blackbird, 63B, Phố Lãn Ông",aa2378b25d
+31,21.022654,105.858495,street,"Ngõ 3B Đặng Thái Thân, Tổ dân phố Lê Thánh Tông, Phường Cửa Nam",659c0c15bf
+32,21.034052,105.851700,house,"C.O.C Legacy, 84, Phố Hàng Bạc",4cfa84948b
+33,21.029537,105.858813,street,"Phố Chương Dương Độ, Phường Hồng Hà, Hà Nội",9196e9e731
+34,21.033506,105.844752,house,"Dream Beans Coffee, 79, Phố Lý Nam Đế",1efb597bd9
+35,21.024628,105.842998,street,"Phố Phan Bội Châu, Tổ dân phố Nam Ngư, Phường Cửa Nam",f41f086d4c
+36,21.035578,105.846752,street,"Phố Hàng Vải, Tổ dân phố Hàng Bồ 1, Phường Hoàn Kiếm",d683ef5795
+37,21.020150,105.857626,house,"Quán Cà phê Habakuk, 4, Ngõ Phan Huy Chú",298082dff7
+38,21.028431,105.856335,street,"Phố Ngô Quyền, Tổ dân phố Tràng Tiền, Phường Hoàn Kiếm",930d688f15
+39,21.019823,105.848755,street,"Phố Trương Hán Siêu, Tổ dân phố Quang Trung, Phường Cửa Nam",24cd872a3e
+40,21.035476,105.850486,street,"Phố Hàng Buồm, Khu phố cổ, Tổ dân phố Hàng Buồm 1",bd531327de
+41,21.028732,105.845402,street,"Ngõ Hội Vũ, Tổ dân phố Hàng Bông 1, Phường Hoàn Kiếm",3bd8e94fd0
+42,21.035578,105.846752,street,"Phố Hàng Vải, Tổ dân phố Hàng Bồ 1, Phường Hoàn Kiếm",33c0d3a3d3
+43,21.035008,105.844968,street,"Phố Lý Nam Đế, Tổ dân phố Hàng Mã 3, Phường Hoàn Kiếm",daff587da6
+44,21.032694,105.846354,poi,"Soul specialty coffee, 12, Phố Đường Thành",cfbdde2a7f
+45,21.028690,105.848162,street,"Ngõ Thọ Xương, Tổ dân phố Hàng Trống 2, Phường Hoàn Kiếm",7b1efc3cb0
+46,21.035587,105.853795,street,"Phố Hàng Chĩnh, Tổ dân phố Hàng Buồm 2, Phường Hoàn Kiếm",704d47527a
+47,21.023508,105.847828,street,"Phố Thợ Nhuộm, Tổ dân phố Dã Tượng, Phường Cửa Nam",1aab4f53a9
+48,21.033822,105.843632,street,"Phố Tôn Thất Thiệp, Tổ dân phố Điện Biên, Phường Hoàn Kiếm",9f3c722784
+49,21.032235,105.845752,street,"Phố Nguyễn Quang Bích, Tổ dân phố Cửa Đông 1, Phường Hoàn Kiếm",df120ffc95
+50,21.021407,105.847189,street,"Ngõ Xóm Hạ Hồi, Tổ dân phố Trần Hưng Đạo, Phường Cửa Nam",2f04b2b469
+51,,,none,,ff07d58d11
+52,,,none,,ff4cbba1ac
+53,21.020175,105.847157,poi,"186 Coffee Roasters, Ngõ Trần Quốc Toản, Tổ dân phố Trần Hưng Đạo",0a3950e86e
+54,21.048920,105.880499,street,"Ngõ 2 Phố Ngô Gia Khảm, Tổ dân phố 20, Phường Bồ Đề",7d2761c485
+55,21.041601,105.865255,street,"Đường Long Biên – Xuân Quan, Tổ dân phố 33, Phường Bồ Đề",a67dbe7dac
+56,21.068405,105.823470,poi,"Capella Coffee Roaster, 74, Đường Tô Ngọc Vân",7f27710e66
+57,21.057903,105.829662,street,"Phố Từ Hoa, Nghi Tàm, Phường Tây Hồ",a0f5a011b9
+58,21.042687,105.823770,street,"Ngõ 11 Dốc Tam Đa, Thụy Khuê, Phường Tây Hồ",28acbebafa
+59,,,none,,e5f4eb3a88
+60,21.059489,105.829844,house,"Cà Phê KOK, 150, Phố Từ Hoa",660afb8799
+61,21.068303,105.823209,house,"49, Đường Tô Ngọc Vân, Quảng Bá",d62b1a9e5c
+62,21.072606,105.828992,street,"Quảng An, Đường Hoa, Phường Hồng Hà",4c652489d0
+63,21.072606,105.828992,street,"Quảng An, Đường Hoa, Phường Hồng Hà",33eccb0cf6
+64,21.070695,105.822749,street,"Ngõ 52 Đường Tô Ngọc Vân, Quảng Bá, Phường Tây Hồ",a9fdc9a1e8
+65,21.058464,105.832356,area,"Nghi Tàm, Phường Tây Hồ, Hà Nội",2ac537e8f1
+66,21.055702,105.835478,house,"Cửa hàng thời trang Makaw, 174, Phố Yên Phụ",0821f8a7e9
+67,,,none,,896c2425df
+68,21.018829,105.818856,street,"Phố Mai Anh Tuấn, Tổ dân phố 19, Phường Ô Chợ Dừa",a188dcdc26
+69,21.028628,105.837177,poi,"Ardor, Phố Nguyễn Khuyến, Yên Thế",31afab06aa
+70,,,none,,ed1d40d305
+71,21.014607,105.816525,street,"Ngõ 165 Phố Thái Hà, Tổ dân phố 15, Phường Đống Đa",6a2ac90c49
+72,21.018614,105.825835,street,"Ngõ 31 Phố Hoàng Cầu, Tổ dân phố 1, Phường Đống Đa",283c31917a
+73,,,none,,c490d0f88e
+74,21.028038,105.836338,house,"Refined, 43, Phố Văn Miếu",4d7d47fdd2
+75,21.018377,105.807474,street,"Đường Nguyễn Chí Thanh, Tổ dân phố 20, Phường Láng",b254640c11
+76,21.010259,105.831046,street,"Phố Đặng Văn Ngữ, Tổ dân phố 6, Phường Kim Liên",1d071b21ae
+77,21.045053,105.842434,street,"Phố Châu Long, Ngũ Xá, Phường Ba Đình",1cbe0c1649
+78,21.040989,105.847867,street,"Phố Nguyễn Trung Trực, Hoè Nhai, Phường Ba Đình",d814c3964e
+79,21.029062,105.842706,street,"Đường Điện Biên Phủ, Tổ dân phố Cửa Đông 2, Phường Hoàn Kiếm",d03c798188
+80,21.042118,105.843761,street,"Phố Quán Thánh, Yên Thành, Phường Ba Đình",8724bf1d71
+81,21.043165,105.844178,house,"Khách Sạn Douceur de l'aube, 25, Phố Yên Ninh",fe2cd11543
+82,21.044622,105.844489,street,"Phố Nguyễn Khắc Nhu, Thạch Khối, Phường Ba Đình",fb051ac879
+83,21.042667,105.841434,house,"146, Phố Quán Thánh, Yên Ninh",5bf3223ac1
+84,21.033213,105.802569,poi,"Cà Phê Cuối Ngõ, Ngõ 68 Đường Cầu Giấy, Dịch Vọng Tiền",145e79d45e
+85,21.018186,105.852248,street,"Phố Lê Văn Hưu, Tổ dân phố Ngô Quyền, Phường Cửa Nam",7d22ca72ed
+86,21.017212,105.850472,poi,"Cà Phê Thái, 27, Phố Triệu Việt Vương",236ab5334b
+87,21.014054,105.850571,poi,"Cafe Thọ, 117, Phố Triệu Việt Vương",dcf4ae40c5
+88,21.031518,105.850475,street,"Ngõ Hàng Hành, Tổ dân phố Hàng Trống 1, Phường Hoàn Kiếm",2bdfe78c24
+89,21.032236,105.851068,poi,"Cafè Phố Cổ, 11, Phố Hàng Gai",5cdccf664a
+90,21.048565,105.852422,area,"Phường Hồng Hà, Hà Nội, 11025",6d93eb7648
+91,21.031999,105.852386,poi,"Cafe Dinh, 13, Phố Đinh Tiên Hoàng",c486974b54
+92,21.034271,105.854499,poi,"Cà Phê Giang, 39, Phố Nguyễn Hữu Huân",7ef8f6e0e8
+93,21.035156,105.854478,street,"Phố Nguyễn Hữu Huân, Tổ dân phố Hàng Buồm 2, Phường Hoàn Kiếm",8911b6cca9
+94,21.035578,105.846752,street,"Phố Hàng Vải, Tổ dân phố Hàng Bồ 1, Phường Hoàn Kiếm",b8690e366d
+95,21.032182,105.854499,poi,"Cà Phê Lam, Phố Hàng Thùng, Tổ dân phố Hàng Bạc 1",4a8e846f40
+96,21.036327,105.849330,house,"Công an phường Hàng Đào, 2, Phố Hàng Cá",6c7f1fa21c
+97,21.028777,105.846318,street,"Phố Quán Sứ, Tổ dân phố Hàng Bông 1, Phường Hoàn Kiếm",1d9eb10c4c
+98,21.023409,105.844159,street,"Trần Hưng Đạo, Tổ dân phố Quán Sứ, Phường Cửa Nam",6effb7db84
+99,21.033140,105.853252,house,"8, Phố Gia Ngư, Tổ dân phố Hàng Bạc 2",31a056ef04
+100,21.031841,105.848395,poi,"Cà Phê Hương Mai, 15, Phố Hàng Mành",ca6466c38d
+101,21.030525,105.848587,poi,"Cà Phê Loading T, 8, Phố Chân Cầm",030930ae3c
+102,21.024053,105.856279,street,"Ngõ Tràng Tiền, Tổ dân phố Hai Bà Trưng, Phường Cửa Nam",c07de8d3b3
+103,21.038478,105.844979,poi,"Reng Reng Café, Ngõ 12B Phố Lý Nam Đế, Tổ dân phố Hàng Mã 3",1580433607
+104,21.033061,105.852458,street,"Phố Gia Ngư, Tổ dân phố Hàng Bạc 2, Phường Hoàn Kiếm",524f2e6c88
+105,21.033282,105.850263,poi,"Vie Coffee and Tea, Phố Lương Văn Can, Tổ dân phố Hàng Gai 3",373e5d01ef
+106,,,none,,27a15f7050
+107,21.051459,105.838786,poi,"Cà Phê Duy Trí, 43A, Phố Yên Phụ",e140c1f91b
+108,,,none,,1ea9025138
+109,21.021144,105.804840,street,"Phố Huỳnh Thúc Kháng, Tổ dân phố 10, Phường Láng",26960d5759
+110,21.021144,105.804840,street,"Phố Huỳnh Thúc Kháng, Tổ dân phố 10, Phường Láng",ffa91c42d5
+111,21.042321,105.845238,street,"Phố Hàng Bún, Yên Thành, Phường Ba Đình",c5e56fd8a2
+112,21.027299,105.815009,street,"Phố Nguyễn Công Hoan, Ngọc Khánh, Tổ dân phố 6",24c6a26883
+113,21.035022,105.823748,street,"Phố Đội Cấn, Ngọc Hà, Phường Ngọc Hà",9c2f8625e2
+114,21.041732,105.841228,street,"Phố Đặng Dung, Yên Ninh, Phường Ba Đình",4a34d1d6d6
+115,21.044155,105.817420,poi,"Camy Café, Đường Văn Cao, Thụy Khuê",d56a8e8791
+116,21.042118,105.843761,street,"Phố Quán Thánh, Yên Thành, Phường Ba Đình",ab27c06748
+117,21.032679,105.807920,street,"Phố Đào Tấn, Thủ Lệ, Tổ dân phố 3",34bf87aa50
+118,21.042310,105.843297,house,"114, Phố Quán Thánh, Yên Thành",cb50f2a391
+119,21.043285,105.844217,street,"Ngõ Yên Ninh, Yên Ninh, Phường Ba Đình",b2ef942334
+120,21.041594,105.845837,house,"DIY Coffee, 17, Phố Phan Huy Ích",58207cfb52
+121,21.046147,105.840907,area,"Ngũ Xá, Phường Ba Đình, Hà Nội",197d6577d3
+122,21.041633,105.848027,street,"Phố Hồng Phúc, Hoè Nhai, Phường Ba Đình",4b4da60863
+123,21.032247,105.845049,area,"2, Tập thể Chắn 5 Trần Phú, Tổ dân phố Cửa Đông 2",066efb9f14
+124,21.046032,105.840049,street,"Phố Trấn Vũ, Ngũ Xá, Phường Ba Đình",503e57bffc
+125,,,none,,3ca27afcea
+126,21.041732,105.841228,street,"Phố Đặng Dung, Yên Ninh, Phường Ba Đình",2066647305
+127,21.041488,105.845590,poi,"Manzi Art Space and Cafe, 14, Phố Phan Huy Ích",64be2f2b54
+128,21.041562,105.843548,house,"Cà Phê Chum, 81, Phố Yên Ninh",eeaba66824
+129,21.041639,105.845636,house,"Amélie Cakery, 12, Ngõ Hàng Bún",54e111a4fe
+130,21.041463,105.845708,street,"Phố Phan Huy Ích, Thạch Khối, Phường Ba Đình",0273af38e7
+131,21.042042,105.843829,house,"Day Off Coffee, 98, Phố Quán Thánh",1c60394cab
+132,21.035617,105.832629,house,"Bảo tàng Hồ Chí Minh, 19, Phố Ngọc Hà",6874df3df8
+133,21.035022,105.823748,street,"Phố Đội Cấn, Ngọc Hà, Phường Ngọc Hà",48d1f49ceb
+134,21.033893,105.815916,street,"Ngõ 3 Vạn Phúc, Liễu Giai, Phường Ngọc Hà",7b4dbae623
+135,21.042073,105.843774,house,"Amand, 33, Phố Quán Thánh",997ec9d54f
+136,21.045192,105.845257,street,"Đường Yên Phụ, Thạch Khối, Phường Ba Đình",7574df5c5e
+137,21.042118,105.843761,street,"Phố Quán Thánh, Yên Thành, Phường Ba Đình",c8e7e5390f
+138,21.046032,105.840049,street,"Phố Trấn Vũ, Ngũ Xá, Phường Ba Đình",f287b4e329
+139,21.041463,105.845708,street,"Phố Phan Huy Ích, Thạch Khối, Phường Ba Đình",c169cdf5d2
+140,21.041986,105.845158,poi,"The Corner Café, 1, Ngõ Hàng Bún",3437f5e3cb
+141,21.035022,105.823748,street,"Phố Đội Cấn, Ngọc Hà, Phường Ngọc Hà",54d271df80
+142,21.042118,105.843761,street,"Phố Quán Thánh, Yên Thành, Phường Ba Đình",6f084f97b2
+143,21.041525,105.842379,street,"Phố Cửa Bắc, Yên Thành, Phường Ba Đình",9cdf57f24f
+144,21.021144,105.804840,street,"Phố Huỳnh Thúc Kháng, Tổ dân phố 10, Phường Láng",2407b1dc23
+145,21.041069,105.846338,poi,"Van The Cafe, Phố Hoè Nhai, Hoè Nhai",00789996a3
+146,21.042118,105.843761,street,"Phố Quán Thánh, Yên Thành, Phường Ba Đình",daa3635350
+147,21.041525,105.842379,street,"Phố Cửa Bắc, Yên Thành, Phường Ba Đình",182466ca87
+148,21.035022,105.823748,street,"Phố Đội Cấn, Ngọc Hà, Phường Ngọc Hà",03d23eb41c
+149,,,none,,d43685168d
+150,,,none,,4f0ed0c8d2
+151,21.042392,105.816568,street,"Đường Văn Cao, Phường Tây Hồ, Hà Nội",3f1e3e5453
+152,,,none,,a5fb976b77
+153,21.009985,105.805016,street,"Phố Hoàng Ngân, Khu đô thị Trung Hòa – Nhân Chính, Tổ dân phố 38",4321803ad8
+154,21.017857,105.788071,street,"Phố Nguyễn Thị Duệ, Khu đô thị Nam Trung Yên, Tổ dân phố 7",0587e27144
+155,,,none,,2ed7a2b44c
+156,21.043457,105.791657,street,"Phố Nghĩa Tân, Làng Nghĩa Đô, Phường Nghĩa Đô",7bfab3cd0a
+157,21.010953,105.802143,street,"Phố Đỗ Quang, Kẻ Giàn, Tổ dân phố 29",1b834593dc
+158,,,none,,afbf043321
+159,21.038348,105.800231,street,"Đường Nguyễn Khánh Toàn, Đoài Môn, Làng Nghĩa Đô",ace60a2886
+160,21.048942,105.784172,poi,"Tiny Post Cafe, 33, Ngách 234/29 Đường Hoàng Quốc Việt",5dc6266668
+161,21.008270,105.846918,street,"Đường Đại Cồ Việt, Vân Hồ, Tổ dân phố Lê Đại Hành 2",f16d7f3c56
+162,21.013275,105.849985,house,"Trường Mầm non Lê Đại Hành, 31, Phố Bùi Thị Xuân",df68db0f95
+163,21.001808,105.849406,street,"Phố Tạ Quang Bửu, Tổ dân phố 46, Phường Bạch Mai",8c853a6a82
+164,21.017394,105.856690,street,"Ngõ Hàng Chuối 2, Tổ dân phố Phạm Đình Hổ 3, Phường Hai Bà Trưng",711f28938d
+165,21.019440,105.845984,street,"Phố Nguyễn Du, Tổ dân phố Trần Hưng Đạo, Phường Cửa Nam",b239eb92e7
+166,21.016611,105.858097,house,"9, Phố Phạm Đình Hổ, Tổ dân phố Phạm Đình Hổ 4",d477df3a3b
+167,21.015896,105.851493,street,"Phố Huế, Tổ dân phố Nguyễn Du 3, Phường Hai Bà Trưng",ecf340d111
+168,21.019880,105.841958,street,"Phố Đỗ Hành, Tổ dân phố Nguyễn Du 1, Phường Hai Bà Trưng",f11072cd24
+169,21.017394,105.856690,street,"Ngõ Hàng Chuối 2, Tổ dân phố Phạm Đình Hổ 3, Phường Hai Bà Trưng",5e59af03ab
+170,21.016584,105.854105,street,"Phố Thi Sách, Tổ dân phố Phạm Đình Hổ 2, Phường Hai Bà Trưng",c226a983d7
+171,21.025324,105.851692,house,"Phở hà nội, 11, Phố Bà Triệu",cf62f1db45
+172,21.020588,105.857277,street,"Phố Phan Huy Chú, Tổ dân phố Phan Chu Trinh, Phường Cửa Nam",f050e09fe9
+173,21.020036,105.858417,street,"Phố Lê Thánh Tông, Tổ dân phố Lê Thánh Tông, Phường Cửa Nam",97e9dfe9f9
+174,21.029256,105.843740,house,"Soft pillow hostel, 9, Phố Tống Duy Tân",bc78af0e75
+175,21.033803,105.851960,poi,"Bancông Café & Restaurant, 2, Phố Đinh Liệt",162d763ea9
+176,21.031374,105.853940,poi,"Giao Mua Coffee, 77, Phố Lò Sũ",8c516770e1
+177,21.036875,105.852869,street,"Phố Chợ Gạo, Tổ dân phố Hàng Buồm 2, Phường Hoàn Kiếm",4930818732
+178,21.031828,105.849745,poi,"Gau Coffee & Bakery, 82, Phố Hàng Gai",685bf674a7
+179,21.032611,105.853818,street,"Phố Hàng Bè, Tổ dân phố Hàng Bạc 1, Phường Hoàn Kiếm",e1c7618d21
+180,21.029155,105.849521,house,"Cà Phê Hanoi House, 2/F 47a, Phố Lý Quốc Sư",b116047f67
+181,21.030791,105.850267,poi,"Hidden Alley, 9B, Ngõ Báo Khánh",9aabd29eb2
+182,21.033589,105.855029,poi,"Hidden Gem Coffee, Phố Hàng Tre, Tổ dân phố Lý Thái Tổ 1",6aaa24a8f6
+183,21.040019,105.850499,poi,"Hoa' Xa Cafe, 16, Cầu Long Biên",b9750331d9
+184,21.029573,105.845818,street,"Phố Hàng Bông, Tổ dân phố Hàng Bông 1, Phường Hoàn Kiếm",5490b34938
+185,21.025481,105.852819,poi,"L'Étage, Phố Hàng Khay, Tổ dân phố Tràng Tiền",dac6d4c570
+186,21.020208,105.850938,street,"Phố Hàm Long, Tổ dân phố Trần Quốc Toản, Phường Cửa Nam",5c2c7e651c
+187,21.020705,105.849088,street,"Phố Ngô Văn Sở, Tổ dân phố Quang Trung, Phường Cửa Nam",5feb599418
+188,21.029392,105.843695,street,"Phố Tống Duy Tân, Tổ dân phố Cửa Đông 2, Phường Hoàn Kiếm",066404e9dd
+189,21.028535,105.848394,poi,"Miên Man Cafe, 3, Phố Ấu Triệu",ee7ef974f2
+190,21.035008,105.844968,street,"Phố Lý Nam Đế, Tổ dân phố Hàng Mã 3, Phường Hoàn Kiếm",fc95234e43
+191,21.025883,105.858699,house,"36 Plus Lab, 1B, Phố Lê Phụng Hiểu",7fd06d5f08
+192,21.035937,105.853232,street,"Phố Mã Mây, Tổ dân phố Hàng Buồm 2, Phường Hoàn Kiếm",2f976314b1
+193,21.035578,105.846752,street,"Phố Hàng Vải, Tổ dân phố Hàng Bồ 1, Phường Hoàn Kiếm",cb52b3d9cd
+194,21.020063,105.846182,street,"Phố Nguyễn Gia Thiều, Tổ dân phố Trần Hưng Đạo, Phường Cửa Nam",b026887f40
+195,,,none,,df635c671b
+196,21.035008,105.844968,street,"Phố Lý Nam Đế, Tổ dân phố Hàng Mã 3, Phường Hoàn Kiếm",67fb119b68
+197,21.025883,105.858699,house,"36 Plus Lab, 1B, Phố Lê Phụng Hiểu",77261d7c45
+198,21.029152,105.846191,poi,"The Hanoi Social Club, 6, Ngõ Hội Vũ",586345b735
+199,21.031621,105.850845,poi,"The Note Coffee, 64, Phố Lương Văn Can",37aaf9bfeb
+200,21.029047,105.849678,poi,"The Running Bean, 22, Phố Nhà Thờ",73cbda63f3
+201,21.024578,105.851805,street,"Phố Hai Bà Trưng, Tổ dân phố Bà Triệu, Phường Cửa Nam",fd2d8a592e
+202,21.021407,105.847189,street,"Ngõ Xóm Hạ Hồi, Tổ dân phố Trần Hưng Đạo, Phường Cửa Nam",c0c1adc05e
+203,21.029062,105.842706,street,"Đường Điện Biên Phủ, Tổ dân phố Cửa Đông 2, Phường Hoàn Kiếm",e948bdc867
+204,21.029396,105.843568,poi,"Xofa, Phố Tống Duy Tân, Tổ dân phố Cửa Đông 2",6fee5926eb
+205,21.019823,105.848755,street,"Phố Trương Hán Siêu, Tổ dân phố Quang Trung, Phường Cửa Nam",16e86884f2
+206,,,none,,fadfc3e07c
+207,21.020705,105.849088,street,"Phố Ngô Văn Sở, Tổ dân phố Quang Trung, Phường Cửa Nam",e845d26cdd
+208,20.966124,105.778710,street,"Phố Lê Lai, Phường Hà Đông, Hà Nội",6985d745dc
+209,20.974379,105.789906,street,"Đối diện Kiot 19-20 CT7B KĐT Văn Quán, Phố Nguyễn Khuyến, Khu đô thị Văn Quán",4a306d41b9
+210,21.068038,105.825437,poi,"Bonjour Cafe, 11, Đường Tô Ngọc Vân",3ecc8d2e4a
+211,21.053690,105.834752,street,"Phố Vũ Miên, Yên Phụ, Phường Tây Hồ",c8aa27d2b9
+212,21.072606,105.828992,street,"Quảng An, Đường Hoa, Phường Hồng Hà",e7fdd49dc5
+213,21.072606,105.828992,street,"Quảng An, Đường Hoa, Phường Hồng Hà",97ea1a73b6
+214,21.041566,105.850835,street,"Đường 1, An Xá, Phường Hồng Hà",363d477eec
+215,21.053690,105.834752,street,"Phố Vũ Miên, Yên Phụ, Phường Tây Hồ",e348ebe2b3
+216,21.062693,105.807540,street,"Đường Xuân La, Xuân Tảo, Phường Tây Hồ",fe9eb48198
+217,21.061357,105.827360,poi,"Cà Phê Lá Studio, Khu biệt thự bán đảo Hồ Tây, Ngõ 31 Đường Xuân Diệu",1f3b88e2e3
+218,21.065404,105.824454,poi,"Milk & Honey, Đường Tây Hồ, Quảng Bá",ab6db89f51
+219,21.070695,105.822749,street,"Ngõ 52 Đường Tô Ngọc Vân, Quảng Bá, Phường Tây Hồ",04d48a4dee
+220,21.090369,105.790305,street,"Đường An Dương Vương, Liên Phượng, Phường Phú Thượng",af191f7c10
+221,21.057717,105.832645,poi,"Philo Garden, Ngách 1/5 Phố Từ Hoa, Nghi Tàm",aac04cdc6d
+222,21.059447,105.829783,poi,"PingPong café & décor, 148, Phố Từ Hoa",ed3d5b73b9
+223,21.057884,105.806942,street,"Ngõ 445 Đường Lạc Long Quân, Xuân Tảo, Kẻ Bưởi",f13583a062
+224,21.065931,105.823535,poi,"Thu Garden Cafe, Phố Quảng Bá, Quảng Bá",82909ea524
+225,21.065082,105.810808,street,"Phố Vệ Hồ, Quan La Sở, Phường Tây Hồ",2f6693ceb9
+226,21.062780,105.818464,area,"Phường Tây Hồ, Hà Nội, 11214",6549689746
+227,21.021836,105.817628,street,"Ngõ 10 Phố Láng Hạ, Tổ dân phố 21, Phường Giảng Võ",fe682eb2ac
+228,21.018970,105.824828,street,"Phố Hoàng Cầu, Nam Đồng, Tổ dân phố 6",99a8d0fcdb
+229,,,none,,2790c987d8
+230,21.018271,105.816869,street,"Ngõ 71 Phố Láng Hạ, Tổ dân phố 19, Phường Ô Chợ Dừa",c52d5d1d5c
+231,21.008013,105.820489,street,"Phố Thái Thịnh, Tổ dân phố 11, Phường Đống Đa",104a4b0e8d
+232,21.018468,105.827551,street,"Ngõ Giếng, Tổ dân phố 1, Phường Đống Đa",7a246d90fc
+233,,,none,,c4f7215bb6
+234,,,none,,8570841747
+235,21.026579,105.827711,street,"Phố Hào Nam, Tổ dân phố 6, Phường Ô Chợ Dừa",33e8852b1c
+236,21.020200,105.838191,street,"Ngõ Trung Tiền, Mỹ Đức, Phường Văn Miếu - Quốc Tử Giám",19d6d767ee
+237,,,none,,ce9580a69d
+238,21.018377,105.807474,street,"Đường Nguyễn Chí Thanh, Tổ dân phố 20, Phường Láng",13abe369c7
+239,21.018614,105.825835,street,"Ngõ 31 Phố Hoàng Cầu, Tổ dân phố 1, Phường Đống Đa",2c3a5d4b63
+240,,,none,,c3f1a5cf3c
+241,21.010259,105.831046,street,"Phố Đặng Văn Ngữ, Tổ dân phố 6, Phường Kim Liên",fb5f215bb9
+242,,,none,,91e9d3a510
+243,21.008013,105.820489,street,"Phố Thái Thịnh, Tổ dân phố 11, Phường Đống Đa",049fe5c5ab
+244,21.016591,105.826759,street,"Ngách 64/49 Phố Nguyễn Lương Bằng, Nam Đồng, Tổ dân phố 6",5f5ed8b2c4
+245,21.016561,105.825155,street,"Phố Trần Quang Diệu, Nam Đồng, Tổ dân phố 6",8b6c802b4b
+246,21.012096,105.823793,street,"Phố Đặng Tiến Đông, Tổ dân phố 9, Phường Đống Đa",647c90ca3c
+247,21.018829,105.818856,street,"Phố Mai Anh Tuấn, Tổ dân phố 19, Phường Ô Chợ Dừa",693d5586fd
+248,21.018614,105.825835,street,"Ngõ 31 Phố Hoàng Cầu, Tổ dân phố 1, Phường Đống Đa",1e05cd66e7
+249,21.015721,105.812277,street,"Phố Hoàng Ngọc Phách, Tổ dân phố 25, Phường Láng",128c9d3df8
+250,,,none,,22bd3f6397
+251,21.014003,105.830980,house,"41, Ngách 152 Ngõ Xã Đàn 2, Tổ dân phố 3",76b78d7398
+252,,,none,,15a73ff99f
+253,21.015721,105.812277,street,"Phố Hoàng Ngọc Phách, Tổ dân phố 25, Phường Láng",b5e6275224
+254,,,none,,5c91cded55
+255,,,none,,dd547d4654
+256,21.018829,105.818856,street,"Phố Mai Anh Tuấn, Tổ dân phố 19, Phường Ô Chợ Dừa",521676d7d2
+257,,,none,,5689ae7b54
+258,21.045150,105.841895,house,"Công Ca Phê, 15A, Phố Trúc Bạch",d2a8b18c10
+259,21.033644,105.838405,house,"Cộng Cà Phê, 32, Đường Điện Biên Phủ",f0ddfdf4dc
+260,21.029957,105.843585,house,"5, Phố Trần Phú, Tổ dân phố Điện Biên",6d3ade36cb
+261,,,none,,2881d64ca1
+262,21.037179,105.831613,house,"19C Ngọc Hà, 19C, Phố Ngọc Hà",a7f1ae1d86
+263,21.045518,105.842378,house,"34, Phố Châu Long, Ngũ Xá",4804c6a198
+264,21.014105,105.841386,street,"Đường Lê Duẩn, Kim Liên, Tổ dân phố Nguyễn Du 1",2c1eb672eb
+265,21.028300,105.810420,street,"Phố Phạm Huy Thông, Tổ dân phố 4, Phường Giảng Võ",f1bfccd301
+266,21.042668,105.837118,house,"115, Phố Quán Thánh, Ngũ Xá",ea6ab978c4
+267,21.024718,105.818757,house,"Rose Garden Tower, 170, Phố Ngọc Khánh",51a0122670
+268,21.031297,105.830512,poi,"Highlands Coffee, 175, Phố Nguyễn Thái Học",f018b1992b
+269,21.041298,105.844247,house,"23, Phố Quán Thánh, Yên Thành",634b6a3f64
+270,21.032209,105.827856,street,"Phố Kim Mã, Kim Mã Hạ, Tổ dân phố 11",7c8e7f256b
+271,21.047115,105.836978,street,"Đường Thanh Niên, Yên Phụ, Phường Tây Hồ",ff1869ddb6
+272,,,none,,b5bd8e7694
+273,21.041170,105.838992,street,"Phố Phan Đình Phùng, Yên Thành, Phường Ba Đình",94a4e5d749
+274,21.035022,105.823748,street,"Phố Đội Cấn, Ngọc Hà, Phường Ngọc Hà",e174447477
+275,21.030440,105.841488,poi,"Katinat, Đường Điện Biên Phủ, Phường Ba Đình",82f5e1ec60
+276,21.031106,105.811545,house,"Khách sạn Hà Nội Daewoo, 360, Phố Kim Mã",7fe6747aa1
+277,21.032829,105.808345,house,"VIB Đào Tấn, 38, Ngõ 36 Phố Đào Tấn",a642729ccd
+278,21.045798,105.842419,house,"26, Phố Châu Long, Ngũ Xá",8c356891bf
+279,21.038198,105.824277,area,"Vạn Bảo, Phường Ngọc Hà, Hà Nội",7ce673a7bc
+280,21.039451,105.817117,area,"Phường Ngọc Hà, Hà Nội, 11119",8e9e2def97
+281,21.032054,105.821796,house,"Đại sứ quán Thụy Điển, 2, Phố Núi Trúc",f9ca62c33d
+282,21.046690,105.843395,house,"42, Đường Yên Phụ, Ngũ Xá",eedca43f9c
+283,21.041170,105.838992,street,"Phố Phan Đình Phùng, Yên Thành, Phường Ba Đình",91275e17d7
+284,21.030761,105.834898,street,"Phố Nguyễn Thái Học, Tổ dân phố 2, Phường Ô Chợ Dừa",4e6ac49ff1
+285,21.031257,105.830925,poi,"Starbucks, Phố Nguyễn Thái Học, Xuân Biểu",8748dc0279
+286,21.032168,105.812493,house,"Lotte Hotel Hanoi, 54, Phố Liễu Giai",a32430e0fd
+287,21.031257,105.830925,poi,"Starbucks, Phố Nguyễn Thái Học, Xuân Biểu",b3f33cbeff
+288,21.036589,105.816807,house,"The Five Residences Hanoi, 345, Phố Đội Cấn",5f1d532c48
+289,21.034167,105.833487,house,"27-29, Phố Lê Hồng Phong, Xuân Biểu",c868496a99
+290,21.005651,105.868902,street,"Minh Khai, Lạc Trung, Phường Vĩnh Tuy",6eb6bbfee3
+291,21.003133,105.850907,area,"Phường Bạch Mai, Hà Nội, 11618",3f03e163b4
+292,21.011796,105.862819,house,"3, Phố Lương Yên, Tổ dân phố Bạch Đằng 2",39d372cc74
+293,21.004819,105.853194,street,"Ngõ 88 Phố Võ Thị Sáu, Tổ dân phố 13, Phường Bạch Mai",8604a6251b
+294,21.008372,105.865898,street,"Trần Khát Chân, Lạc Trung, Phường Vĩnh Tuy",93a8608d28
+295,21.017156,105.848675,house,"48, Phố Trần Nhân Tông, Tổ dân phố Nguyễn Du 2",ea5de16d2f
+296,20.994119,105.844600,street,"Phố Trần Đại Nghĩa, Phường Tương Mai, Hà Nội",92d26dcf3a
+297,21.011199,105.850619,poi,"Highlands Coffee, 114, Phố Mai Hắc Đế",5d17b5bbde
+298,20.992058,105.868538,house,"Park 8, Lối vào sảnh toà P1 & P8, Vinhomes Times City",c5ca0c45f3
+299,21.005651,105.868902,street,"Minh Khai, Lạc Trung, Phường Vĩnh Tuy",ae9d478e9e
+300,21.020494,105.849925,street,"Phố Bà Triệu, Tổ dân phố Quang Trung, Phường Cửa Nam",32dfa80cf5
+301,20.994948,105.861805,house,"Tòa nhà VTC Online, 18, Đường Tam Trinh",9bfba8f02b
+302,21.013299,105.858362,house,"Tòa nhà Vinafor, 127, Phố Lò Đúc",454a4633a0
+303,21.001687,105.844943,poi,"Katinat, 59,67",4e81b9be98
+304,21.015896,105.851493,street,"Phố Huế, Tổ dân phố Nguyễn Du 3, Phường Hai Bà Trưng",61b584efd3
+305,21.001062,105.860161,street,"Phố Quỳnh Mai, Tổ dân phố 18, Phường Bạch Mai",0ce54bd19e
+306,20.997245,105.844250,street,"Phố Đại La, Tổ dân phố 50, Phường Bạch Mai",c3abf1d426
+307,21.015896,105.851493,street,"Phố Huế, Tổ dân phố Nguyễn Du 3, Phường Hai Bà Trưng",b565a6215c
+308,21.017044,105.854290,street,"Phố Trần Xuân Soạn, Tổ dân phố Phạm Đình Hổ 2, Phường Hai Bà Trưng",c8f9955fa1
+309,21.032358,105.851451,house,"O dây có bán càphê, 116, Phố Cầu Gỗ",4d97df4180
+310,21.028814,105.849647,poi,"Cộng Cà Phê, Phố Nhà Thờ, Tổ dân phố Hàng Trống 2",b5befb9b9a
+311,21.024043,105.848049,street,"Phố Lý Thường Kiệt, Tổ dân phố Dã Tượng, Phường Cửa Nam",bde602c735
+312,21.025282,105.845214,house,"Cộng Cà Phê, 68, Phố Quán Sứ",c79d970034
+313,21.020486,105.857444,house,"5, Phố Phan Huy Chú, Tổ dân phố Phan Chu Trinh",85b049f31a
+314,21.020036,105.858417,street,"Phố Lê Thánh Tông, Tổ dân phố Lê Thánh Tông, Phường Cửa Nam",34ff975878
+315,21.024530,105.848402,house,"Meliá Hà Nội, 44B, Phố Lý Thường Kiệt",595dad1309
+316,21.035706,105.849192,street,"Phố Chả Cá, Tổ dân phố Hàng Bồ 1, Phường Hoàn Kiếm",a9806f91f3
+317,21.027171,105.854698,street,"Phố Lê Thạch, Tổ dân phố Tràng Tiền, Phường Hoàn Kiếm",cab5067a3b
+318,,,none,,1c7bd1f765
+319,21.023508,105.847828,street,"Phố Thợ Nhuộm, Tổ dân phố Dã Tượng, Phường Cửa Nam",0c094c46c4
+320,21.033729,105.853712,poi,"Highlands Coffee, Phố Hàng Bạc, Tổ dân phố Hàng Bạc 2",bc1bd1061f
+321,21.014105,105.841386,street,"Đường Lê Duẩn, Kim Liên, Tổ dân phố Nguyễn Du 1",6b4da78c21
+322,21.024731,105.859145,poi,"Highlands Coffee, Phố Phạm Ngũ Lão, Tổ dân phố Lê Thánh Tông",fa1de7846f
+323,21.025241,105.858672,house,"Viện Bảo tàng Cách mạng Việt Nam, 216, Đường Trần Quang Khải",6aa5ed8069
+324,21.027028,105.851274,poi,"Highlands Coffee, Phố Lê Thái Tổ, Tổ dân phố Hàng Trống 2",9c4261c2c3
+325,21.027145,105.854119,poi,"Highlands Coffee, 8a, Phố Lê Thạch",bc9eaa22c1
+326,21.030492,105.856324,street,"Phố Hàng Vôi, Tổ dân phố Lý Thái Tổ 2, Phường Hoàn Kiếm",3364a57d87
+327,21.029537,105.858813,street,"Phố Chương Dương Độ, Phường Hồng Hà, Hà Nội",046a7fb3ed
+328,,,none,,a48f50900c
+329,21.022945,105.851069,house,"33, Phố Bà Triệu, Tổ dân phố Hàng Bài",890d44e324
+330,21.025151,105.844989,house,"60, Phố Lý Thường Kiệt, Tổ dân phố Quán Sứ",89bfd4be55
+331,,,none,,13d2612059
+332,21.021936,105.853295,house,"Là Việt Vọng Đức, 7, Phố Vọng Đức",d2ead6f7a4
+333,21.037621,105.847113,street,"Phố Hàng Cót, Tổ dân phố Hàng Mã 2, Phường Hoàn Kiếm",7ee3e12a26
+334,21.028335,105.857151,street,"Phố Tông Đản, Tổ dân phố Tràng Tiền, Phường Hoàn Kiếm",eeb7b29a35
+335,21.032048,105.851222,house,"3B, Phố Lê Thái Tổ, Tổ dân phố Hàng Trống 1",e0558c51ea
+336,21.034577,105.846379,street,"Phố Cửa Đông, Tổ dân phố Cửa Đông 3, Phường Hoàn Kiếm",f642a7cbbb
+337,21.024043,105.848049,street,"Phố Lý Thường Kiệt, Tổ dân phố Dã Tượng, Phường Cửa Nam",a7766d45f0
+338,21.034765,105.854464,poi,"Phuc Long, 1, Phố Nguyễn Hữu Huân",ab32f6b535
+339,21.031766,105.849836,street,"Phố Hàng Gai, Tổ dân phố Hàng Trống 1, Phường Hoàn Kiếm",02fddc00a7
+340,21.032841,105.846926,street,"Phố Hàng Điếu, Tổ dân phố Cửa Đông 3, Phường Hoàn Kiếm",14b89644c7
+341,21.027202,105.853549,street,"Phố Đinh Tiên Hoàng, Tổ dân phố Tràng Tiền, Phường Hoàn Kiếm",1733e9383f
+342,21.034426,105.854235,poi,"Starbucks, 32-34, Phố Nguyễn Hữu Huân",25dd7f4d06
+343,21.032841,105.846926,street,"Phố Hàng Điếu, Tổ dân phố Cửa Đông 3, Phường Hoàn Kiếm",134475b21d
+344,,,none,,065b4c1d21
+345,21.029213,105.850202,poi,"Starbucks, Phố Nhà Thờ, Tổ dân phố Hàng Trống 2",2b94b0e1c3
+346,21.027202,105.853549,street,"Phố Đinh Tiên Hoàng, Tổ dân phố Tràng Tiền, Phường Hoàn Kiếm",974223fbf9
+347,,,none,,0f5de61a28
+348,21.025225,105.843351,poi,"Starbucks, 83B, Phố Lý Thường Kiệt",b74e548ebf
+349,21.014946,105.852063,area,"Phường Hai Bà Trưng, Hà Nội, 11626",666af13552
+350,21.029881,105.849133,street,"Phố Lý Quốc Sư, Tổ dân phố Hàng Trống 2, Phường Hoàn Kiếm",da143d8ca1
+351,21.012184,105.848047,area,"Toà nhà Gelex, 52, Phố Lê Đại Hành",5b076d2a34
+352,21.027364,105.850144,street,"Phố Nhà Chung, Tổ dân phố Hàng Trống 2, Phường Hoàn Kiếm",e153f4409f
+353,21.054904,105.809932,area,"Trích Sài, Kẻ Bưởi, Phường Tây Hồ",791000f300
+354,21.064840,105.805471,poi,"Highlands Coffee, 101, Đường Xuân La",4f2ac231b0
+355,21.072087,105.816993,house,"Yatai Ramen, 181, Phố Nhật Chiêu",f89cb198a0
+356,21.054310,105.811842,house,"213, Phố Trích Sài, Trích Sài",781254a028
+357,21.067426,105.807241,street,"Đường Võ Chí Công, Tổ dân phố Xuân La 2, Phường Xuân Đỉnh",b1ea97382a
+358,21.047115,105.836978,street,"Đường Thanh Niên, Yên Phụ, Phường Tây Hồ",fffb774a8a
+359,21.090369,105.790305,street,"Đường An Dương Vương, Liên Phượng, Phường Phú Thượng",bb4c563808
+360,21.042028,105.826780,street,"Phố Nguyễn Đình Thi, Thụy Khuê, Kẻ Bưởi",dcc2b56e05
+361,21.057884,105.806942,street,"Ngõ 445 Đường Lạc Long Quân, Xuân Tảo, Kẻ Bưởi",fc5ca5f343
+362,21.075940,105.815908,street,"Công viên nước Hồ Tây, Ngõ 612 Lạc Long Quân, Nhật Tân",a056aebc30
+363,21.064015,105.828126,poi,"Highlands Coffee, Đường Xuân Diệu, Quảng Bá",c114ddaf5b
+364,,,none,,a0504995a2
+365,21.065082,105.810808,street,"Phố Vệ Hồ, Quan La Sở, Phường Tây Hồ",fe36cc6d47
+366,21.042028,105.826780,street,"Phố Nguyễn Đình Thi, Thụy Khuê, Kẻ Bưởi",b7cf3e8aac
+367,21.070695,105.822749,street,"Ngõ 52 Đường Tô Ngọc Vân, Quảng Bá, Phường Tây Hồ",3c78ff32d4
+368,,,none,,6fb3ee9fff
+369,21.049739,105.813512,house,"Nhà khách Bộ Quốc Phòng, 145, Phố Trích Sài",5a7d285fd5
+370,21.042028,105.826780,street,"Phố Nguyễn Đình Thi, Thụy Khuê, Kẻ Bưởi",bc43e9a4b2
+371,21.042028,105.826780,street,"Phố Nguyễn Đình Thi, Thụy Khuê, Kẻ Bưởi",4ec8334392
+372,21.057884,105.806942,street,"Ngõ 445 Đường Lạc Long Quân, Xuân Tảo, Kẻ Bưởi",728cc7529f
+373,21.054904,105.809932,area,"Trích Sài, Kẻ Bưởi, Phường Tây Hồ",c2e5cade45
+374,21.026549,105.834384,street,"Phố Hồ Giám, Thanh Giám, Phường Văn Miếu - Quốc Tử Giám",1d2b45c5e2
+375,21.008013,105.820489,street,"Phố Thái Thịnh, Tổ dân phố 11, Phường Đống Đa",045bb6389c
+376,21.012922,105.808166,street,"Đường Láng, Tổ dân phố 19, Phường Láng",de17517205
+377,21.008013,105.820489,street,"Phố Thái Thịnh, Tổ dân phố 11, Phường Đống Đa",7266d5fdc8
+378,21.026579,105.827711,street,"Phố Hào Nam, Tổ dân phố 6, Phường Ô Chợ Dừa",3aa47901a6
+379,21.028380,105.827276,house,"Cát Linh, 192, Phố Hào Nam",34dbb547e5
+380,21.018848,105.824975,house,"Highlands Coffee, 33, Phố Hoàng Cầu",60870edda8
+381,21.019449,105.805603,street,"Phố Pháo Đài Láng, Tổ dân phố 15, Phường Láng",b9c3a7d56a
+382,21.016591,105.826759,street,"Ngách 64/49 Phố Nguyễn Lương Bằng, Nam Đồng, Tổ dân phố 6",964cdbb6d1
+383,21.023301,105.809692,poi,"Highlands Coffee, 54A, Đường Nguyễn Chí Thanh",58df198669
+384,21.012922,105.808166,street,"Đường Láng, Tổ dân phố 19, Phường Láng",fe3ad2282d
+385,21.003382,105.820598,street,"Tây Sơn, Tổ dân phố 10, Phường Kim Liên",6493ebdb8d
+386,21.006944,105.840536,poi,"Highlands Coffee, 1, Phố Đào Duy Anh",74410ffcb9
+387,21.029850,105.828809,house,"Pullman Hanoi, 40, Phố Cát Linh",d33692a5e5
+388,21.006944,105.840536,poi,"Highlands Coffee, 1, Phố Đào Duy Anh",345e8f4351
+389,21.023301,105.809692,poi,"Highlands Coffee, 54A, Đường Nguyễn Chí Thanh",8ee59ca14c
+390,21.006041,105.832083,poi,"Highlands Coffee, 2, Phố Phạm Ngọc Thạch",7464ade85f
+391,21.012922,105.808166,street,"Đường Láng, Tổ dân phố 19, Phường Láng",9ad7fd9a08
+392,21.026012,105.822259,house,"Tòa nhà D2 Giảng Võ, 187, Phố Giảng Võ",5939fd1101
+393,21.014472,105.809613,street,"Ngõ 25 Phố Vũ Ngọc Phan, Láng Hạ, Tổ dân phố 22",d178b0f470
+394,21.013412,105.822842,house,"Bể Bơi Bốn Mùa, 14, Phố Đặng Tiến Đông",900067dcbf
+395,21.019113,105.810543,house,"Trung tâm Kỹ thuật nông nghiệp và môi trường Hà Nội, 18, Phố Huỳnh Thúc Kháng",0be1c111f0
+396,21.008791,105.834621,poi,"Phê La, 65, Phố Phạm Ngọc Thạch",0bdec77930
+397,21.028531,105.834667,street,"Phố Tôn Đức Thắng, Tổ dân phố 2, Phường Ô Chợ Dừa",f90bb9f974
+398,21.015273,105.814599,house,"Green Diamond, 93, Phố Láng Hạ",6b62d1ce21
+399,21.009160,105.823714,house,"Việt Tower, 1, Phố Thái Hà",c430f40a99
+400,21.021624,105.826334,poi,"The Coffee House, 30, Phố Hào Nam",b9cffd3e3e
