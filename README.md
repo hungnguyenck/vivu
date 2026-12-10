@@ -66,6 +66,10 @@ Workflow Deploy tự cài: Site URL là web app, Redirect URLs gồm CMS và app
 
 Khi có dữ liệu quán ăn và spot thật, xoá dữ liệu mẫu bằng `delete from public.places where slug like 'demo-%';` và bỏ `./seed-demo.sql` trong `supabase/config.toml`.
 
+### Thử trên điện thoại bằng trình duyệt (dễ nhất)
+
+Mở địa chỉ web app trên Safari (iPhone) hoặc Chrome (Android), cho phép dùng vị trí. Muốn mở như app: Safari → nút Chia sẻ → **Thêm vào MH chính**; Chrome → menu ⋮ → **Thêm vào màn hình chính**.
+
 ### Chạy trên điện thoại bằng Expo Go
 
 Cần Node 22 trên máy tính và app Expo Go trên điện thoại (cùng mạng wifi).
@@ -143,6 +147,10 @@ Các cột của list thành nhãn như sau:
 | Làm việc: Có / Có dấu hiệu | Ngồi làm việc: hiện ngay / chờ người dùng xác nhận |
 | Outdoor: Có / Có dấu hiệu, Hạn chế | Ngoài trời: hiện ngay / chờ người dùng xác nhận |
 | Hidden: Có, Kín lối | Trong ngõ, khó thấy |
+
+### Ảnh minh hoạ
+
+Quán chưa có ảnh thật thì app hiện ảnh minh hoạ vẽ sẵn (`apps/mobile/assets/covers`), chọn theo loại quán và nhãn: phin, cà phê trứng, specialty, trong ngõ, ngoài trời... Có ảnh thật (`cover_photo_path`) thì ảnh thật thay vào. Vẽ lại hoặc thêm cảnh trong `scripts/covers/scenes.mjs`, rồi chạy `node scripts/covers/render.mjs`.
 
 ### Test migration
 

@@ -1,10 +1,12 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import { Link } from 'expo-router';
 import { useTranslation } from 'react-i18next';
+import { Image } from 'expo-image';
 import { Pressable, StyleSheet, View } from 'react-native';
 
 import { formatDistance, type Locale, type PlaceSummary } from '@vivu/shared';
 
+import { coverSource } from '@/lib/cover';
 import { colors, radius, spacing } from '@/theme';
 
 import { AppText } from './app-text';
@@ -17,9 +19,7 @@ export function PlaceCard({ place }: { place: PlaceSummary }) {
   return (
     <Link href={{ pathname: '/quan/[slug]', params: { slug: place.slug } }} asChild>
       <Pressable style={styles.card} accessibilityRole="link">
-        <View style={styles.photo}>
-          <Ionicons name="image-outline" size={28} color={colors.primary} />
-        </View>
+        <Image source={coverSource(place)} style={styles.photo} contentFit="cover" transition={150} />
         <View style={styles.body}>
           <View style={styles.titleRow}>
             <AppText variant="heading" numberOfLines={1} style={styles.title}>
@@ -59,9 +59,8 @@ const styles = StyleSheet.create({
   },
   photo: {
     height: 150,
+    width: '100%',
     backgroundColor: colors.primarySoft,
-    alignItems: 'center',
-    justifyContent: 'center',
   },
   body: { padding: spacing.md, gap: spacing.xs },
   titleRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs },

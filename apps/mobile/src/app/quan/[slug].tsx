@@ -1,10 +1,12 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
+import { Image } from 'expo-image';
 import { Stack, useLocalSearchParams } from 'expo-router';
 import type { ComponentProps } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Linking, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 
 import { AppText } from '@/components/app-text';
+import { coverSource } from '@/lib/cover';
 import { usePlace } from '@/lib/places';
 import { colors, radius, spacing } from '@/theme';
 
@@ -55,9 +57,7 @@ export default function PlaceScreen() {
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content}>
       <Stack.Screen options={{ title: place.name }} />
-      <View style={styles.photo}>
-        <Ionicons name="image-outline" size={40} color={colors.primary} />
-      </View>
+      <Image source={coverSource(place)} style={styles.photo} contentFit="cover" transition={150} />
 
       <View style={styles.titleRow}>
         <AppText variant="title" style={styles.title}>
@@ -110,10 +110,9 @@ const styles = StyleSheet.create({
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: spacing.xl },
   photo: {
     height: 240,
+    width: '100%',
     borderRadius: radius.lg,
     backgroundColor: colors.primarySoft,
-    alignItems: 'center',
-    justifyContent: 'center',
   },
   titleRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   title: { flexShrink: 1 },
