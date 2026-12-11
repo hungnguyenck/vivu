@@ -121,7 +121,7 @@ export default function SavedScreen() {
                 </View>
               }
               right={
-                <Pill tone="ghost" label="Rủ đi" onPress={() => router.push({ pathname: '/hen/tao', params: { slug: s.place.slug, name: s.place.name } })} />
+                <Pill tone="ghost" label="Rủ đi" onPress={() => router.push({ pathname: '/hen/moi', params: { slug: s.place.slug, name: s.place.name } })} />
               }
             />
           ))

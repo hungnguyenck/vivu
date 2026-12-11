@@ -25,7 +25,7 @@ export default function MatchScreen() {
             Hai bạn cùng muốn đi!
           </T>
           <T size={13} color="#C9D6E8" style={{ textAlign: 'center' }}>
-            Bạn và {p.name} hợp gu {p.match}%. {it.both}.
+            Bạn và {p.name} có {it.common} điểm chung. {it.both}.
           </T>
           <View style={styles.card}>
             <Grad g={it.g} style={styles.th} />

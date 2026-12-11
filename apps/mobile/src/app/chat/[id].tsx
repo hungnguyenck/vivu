@@ -44,7 +44,7 @@ export default function ChatScreen() {
     type === 'room'
       ? '4 người đang ở quán · 31 người trong phòng'
       : type === 'match'
-        ? `Hợp gu ${person?.match ?? 91}% · ghép hôm nay`
+        ? "Ghép hôm nay · đã xác minh"
         : type === 'group'
           ? 'Nhóm tự tạo từ kèo · 4 người'
           : type === 'place'
@@ -55,7 +55,7 @@ export default function ChatScreen() {
     <SafeAreaView style={styles.safe} edges={['top', 'bottom']}>
       <View style={styles.col}>
         <View style={styles.head}>
-          <Pressable style={styles.bk} onPress={() => (router.canGoBack() ? router.back() : router.replace('/messages'))}>
+          <Pressable style={styles.bk} onPress={() => (router.canGoBack() ? router.back() : router.replace('/tin-nhan'))}>
             <Ionicons name="chevron-back" size={18} color={colors.ink} />
           </Pressable>
           {type === 'room' || type === 'place' ? (

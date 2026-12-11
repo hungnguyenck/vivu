@@ -1,9 +1,10 @@
 import { router } from 'expo-router';
 import { useState } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { ScrollView, StyleSheet, View } from 'react-native';
 
 import { MapView } from '@/components/map-view';
 import { openPlace, PlaceThumb } from '@/components/place-tiles';
+import { PlaylistCard } from '@/components/playlist';
 import { Screen } from '@/components/screen';
 import { Act, Btn, Card, Grad, Head, Ionicons, ListRow, Score, Segmented, T, Tick } from '@/components/ui';
 import { useSession } from '@/lib/auth';
@@ -11,14 +12,14 @@ import { KIND_NAMES } from '@/lib/catalog';
 import { DEMO_CENTER } from '@/lib/demo-data';
 import { usePicks } from '@/lib/discover';
 import { demoScore } from '@/lib/needs';
-import { BLEND, ME } from '@/lib/sample';
+import { FOR_YOU, ME } from '@/lib/sample';
 import { update } from '@/lib/store';
 import { supabase } from '@/lib/supabase';
 import { colors, gradients } from '@/theme';
 
 /**
- * Hồ sơ (M18): gu, số quán đã chấm, bạn bè, hạng ở Hà Nội; bản đồ ăn uống cá nhân, top của tôi;
- * so gu, xếp hạng thành phố. Thêm: bạn bè, đăng nhập, xem lại giới thiệu, feed (sau MVP).
+ * Tab Tôi (M18 của v10): gu, số quán đã chấm, bạn bè, người theo dõi, hạng ở Hà Nội; bản đồ ăn uống,
+ * xếp hạng, playlist; tạo Blend gu, xếp hạng thành phố. Thêm: bạn bè, đăng nhập, xem lại giới thiệu, feed (sau MVP).
  */
 export default function ProfileScreen() {
   const session = useSession();
@@ -28,7 +29,7 @@ export default function ProfileScreen() {
 
   return (
     <Screen contentStyle={{ gap: 10 }}>
-      <Head title="" right={<Act label="Cài đặt" onPress={() => router.push('/chao')} />} />
+      <Head title="Tôi" back={null} right={<Act label="Cài đặt" onPress={() => router.push('/chao')} />} />
       <View style={styles.prof}>
         <Grad colors={gradients.g7} style={styles.av} />
         <View style={{ flex: 1 }}>
@@ -48,9 +49,10 @@ export default function ProfileScreen() {
       </View>
       <View style={styles.stats}>
         {[
-          [String(ME.rated), 'quán đã chấm'],
+          [String(ME.rated), 'đã chấm'],
           [String(ME.friends), 'bạn bè'],
-          [`#${ME.rank}`, 'ở Hà Nội'],
+          [String(ME.followers), 'theo dõi bạn'],
+          [`#${ME.rank}`, 'Hà Nội'],
         ].map(([v, l]) => (
           <View key={l} style={styles.stat}>
             <T size={20} display>
@@ -62,7 +64,7 @@ export default function ProfileScreen() {
           </View>
         ))}
       </View>
-      <Segmented items={['Bản đồ', 'Xếp hạng', 'Gu']} value={tab} onChange={setTab} />
+      <Segmented items={['Bản đồ', 'Xếp hạng', 'Playlist']} value={tab} onChange={setTab} />
 
       {tab === 0 && (
         <View style={styles.map}>
@@ -75,24 +77,11 @@ export default function ProfileScreen() {
         </View>
       )}
       {tab === 2 && (
-        <Card style={{ gap: 6 }}>
-          <T size={13} display>
-            Hồ sơ gu
-          </T>
-          {BLEND.bars.map((b) => (
-            <View key={b.label} style={styles.bar}>
-              <T size={11.5} style={{ width: 92 }}>
-                {b.label}
-              </T>
-              <View style={styles.track}>
-                <View style={[styles.fill, { width: `${b.v}%` }]} />
-              </View>
-              <T size={11.5} w={700} color={colors.blueDeep} style={{ width: 34, textAlign: 'right' }}>
-                {b.v}%
-              </T>
-            </View>
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 10 }}>
+          {FOR_YOU.map((p) => (
+            <PlaylistCard key={p.id} p={{ ...p, badge: '' }} />
           ))}
-        </Card>
+        </ScrollView>
       )}
 
       <Card style={{ paddingVertical: 6 }}>
@@ -119,17 +108,24 @@ export default function ProfileScreen() {
         ))}
       </Card>
       <View style={{ flexDirection: 'row', gap: 8 }}>
-        <Btn tone="ghost" label="So gu với Linh" style={{ flex: 1 }} onPress={() => router.push('/so-gu')} />
+        <Btn tone="ghost" ic="link-outline" label="Tạo Blend gu" style={{ flex: 1 }} onPress={() => router.push('/blend')} />
         <Btn tone="ghost" label="Xếp hạng Hà Nội" style={{ flex: 1 }} onPress={() => router.push('/xep-hang')} />
       </View>
 
       <Card style={{ paddingVertical: 4 }}>
         <ListRow
           first
-          onPress={() => router.push({ pathname: '/keo', params: { tab: 'new' } })}
+          onPress={() => router.push('/tin-nhan')}
+          thumb={<Ionicons name="chatbubble-outline" size={20} color={colors.blueDeep} />}
+          title="Tin nhắn"
+          sub="Bạn bè, người đã ghép, quán, tin nhắn chờ"
+          right={<Ionicons name="chevron-forward" size={16} color={colors.muted} />}
+        />
+        <ListRow
+          onPress={() => router.push({ pathname: '/nguoi/[id]', params: { id: 'trang' } })}
           thumb={<Ionicons name="people-outline" size={20} color={colors.blueDeep} />}
           title="Bạn bè"
-          sub={`${ME.friends} bạn · tìm, mời, mã QR`}
+          sub={`${ME.friends} bạn · ví dụ hồ sơ người khác: Trang`}
           right={<Ionicons name="chevron-forward" size={16} color={colors.muted} />}
         />
         <ListRow
@@ -176,7 +172,4 @@ const styles = StyleSheet.create({
   stat: { flex: 1, alignItems: 'center', backgroundColor: colors.card, borderRadius: 16, paddingVertical: 9 },
   map: { height: 190, borderRadius: 20, overflow: 'hidden', backgroundColor: '#EEF4FB' },
   mapTag: { position: 'absolute', left: 10, top: 10, backgroundColor: 'rgba(255,255,255,0.96)', borderRadius: 99, paddingHorizontal: 10, paddingVertical: 4 },
-  bar: { flexDirection: 'row', alignItems: 'center', gap: 8 },
-  track: { flex: 1, height: 8, borderRadius: 99, backgroundColor: colors.blueSoft, overflow: 'hidden' },
-  fill: { height: '100%', backgroundColor: colors.blue, borderRadius: 99 },
 });

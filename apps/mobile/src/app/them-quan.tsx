@@ -1,4 +1,4 @@
-import { router } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
 
@@ -6,7 +6,8 @@ import type { PlaceKind, PlaceSummary } from '@vivu/shared';
 
 import { MapView } from '@/components/map-view';
 import { Screen } from '@/components/screen';
-import { Btn, Chip, Field, Grad, Head, Ionicons, T } from '@/components/ui';
+import { Btn, Chip, Field, Grad, Head, Ionicons, Plat, platName, T } from '@/components/ui';
+import { detectPlatform, nameFromLink } from '@/lib/links';
 import { setBrowseHanoi, useCurrentLocation } from '@/lib/location';
 import { savePlace, useStore } from '@/lib/store';
 import { colors } from '@/theme';
@@ -19,11 +20,13 @@ const KINDS: { kind: PlaceKind; label: string }[] = [
   { kind: 'spot', label: 'Spot' },
 ];
 
-/** Thêm quán thủ công (M09): tên, địa chỉ, ghim bản đồ, loại hình, ảnh, list. Quán mới chờ đội Vivu duyệt. */
+/** Thêm quán mới (M09 của v10): mở tay hoặc từ màn Lưu quán khi link chưa khớp quán nào: tên, địa chỉ, ghim bản đồ, loại hình, ảnh, list. Quán mới chờ đội Vivu duyệt. */
 export default function AddPlaceScreen() {
+  const { link } = useLocalSearchParams<{ link?: string }>();
+  const plat = link ? detectPlatform(link) : null;
   const { coords, isBrowsingHanoi } = useCurrentLocation();
   const lists = useStore((s) => s.lists);
-  const [name, setName] = useState('');
+  const [name, setName] = useState((link && nameFromLink(link)) || '');
   const [address, setAddress] = useState('');
   const [kind, setKind] = useState<PlaceKind>('cafe');
   const [list, setList] = useState(lists[0]!);
@@ -45,13 +48,21 @@ export default function AddPlaceScreen() {
       cover_photo_path: null,
       label_keys: [],
     };
-    savePlace({ place, list, pending: true });
+    savePlace({ place, list, pending: true, from: plat ?? undefined });
     router.replace('/da-luu');
   };
 
   return (
     <Screen contentStyle={{ gap: 10 }} footer={<Btn label="Lưu quán" onPress={save} disabled={!name.trim()} />}>
-      <Head title="Thêm quán" />
+      <Head title="Thêm quán mới" />
+      {plat && (
+        <View style={styles.from}>
+          <Plat p={plat} />
+          <T size={11.5} color={colors.blueDeep} style={{ flex: 1 }}>
+            Quán chưa có trên Vivu. Đã điền sẵn những gì đọc được từ link {platName(plat)}, bạn kiểm tra lại nhé.
+          </T>
+        </View>
+      )}
       <Field label="Tên quán" value={name} onChangeText={setName} placeholder="Cà phê Gác Mái" />
       <Field label="Địa chỉ" value={address} onChangeText={setAddress} placeholder="Ngõ 45 Hàng Bè, Hoàn Kiếm" />
       <View style={styles.map}>
@@ -107,6 +118,7 @@ export default function AddPlaceScreen() {
 }
 
 const styles = StyleSheet.create({
+  from: { flexDirection: 'row', alignItems: 'center', gap: 8, backgroundColor: colors.blueSoft, borderRadius: 12, padding: 9 },
   map: { height: 160, borderRadius: 20, overflow: 'hidden', backgroundColor: '#EEF4FB' },
   over: {
     position: 'absolute',

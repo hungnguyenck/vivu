@@ -140,10 +140,10 @@ function Strangers() {
         </View>
         <View style={styles.match}>
           <T size={20} display color={colors.coral}>
-            {p.match}%
+            {it.common}
           </T>
           <T size={9.5} w={600} color={colors.muted}>
-            hợp gu
+            điểm chung
           </T>
         </View>
         <View style={styles.shade}>
@@ -212,9 +212,9 @@ export default function MeetupsScreen() {
         back={null}
         right={
           tab === 0 ? (
-            <Pill label="+ Tạo kèo" onPress={() => router.push('/hen/tao')} />
+            <Pill label="+ Tạo kèo" onPress={() => router.push('/hen/moi')} />
           ) : (
-            <Pill label="+ Mở kèo" style={{ backgroundColor: colors.coral }} onPress={() => router.push(verified ? '/hen/tao?open=1' : '/xac-minh')} />
+            <Pill label="+ Mở kèo" style={{ backgroundColor: colors.coral }} onPress={() => router.push(verified ? '/hen/tim-ban' : '/xac-minh')} />
           )
         }
       />

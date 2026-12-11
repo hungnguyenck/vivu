@@ -9,7 +9,7 @@ import { demoScore } from '@/lib/needs';
 import { BLEND, PEOPLE } from '@/lib/sample';
 import { colors } from '@/theme';
 
-/** Độ hợp gu giữa 2 người, kiểu Spotify Blend (M19). Số liệu mẫu, quán gợi ý là quán thật. */
+/** Kết quả Blend (M19b của v10): chỉ có khi cả hai cùng tham gia qua link mời. Số liệu mẫu, quán gợi ý là quán thật. */
 export default function BlendScreen() {
   const other = PEOPLE[BLEND.with]!;
   const picks = usePicks(8);
@@ -21,6 +21,11 @@ export default function BlendScreen() {
         title={`Bạn và ${other.name}`}
         right={<Act label="Chia sẻ" onPress={() => void Share.share({ message: `Mình và ${other.name} hợp gu ${BLEND.pct}% trên Vivu` })} />}
       />
+      <View style={styles.joined}>
+        <T size={10.5} color={colors.muted}>
+          Cả hai đã tham gia Blend · 10/12
+        </T>
+      </View>
       <View style={styles.blend}>
         <Avatar i={3} size={76} style={{ borderWidth: 4 }} />
         <Avatar i={other.av} size={76} style={{ borderWidth: 4, marginLeft: -22 }} />
@@ -37,7 +42,7 @@ export default function BlendScreen() {
         <T size={13} display>
           Giống nhau ở
         </T>
-        {BLEND.bars.map((b) => (
+        {BLEND.bars.slice(0, 3).map((b) => (
           <View key={b.label} style={styles.bar}>
             <T size={11.5} style={{ width: 92 }}>
               {b.label}
@@ -63,7 +68,7 @@ export default function BlendScreen() {
             thumb={<PlaceThumb place={p} size={44} r={12} />}
             title={p.name}
             sub={i === 0 ? `${other.name} ${demoScore(p.slug)} · bạn chưa đi` : 'cả hai đã lưu'}
-            right={<Pill tone="ghost" label="Rủ" onPress={() => router.push({ pathname: '/hen/tao', params: { slug: p.slug, name: p.name } })} />}
+            right={<Pill tone="ghost" label="Rủ" onPress={() => router.push({ pathname: '/hen/moi', params: { slug: p.slug, name: p.name } })} />}
           />
         ))}
       </Card>
@@ -75,11 +80,15 @@ export default function BlendScreen() {
           </T>
         </T>
       </View>
+      <T size={12} color={colors.muted} style={{ textAlign: 'center' }} onPress={() => router.back()}>
+        Rời Blend
+      </T>
     </Screen>
   );
 }
 
 const styles = StyleSheet.create({
+  joined: { alignSelf: 'center', backgroundColor: colors.card, borderRadius: 99, paddingHorizontal: 10, paddingVertical: 3 },
   blend: { flexDirection: 'row', justifyContent: 'center', marginTop: 4 },
   bar: { flexDirection: 'row', alignItems: 'center', gap: 8 },
   track: { flex: 1, height: 8, borderRadius: 99, backgroundColor: colors.blueSoft, overflow: 'hidden' },

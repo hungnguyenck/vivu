@@ -4,7 +4,7 @@ import { Pressable, StyleSheet, View } from 'react-native';
 
 import { PlaceThumb } from '@/components/place-tiles';
 import { Screen } from '@/components/screen';
-import { AvatarStack, Btn, Card, Field, Head, Ionicons, Pill, Switch, T } from '@/components/ui';
+import { AvatarStack, Btn, Card, Field, Head, Ionicons, Pill, T } from '@/components/ui';
 import { usePicks } from '@/lib/discover';
 import { demoScore } from '@/lib/needs';
 import { PEOPLE } from '@/lib/sample';
@@ -15,15 +15,16 @@ const DAYS = ['T7', 'CN 14', 'T2', 'Khác'];
 const TIMES = ['9:00', '13:00', '15:00', '19:00'];
 const INVITED = ['linh', 'huy', 'thao'];
 
-/** Tạo kèo (M12): tên, chọn 1 quán hoặc 2 đến 4 quán để bình chọn, ngày, giờ, mời bạn, mở cho người mới. */
+/** Kèo với bạn bè (M12a của v10): tên, chọn 1 quán hoặc 2 đến 4 quán để bình chọn, ngày, giờ, mời bạn, mô tả. */
 export default function CreateMeetup() {
-  const params = useLocalSearchParams<{ slug?: string; name?: string; open?: string }>();
+  const params = useLocalSearchParams<{ slug?: string; name?: string }>();
   const picks = usePicks(6);
   const [title, setTitle] = useState(params.name ? `Đi ${params.name}` : 'Cafe làm việc chiều CN');
   const [chosen, setChosen] = useState<string[]>(params.slug ? [params.slug] : []);
   const [day, setDay] = useState(1);
   const [time, setTime] = useState(2);
-  const [openToNew, setOpenToNew] = useState(params.open === '1');
+  const [openToNew] = useState(false);
+  const [desc, setDesc] = useState('');
 
   const options = [
     ...(params.slug && !picks.list.some((p) => p.slug === params.slug) ? [{ slug: params.slug, name: params.name ?? params.slug, place: null }] : []),
@@ -56,7 +57,7 @@ export default function CreateMeetup() {
 
   return (
     <Screen contentStyle={{ gap: 10 }} footer={<Btn label="Gửi lời mời" ic="paper-plane-outline" onPress={send} />}>
-      <Head title="Tạo kèo" back="close" />
+      <Head title="Kèo với bạn bè" />
       <Field label="Tên kèo" value={title} onChangeText={setTitle} />
       <View style={styles.row}>
         <T size={12} display>
@@ -81,6 +82,17 @@ export default function CreateMeetup() {
             <Ionicons name={chosen.includes(o.slug) ? 'checkmark-circle' : 'ellipse-outline'} size={20} color={chosen.includes(o.slug) ? colors.blue : colors.line} />
           </Pressable>
         ))}
+        <Pressable style={[styles.opt, styles.line]} onPress={() => router.push('/da-luu')}>
+          <View style={styles.ph} />
+          <View style={{ flex: 1 }}>
+            <T size={13} w={700}>
+              + Thêm quán
+            </T>
+            <T size={11} color={colors.muted}>
+              từ list đã lưu hoặc tìm kiếm
+            </T>
+          </View>
+        </Pressable>
       </Card>
       <T size={12} display>
         Khi nào
@@ -116,12 +128,7 @@ export default function CreateMeetup() {
         </T>
         <Pill tone="ghost" label="+ Thêm" />
       </View>
-      <View style={styles.row}>
-        <T size={12.5} style={{ flex: 1 }}>
-          Mở cho người mới hợp gu tham gia
-        </T>
-        <Switch on={openToNew} onChange={setOpenToNew} />
-      </View>
+      <Field label="Mô tả, yêu cầu thêm" value={desc} onChangeText={setDesc} placeholder="Mang laptop nhé, ngồi tới 18h. Ai đến trước giữ bàn tầng 2." />
     </Screen>
   );
 }

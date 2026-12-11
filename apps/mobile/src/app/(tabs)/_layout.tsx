@@ -2,7 +2,7 @@ import { Tabs } from 'expo-router/js-tabs';
 
 import { TabBar } from '@/components/tab-bar';
 
-/** Thanh dưới (mockup v9): Khám phá · Bản đồ · ＋ Lưu · Kèo · Tin nhắn. Hồ sơ mở từ ảnh đại diện góc trên. */
+/** Thanh dưới (mockup v10): Khám phá · Bản đồ · ＋ Lưu · Kèo · Tôi. Tin nhắn mở từ biểu tượng góc trên trang chủ. */
 export default function TabsLayout() {
   return (
     <Tabs
@@ -13,7 +13,7 @@ export default function TabsLayout() {
       <Tabs.Screen name="ban-do" />
       <Tabs.Screen name="luu" />
       <Tabs.Screen name="keo" />
-      <Tabs.Screen name="messages" />
+      <Tabs.Screen name="toi" />
     </Tabs>
   );
 }

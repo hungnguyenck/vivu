@@ -4,7 +4,7 @@ import { Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native
 
 import { Screen } from '@/components/screen';
 import { AvatarStack, Card, Chip, Grad, Head, Ionicons, Pill, T, Tick } from '@/components/ui';
-import { CHATS, type Chat } from '@/lib/sample';
+import { CHATS, PENDING, type Chat } from '@/lib/sample';
 import { colors, fonts } from '@/theme';
 
 const FILTERS: { label: string; types: Chat['type'][] | null }[] = [
@@ -12,6 +12,7 @@ const FILTERS: { label: string; types: Chat['type'][] | null }[] = [
   { label: 'Bạn bè', types: ['friend', 'group'] },
   { label: 'Người mới', types: ['match'] },
   { label: 'Quán', types: ['place'] },
+  { label: 'Chờ (2)', types: [] },
   { label: 'Phòng quán', types: ['room'] },
 ];
 
@@ -22,7 +23,7 @@ const TAG = {
   blue: [colors.blueSoft, colors.blueDeep],
 } as const;
 
-/** Tin nhắn (M24): bạn bè, nhóm kèo, người đã ghép, chủ quán, phòng chat quán 24 giờ. */
+/** Tin nhắn (M24 của v10, mở từ góc trên trang chủ): bạn bè, nhóm kèo, người đã ghép, chủ quán, phòng chat quán, tin nhắn chờ. */
 export default function MessagesScreen() {
   const [f, setF] = useState(0);
   const [q, setQ] = useState('');
@@ -31,7 +32,7 @@ export default function MessagesScreen() {
 
   return (
     <Screen contentStyle={{ gap: 10 }}>
-      <Head title="Tin nhắn" back={null} right={<Pill tone="ghost" label="+ Nhóm" onPress={() => router.push('/hen/tao')} />} />
+      <Head title="Tin nhắn" right={<Pill tone="ghost" label="+ Nhóm" onPress={() => router.push('/hen/tao')} />} />
       <View style={styles.search}>
         <Ionicons name="search" size={14} color={colors.muted} />
         <TextInput value={q} onChangeText={setQ} placeholder="Tìm người, nhóm, quán" placeholderTextColor={colors.muted} style={styles.input} />
@@ -41,6 +42,20 @@ export default function MessagesScreen() {
           <Chip key={x.label} label={x.label} on={i === f} onPress={() => setF(i)} />
         ))}
       </ScrollView>
+      {(f === 0 || f === 3) && (
+        <Pressable style={styles.pending} onPress={() => router.push({ pathname: '/nguoi/[id]', params: { id: 'trang' } })}>
+          <AvatarStack ids={PENDING.avs} size={24} />
+          <View style={{ flex: 1 }}>
+            <T size={12.5} w={700}>
+              {PENDING.count} tin nhắn chờ
+            </T>
+            <T size={11} color="#6B4A00">
+              Từ người theo dõi bạn · tự xoá sau 24 giờ
+            </T>
+          </View>
+          <Ionicons name="chevron-forward" size={16} color={colors.muted} />
+        </Pressable>
+      )}
       <Card style={{ paddingVertical: 2 }}>
         {list.map((c, i) => (
           <Pressable key={c.id} style={[styles.row, i > 0 && styles.line]} onPress={() => router.push({ pathname: '/chat/[id]', params: { id: c.id } })}>
@@ -80,8 +95,8 @@ export default function MessagesScreen() {
       </Card>
       <View style={styles.note}>
         <Ionicons name="lock-closed-outline" size={14} color={colors.blueDeep} />
-        <T size={11.5} color={colors.blueDeep}>
-          Người lạ chỉ nhắn được khi hai bên đã cùng đồng ý ghép.
+        <T size={11.5} color={colors.blueDeep} style={{ flex: 1 }}>
+          Nhắn tự do: bạn bè, người đã ghép đôi, quán. Người theo dõi chỉ gửi 1 tin nhắn chờ.
         </T>
       </View>
     </Screen>
@@ -106,5 +121,6 @@ const styles = StyleSheet.create({
   th: { width: 40, height: 40, borderRadius: 12 },
   tag: { borderRadius: 99, paddingHorizontal: 6 },
   unread: { backgroundColor: colors.coral, borderRadius: 99, paddingHorizontal: 6, minWidth: 18, alignItems: 'center' },
+  pending: { flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: colors.goldSoft, borderRadius: 16, paddingVertical: 10, paddingHorizontal: 12 },
   note: { flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: colors.blueSoft, borderRadius: 12, padding: 9 },
 });

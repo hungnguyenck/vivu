@@ -61,7 +61,7 @@ export default function MapScreen() {
                 </T>
               </Pressable>
             </Pressable>
-            <Pressable onPress={() => router.push('/ho-so')}>
+            <Pressable onPress={() => router.push('/toi')}>
               <Grad colors={gradients.g7} style={styles.pbtn} />
             </Pressable>
           </View>
