@@ -1,0 +1,48 @@
+import type { PlaceKind } from '@vivu/shared';
+
+/** Tên tiếng Việt của label, khớp supabase/seed.sql. */
+export const LABEL_NAMES: Record<string, string> = {
+  specialty: 'Specialty',
+  phin: 'Cà phê phin',
+  egg_coffee: 'Cà phê trứng',
+  salt_coffee: 'Cà phê muối',
+  tea: 'Trà ngon',
+  craft_beer: 'Bia thủ công',
+  local_specialty: 'Đặc sản',
+  vegetarian: 'Có món chay',
+  late_night: 'Ăn đêm',
+  street_food: 'Vỉa hè',
+  work: 'Làm việc',
+  date: 'Hẹn hò',
+  group: 'Đi nhóm',
+  family: 'Đi cùng trẻ nhỏ',
+  photo: 'Chụp ảnh đẹp',
+  quiet: 'Yên tĩnh',
+  view: 'Có view',
+  outdoor: 'Ngoài trời',
+  cozy: 'Ấm cúng',
+  music: 'Nhạc sống',
+  in_alley: 'Trong ngõ',
+  wifi: 'Wifi mạnh',
+  outlets: 'Nhiều ổ cắm',
+  aircon: 'Máy lạnh',
+  motorbike_parking: 'Gửi xe máy',
+  car_parking: 'Đỗ ô tô',
+  pet_friendly: 'Cho thú cưng',
+  card_payment: 'Trả thẻ',
+  sunset: 'Hoàng hôn',
+  sunrise: 'Bình minh',
+  night_lights: 'Có đèn tối',
+  free_entry: 'Miễn phí',
+  camping: 'Cắm trại',
+};
+
+export const KIND_NAMES: Record<PlaceKind, string> = {
+  cafe: 'Cafe',
+  restaurant: 'Nhà hàng',
+  eatery: 'Quán ăn',
+  bar: 'Bar',
+  dessert: 'Tráng miệng',
+  spot: 'Spot',
+  attraction: 'Vui chơi',
+};

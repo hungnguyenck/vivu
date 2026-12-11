@@ -103,4 +103,48 @@ export function usePlace(slug: string | undefined): AsyncState<PlaceDetail | nul
   return { data, loading, error, reload };
 }
 
+/** Tìm theo chữ (tên, địa chỉ, không dấu vẫn ra), qua hàm search_places. */
+export function useSearchPlaces(text: string, near: { lat: number; lng: number }): AsyncState<PlaceSummary[]> {
+  const [data, setData] = useState<PlaceSummary[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [tick, setTick] = useState(0);
+  const { lat, lng } = near;
+
+  useEffect(() => {
+    let cancelled = false;
+    if (!text.trim()) {
+      setData([]);
+      setLoading(false);
+      return;
+    }
+    setLoading(true);
+    setError(null);
+    const run = async () => {
+      if (!supabase) {
+        const q = text.toLowerCase();
+        return DEMO_PLACES.filter((p) => p.name.toLowerCase().includes(q));
+      }
+      const { data: rows, error: rpcError } = await supabase.rpc('search_places', {
+        p_query: text,
+        p_lat: lat,
+        p_lng: lng,
+        p_limit: 30,
+      });
+      if (rpcError) throw new Error(rpcError.message);
+      return (rows ?? []) as PlaceSummary[];
+    };
+    run()
+      .then((rows) => !cancelled && setData(rows))
+      .catch((e: unknown) => !cancelled && setError(e instanceof Error ? e.message : String(e)))
+      .finally(() => !cancelled && setLoading(false));
+    return () => {
+      cancelled = true;
+    };
+  }, [text, lat, lng, tick]);
+
+  const reload = useCallback(() => setTick((t) => t + 1), []);
+  return { data, loading, error, reload };
+}
+
 export { DEMO_CENTER };

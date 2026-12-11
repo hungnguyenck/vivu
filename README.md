@@ -152,6 +152,20 @@ Các cột của list thành nhãn như sau:
 
 Quán chưa có ảnh thật thì app hiện ảnh minh hoạ vẽ sẵn (`apps/mobile/assets/covers`), chọn theo loại quán và nhãn: phin, cà phê trứng, specialty, trong ngõ, ngoài trời... Có ảnh thật (`cover_photo_path`) thì ảnh thật thay vào. Vẽ lại hoặc thêm cảnh trong `scripts/covers/scenes.mjs`, rồi chạy `node scripts/covers/render.mjs`.
 
+### Giao diện theo mockup v10
+
+App làm theo `mockup/vivu-mockup-v10.html` (32 màn, mã M00 đến M26) và kế hoạch MVP cập nhật. Thanh dưới: Khám phá · Bản đồ · ＋ Lưu · Kèo · Tôi; tin nhắn mở từ biểu tượng góc trên trang chủ.
+
+| Phần | Dữ liệu |
+| --- | --- |
+| Quán, label, bản đồ, tìm kiếm, trang quán, bộ lọc | Thật, từ Supabase (`nearby_places`, `search_places`, `get_place`) |
+| Nhu cầu "Hôm nay bạn cần gì" | Thật, dựa vào label gần nghĩa (`apps/mobile/src/lib/needs.ts`), ví dụ Yên tĩnh dựa cả vào "Trong ngõ" vì label cộng đồng còn ít |
+| Lưu quán, list, kèo vừa tạo, đã xác minh | Lưu trong máy (AsyncStorage), chưa có bảng trên server |
+| Dán link | Link Google Maps có tên quán thì tìm thật. Link TikTok, Threads, IG, Facebook cần Edge Function đọc link (chưa làm), bản demo gợi ý một quán thật và ghi rõ là gợi ý |
+| Điểm, lượt chấm, review, playlist, kèo mẫu, người ghép, tin nhắn, Blend, hồ sơ người khác | Mẫu (`apps/mobile/src/lib/sample.ts`), để thử giao diện |
+
+Bảng cần thêm để thay phần mẫu: `meetups`, `meetup_members`, `meetup_place_votes`, `match_intents`, `match_swipes`, `matches`, `place_rooms`, `place_room_messages`, `reservations`, `ratings`, `identity_verifications`, `live_locations`, `follows`, `pending_messages`, `blends`, `blend_members` (xem mục 6 trong kế hoạch MVP).
+
 ### Test migration
 
 ```bash

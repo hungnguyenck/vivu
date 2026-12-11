@@ -2,7 +2,10 @@ import Constants, { ExecutionEnvironment } from 'expo-constants';
 import { useTranslation } from 'react-i18next';
 import { Pressable, StyleSheet, View } from 'react-native';
 
+import { Image } from 'expo-image';
+
 import { AppText } from '@/components/app-text';
+import { coverSource } from '@/lib/cover';
 import { env } from '@/lib/env';
 import { colors, spacing } from '@/theme';
 
@@ -20,7 +23,7 @@ const MapLibre: typeof import('@maplibre/maplibre-react-native') | null = isExpo
   ? null
   : require('@maplibre/maplibre-react-native');
 
-export function MapView({ center, zoom = 14, places, onPressPlace, style, interactive = true }: MapViewProps) {
+export function MapView({ center, zoom = 14, places, onPressPlace, style, interactive = true, photoPins, selectedId, savedIds }: MapViewProps) {
   const { t } = useTranslation();
 
   if (!MapLibre) {
@@ -41,7 +44,27 @@ export function MapView({ center, zoom = 14, places, onPressPlace, style, intera
         <Camera initialViewState={{ center: [center.lng, center.lat], zoom }} />
         {places.map((place) => (
           <Marker key={place.id} id={place.id} lngLat={[place.lng, place.lat]}>
-            <Pressable onPress={() => onPressPlace?.(place)} style={styles.pin} />
+            {photoPins ? (
+              <Pressable onPress={() => onPressPlace?.(place)} style={styles.photoPin}>
+                <Image
+                  source={coverSource(place)}
+                  style={[styles.photo, place.id === selectedId && styles.photoOn]}
+                  contentFit="cover"
+                />
+                <AppText variant="tiny" numberOfLines={1} style={styles.pinLabel}>
+                  {place.name}
+                </AppText>
+              </Pressable>
+            ) : (
+              <Pressable
+                onPress={() => onPressPlace?.(place)}
+                style={[
+                  styles.pin,
+                  savedIds?.includes(place.id) && { backgroundColor: colors.gold },
+                  place.id === selectedId && styles.pinOn,
+                ]}
+              />
+            )}
           </Marker>
         ))}
       </Map>
@@ -50,9 +73,14 @@ export function MapView({ center, zoom = 14, places, onPressPlace, style, intera
 }
 
 const styles = StyleSheet.create({
+  photoPin: { alignItems: 'center', width: 96 },
+  photo: { width: 38, height: 38, borderRadius: 19, borderWidth: 3, borderColor: '#FFFFFF' },
+  photoOn: { width: 48, height: 48, borderRadius: 24, borderColor: colors.blue },
+  pinLabel: { fontSize: 10, textShadowColor: '#fff', textShadowRadius: 3 },
   container: { overflow: 'hidden', backgroundColor: colors.primarySoft },
   fallback: { alignItems: 'center', justifyContent: 'center', padding: spacing.lg, gap: spacing.xs },
   fallbackText: { color: colors.textMuted, textAlign: 'center' },
+  pinOn: { width: 26, height: 26, borderRadius: 13 },
   pin: {
     width: 18,
     height: 18,
